@@ -2358,49 +2358,84 @@
       "ids": [
         603
       ]
-    }
-  ],
-  "queue": [
+    },
     {
       "nis": "25043",
-      "name": "Incourt"
+      "name": "Incourt",
+      "checked": "29 Nov 2026",
+      "ids": [
+        604
+      ]
     },
     {
       "nis": "24054",
-      "name": "Kortenaken"
+      "name": "Kortenaken",
+      "checked": "29 Nov 2026",
+      "ids": [
+        605,
+        606
+      ]
     },
     {
       "nis": "25044",
-      "name": "Itter / Ittre"
+      "name": "Itter / Ittre",
+      "checked": "29 Nov 2026",
+      "ids": []
     },
     {
       "nis": "24055",
-      "name": "Kortenberg"
+      "name": "Kortenberg",
+      "checked": "29 Nov 2026",
+      "ids": [
+        607
+      ]
     },
     {
       "nis": "63038",
-      "name": "Jalhay"
+      "name": "Jalhay",
+      "checked": "29 Nov 2026",
+      "ids": [
+        608
+      ]
     },
     {
       "nis": "92140",
-      "name": "Jemeppe-sur-Sambre"
+      "name": "Jemeppe-sur-Sambre",
+      "checked": "29 Nov 2026",
+      "ids": []
     },
     {
       "nis": "23099",
-      "name": "Kraainem"
+      "name": "Kraainem",
+      "checked": "29 Nov 2026",
+      "ids": [
+        609
+      ]
     },
     {
       "nis": "62060",
-      "name": "Juprelle"
+      "name": "Juprelle",
+      "checked": "29 Nov 2026",
+      "ids": []
     },
     {
       "nis": "45068",
-      "name": "Kruisem"
+      "name": "Kruisem",
+      "checked": "29 Nov 2026",
+      "ids": [
+        610
+      ]
     },
     {
       "nis": "53044",
-      "name": "Jurbeke / Jurbise"
-    },
+      "name": "Jurbeke / Jurbise",
+      "checked": "29 Nov 2026",
+      "ids": [
+        611
+      ]
+    }
+  ],
+  "queue": [
     {
       "nis": "25015",
       "name": "Kasteelbrakel / Braine-le-Château"

@@ -76088,5 +76088,1042 @@
         ]
       }
     }
+  },
+  {
+    "id": 604,
+    "category": "housing",
+    "situations": [],
+    "region": [
+      "Wallonia"
+    ],
+    "communes": [
+      "25043"
+    ],
+    "institution": "Commune d'Incourt",
+    "verified": "29 Nov 2026",
+    "status": "verified",
+    "source_url": "https://www.incourt.be/actualites/reglement.pdf",
+    "content": {
+      "en": {
+        "title": "Prime communale anti-inondation (Flood Protection Premium, Incourt)",
+        "desc": "Incourt pays half the cost of works or equipment that protect your home against flooding, mudflows or sewer backflow, up to €500.",
+        "deadline": "Apply within 18 months of the invoice date.",
+        "amount": "50% of the invoice, up to €500 (once per building every 10 years)",
+        "requirements": [
+          {
+            "type": "doc",
+            "label": "The original invoice (or the original supply invoices if you did the works yourself)"
+          },
+          {
+            "type": "id",
+            "label": "A copy of your identity card"
+          },
+          {
+            "type": "doc",
+            "label": "Proof of your right to the home, or for tenants the owner's written consent"
+          }
+        ],
+        "steps": [
+          "Carry out the protection works or buy the equipment (yourself or through a registered firm)",
+          "Fill in the commune's form and send it by registered mail or hand it in at the Housing service of Incourt against a receipt",
+          "The College decides within 40 working days, within the year's budget"
+        ]
+      },
+      "nl": {
+        "title": "Prime communale anti-inondation (premie tegen overstromingen, Incourt)",
+        "desc": "Incourt betaalt de helft van de kosten van werken of uitrusting die je woning beschermen tegen overstromingen, modderstromen of terugstromend rioolwater, tot €500.",
+        "deadline": "Aanvragen binnen 18 maanden na de factuurdatum.",
+        "amount": "50% van de factuur, maximaal €500 (één keer per gebouw per 10 jaar)",
+        "requirements": [
+          {
+            "type": "doc",
+            "label": "De originele factuur (of de originele facturen van het materiaal als je de werken zelf uitvoerde)"
+          },
+          {
+            "type": "id",
+            "label": "Een kopie van je identiteitskaart"
+          },
+          {
+            "type": "doc",
+            "label": "Bewijs van je zakelijk recht op de woning, of voor huurders de schriftelijke toestemming van de eigenaar"
+          }
+        ],
+        "steps": [
+          "Voer de beschermingswerken uit of koop de uitrusting (zelf of via een geregistreerde aannemer)",
+          "Vul het formulier van de gemeente in en stuur het aangetekend of geef het af bij de dienst Huisvesting van Incourt tegen ontvangstbewijs",
+          "Het college beslist binnen 40 werkdagen, binnen het budget van het jaar"
+        ]
+      },
+      "fr": {
+        "title": "Prime communale anti-inondation (Incourt)",
+        "desc": "Incourt rembourse la moitié du coût des travaux ou équipements qui protègent votre habitation contre les inondations, coulées de boue et remontées d'égout, jusqu'à 500 €.",
+        "deadline": "Demande dans les 18 mois suivant la date de facturation.",
+        "amount": "50 % de la facture, plafonnée à 500 € (une fois par immeuble sur 10 ans)",
+        "requirements": [
+          {
+            "type": "doc",
+            "label": "La facture originale (ou les factures originales des fournitures si vous avez fait les travaux vous-même)"
+          },
+          {
+            "type": "id",
+            "label": "Une copie de votre carte d'identité"
+          },
+          {
+            "type": "doc",
+            "label": "La preuve de votre droit réel sur le logement, ou pour les locataires l'autorisation écrite du propriétaire"
+          }
+        ],
+        "steps": [
+          "Réalisez les travaux ou achetez l'équipement de protection (vous-même ou via une entreprise enregistrée)",
+          "Complétez le formulaire communal et envoyez-le par recommandé ou déposez-le au service Logement d'Incourt contre accusé de réception",
+          "Le Collège décide dans les 40 jours ouvrables, dans les limites du budget de l'année"
+        ]
+      },
+      "de": {
+        "title": "Prime communale anti-inondation (Hochwasserschutz-Prämie, Incourt)",
+        "desc": "Incourt erstattet die Hälfte der Kosten für Arbeiten oder Ausrüstung, die Ihre Wohnung vor Hochwasser, Schlammlawinen oder Rückstau aus der Kanalisation schützen, bis zu 500 €.",
+        "deadline": "Antrag innerhalb von 18 Monaten nach dem Rechnungsdatum.",
+        "amount": "50 % der Rechnung, höchstens 500 € (einmal pro Gebäude alle 10 Jahre)",
+        "requirements": [
+          {
+            "type": "doc",
+            "label": "Die Originalrechnung (oder die Original-Materialrechnungen, wenn Sie selbst gearbeitet haben)"
+          },
+          {
+            "type": "id",
+            "label": "Eine Kopie Ihres Personalausweises"
+          },
+          {
+            "type": "doc",
+            "label": "Nachweis Ihres dinglichen Rechts an der Wohnung oder bei Mietern die schriftliche Zustimmung des Eigentümers"
+          }
+        ],
+        "steps": [
+          "Führen Sie die Schutzarbeiten aus oder kaufen Sie die Ausrüstung (selbst oder über eine registrierte Firma)",
+          "Füllen Sie das Formular der Gemeinde aus und senden Sie es per Einschreiben oder geben Sie es beim Wohnungsdienst von Incourt gegen Empfangsbestätigung ab",
+          "Das Kollegium entscheidet innerhalb von 40 Werktagen im Rahmen des Jahresbudgets"
+        ]
+      }
+    },
+    "eligibility": {
+      "checked": "29 Nov 2026",
+      "source_url": [
+        "https://www.incourt.be/actualites/reglement.pdf",
+        "https://www.incourt.be/actualites/mode-demploi-1.pdf"
+      ],
+      "conditions": {
+        "en": [
+          "You hold a real right to the building (owner, co-owner, usufructuary, bare owner, long leaseholder) or rent it with a registered lease.",
+          "The home has been or could be hit by flooding, mudflows or water rising through the sewers.",
+          "One premium per building every 10 years, within the commune's yearly budget; apply within 18 months of the invoice."
+        ],
+        "nl": [
+          "Je hebt een zakelijk recht op het gebouw (eigenaar, mede-eigenaar, vruchtgebruiker, blote eigenaar, erfpachter) of huurt het met een geregistreerd huurcontract.",
+          "De woning werd of kan getroffen worden door overstromingen, modderstromen of water dat via de riolering opstijgt.",
+          "Eén premie per gebouw per 10 jaar, binnen het jaarbudget van de gemeente; aanvragen binnen 18 maanden na de factuur."
+        ],
+        "fr": [
+          "Vous avez un droit réel sur l'immeuble (propriétaire, copropriétaire, usufruitier, nu-propriétaire, emphytéote) ou le louez avec un bail enregistré.",
+          "Le bien a été ou pourrait être touché par des inondations, coulées de boue ou remontées d'eau par l'égouttage.",
+          "Une prime par immeuble sur 10 ans, dans la limite du budget communal annuel ; demande dans les 18 mois de la facture."
+        ],
+        "de": [
+          "Sie haben ein dingliches Recht am Gebäude (Eigentümer, Miteigentümer, Nießbraucher, bloßer Eigentümer, Erbpächter) oder mieten es mit einem registrierten Mietvertrag.",
+          "Die Wohnung war oder könnte von Hochwasser, Schlammlawinen oder aus der Kanalisation aufsteigendem Wasser betroffen sein.",
+          "Eine Prämie pro Gebäude alle 10 Jahre im Rahmen des jährlichen Gemeindebudgets; Antrag innerhalb von 18 Monaten nach der Rechnung."
+        ]
+      }
+    }
+  },
+  {
+    "id": 605,
+    "category": "health",
+    "situations": [
+      "health-issue"
+    ],
+    "region": [
+      "Flanders"
+    ],
+    "communes": [
+      "24054"
+    ],
+    "institution": "OCMW Kortenaken",
+    "verified": "29 Nov 2026",
+    "status": "verified",
+    "source_url": "https://www.kortenaken.be/bestuur-organisatie/reglementen/subsidies-premies/mantelzorgpremie",
+    "request_url": "https://www.kortenaken.be/sites/default/files/2022-12/Aanvraagformulier%20mantelzorgpremie.pdf",
+    "content": {
+      "en": {
+        "title": "Mantelzorgpremie (Carer Premium, Kortenaken)",
+        "desc": "Kortenaken's OCMW gives carers €85 a year for looking after someone recognised as needing heavy care.",
+        "deadline": "Once a year; no fixed date on the page.",
+        "amount": "€85 per year",
+        "requirements": [
+          {
+            "type": "doc",
+            "label": "The completed application form"
+          },
+          {
+            "type": "doc",
+            "label": "The health fund's letter recognising the person as needing care (with start and end date), or a recent bank statement showing the €140 care budget for people with a high care need"
+          }
+        ],
+        "steps": [
+          "Download the application form from the Kortenaken website",
+          "Email it with the attachments to onthaalocmw@kortenaken.be",
+          "The OCMW pays the yearly premium"
+        ]
+      },
+      "nl": {
+        "title": "Mantelzorgpremie (Kortenaken)",
+        "desc": "Het OCMW van Kortenaken geeft mantelzorgers €85 per jaar voor de zorg voor iemand die als zwaar zorgbehoevend erkend is.",
+        "deadline": "Eén keer per jaar; geen vaste datum vermeld op de pagina.",
+        "amount": "€85 per jaar",
+        "requirements": [
+          {
+            "type": "doc",
+            "label": "Het ingevulde aanvraagformulier"
+          },
+          {
+            "type": "doc",
+            "label": "De brief van het ziekenfonds met de erkenning als zorgbehoevende (met begin- en einddatum), of een recent rekeninguittreksel met het zorgbudget van €140 voor zwaar zorgbehoevenden"
+          }
+        ],
+        "steps": [
+          "Download het aanvraagformulier van de website van Kortenaken",
+          "Mail het met de bijlagen naar onthaalocmw@kortenaken.be",
+          "Het OCMW betaalt de jaarlijkse premie uit"
+        ]
+      },
+      "fr": {
+        "title": "Mantelzorgpremie (prime pour aidant proche, Kortenaken)",
+        "desc": "Le CPAS (OCMW) de Kortenaken verse 85 € par an aux aidants qui s'occupent d'une personne reconnue comme fortement dépendante.",
+        "deadline": "Une fois par an ; pas de date fixe indiquée sur la page.",
+        "amount": "85 € par an",
+        "requirements": [
+          {
+            "type": "doc",
+            "label": "Le formulaire de demande complété"
+          },
+          {
+            "type": "doc",
+            "label": "La lettre de la mutualité reconnaissant la personne comme dépendante (avec dates de début et de fin), ou un extrait de compte récent mentionnant le budget de soins de 140 € pour personnes fortement dépendantes"
+          }
+        ],
+        "steps": [
+          "Téléchargez le formulaire de demande sur le site de Kortenaken",
+          "Envoyez-le avec les annexes à onthaalocmw@kortenaken.be",
+          "Le CPAS verse la prime annuelle"
+        ]
+      },
+      "de": {
+        "title": "Mantelzorgpremie (Prämie für pflegende Angehörige, Kortenaken)",
+        "desc": "Das ÖSHZ (OCMW) Kortenaken zahlt pflegenden Angehörigen 85 € pro Jahr für die Pflege einer als schwer pflegebedürftig anerkannten Person.",
+        "deadline": "Einmal pro Jahr; kein festes Datum auf der Seite.",
+        "amount": "85 € pro Jahr",
+        "requirements": [
+          {
+            "type": "doc",
+            "label": "Das ausgefüllte Antragsformular"
+          },
+          {
+            "type": "doc",
+            "label": "Das Schreiben der Krankenkasse über die Anerkennung als pflegebedürftig (mit Beginn- und Enddatum) oder ein aktueller Kontoauszug mit dem Pflegebudget von 140 € für schwer Pflegebedürftige"
+          }
+        ],
+        "steps": [
+          "Laden Sie das Antragsformular von der Website von Kortenaken herunter",
+          "Senden Sie es mit den Anlagen an onthaalocmw@kortenaken.be",
+          "Das ÖSHZ zahlt die jährliche Prämie aus"
+        ]
+      }
+    },
+    "eligibility": {
+      "checked": "29 Nov 2026",
+      "source_url": [
+        "https://www.kortenaken.be/bestuur-organisatie/reglementen/subsidies-premies/mantelzorgpremie"
+      ],
+      "conditions": {
+        "en": [
+          "The person you care for is recognised by the health fund as needing care (care budget for people with a high care need).",
+          "No premium if the person cared for lives in a residential care home.",
+          "You can apply once a year at the OCMW."
+        ],
+        "nl": [
+          "De persoon voor wie je zorgt is door het ziekenfonds erkend als zorgbehoevende (zorgbudget voor zwaar zorgbehoevenden).",
+          "Geen premie als de zorgbehoevende in een woonzorgcentrum verblijft.",
+          "Je kunt de premie eenmaal per jaar aanvragen bij het OCMW."
+        ],
+        "fr": [
+          "La personne aidée est reconnue dépendante par la mutualité (budget de soins pour personnes fortement dépendantes).",
+          "Pas de prime si la personne aidée vit en maison de repos et de soins.",
+          "La demande se fait une fois par an auprès du CPAS."
+        ],
+        "de": [
+          "Die gepflegte Person ist von der Krankenkasse als pflegebedürftig anerkannt (Pflegebudget für schwer Pflegebedürftige).",
+          "Keine Prämie, wenn die gepflegte Person in einem Wohn- und Pflegezentrum lebt.",
+          "Der Antrag ist einmal pro Jahr beim ÖSHZ möglich."
+        ]
+      }
+    }
+  },
+  {
+    "id": 606,
+    "category": "family",
+    "situations": [
+      "children",
+      "low-income",
+      "school"
+    ],
+    "region": [
+      "Flanders"
+    ],
+    "communes": [
+      "24054"
+    ],
+    "institution": "OCMW Kortenaken",
+    "verified": "29 Nov 2026",
+    "status": "verified",
+    "source_url": "https://www.kortenaken.be/bestuur-organisatie/reglementen/subsidies-premies/reglement-op-de-toekenning-van-een-toelage-voor-de-maand-september",
+    "content": {
+      "en": {
+        "title": "Septembertoelage (Back-to-School Allowance, Kortenaken)",
+        "desc": "Kortenaken's OCMW helps families on a low income with school costs: €25 to €75 per child each year.",
+        "deadline": "Apply between 1 August and 31 October.",
+        "amount": "Per child per year: nursery €25, primary €45, secondary €75",
+        "requirements": [
+          {
+            "type": "doc",
+            "label": "Receipts for school-related purchases or school bills"
+          }
+        ],
+        "steps": [
+          "Ask the OCMW social service of Kortenaken for the allowance (socialedienst@kortenaken.be, 011 49 03 56)",
+          "A social worker reviews your situation and the Special Committee for the Social Service decides",
+          "Hand in school receipts or bills; the allowance is then paid"
+        ]
+      },
+      "nl": {
+        "title": "Septembertoelage (Kortenaken)",
+        "desc": "Het OCMW van Kortenaken helpt gezinnen met een laag inkomen met schoolkosten: €25 tot €75 per kind per jaar.",
+        "deadline": "Aanvragen tussen 1 augustus en 31 oktober.",
+        "amount": "Per kind per jaar: kleuteronderwijs €25, lager €45, secundair €75",
+        "requirements": [
+          {
+            "type": "doc",
+            "label": "Aankoopbewijzen die schoolgerelateerd zijn of schoolrekeningen"
+          }
+        ],
+        "steps": [
+          "Vraag de toelage aan bij de sociale dienst van het OCMW Kortenaken (socialedienst@kortenaken.be, 011 49 03 56)",
+          "Een maatschappelijk werker bekijkt je situatie en het Bijzonder Comité voor de Sociale Dienst beslist",
+          "Bezorg de schoolgerelateerde aankoopbewijzen of schoolrekeningen; daarna wordt de toelage betaald"
+        ]
+      },
+      "fr": {
+        "title": "Septembertoelage (allocation de rentrée scolaire, Kortenaken)",
+        "desc": "Le CPAS de Kortenaken aide les familles à faibles revenus pour les frais scolaires : de 25 à 75 € par enfant et par an.",
+        "deadline": "Demande entre le 1er août et le 31 octobre.",
+        "amount": "Par enfant et par an : maternelle 25 €, primaire 45 €, secondaire 75 €",
+        "requirements": [
+          {
+            "type": "doc",
+            "label": "Des preuves d'achat liées à l'école ou des factures scolaires"
+          }
+        ],
+        "steps": [
+          "Demandez l'allocation au service social du CPAS de Kortenaken (socialedienst@kortenaken.be, 011 49 03 56)",
+          "Un(e) assistant(e) social(e) examine votre situation et le Comité spécial du service social décide",
+          "Remettez les preuves d'achat ou factures scolaires ; l'allocation est ensuite versée"
+        ]
+      },
+      "de": {
+        "title": "Septembertoelage (Schulanfangszulage, Kortenaken)",
+        "desc": "Das ÖSHZ Kortenaken hilft Familien mit geringem Einkommen bei den Schulkosten: 25 bis 75 € pro Kind und Jahr.",
+        "deadline": "Antrag zwischen dem 1. August und dem 31. Oktober.",
+        "amount": "Pro Kind und Jahr: Kindergarten 25 €, Grundschule 45 €, Sekundarschule 75 €",
+        "requirements": [
+          {
+            "type": "doc",
+            "label": "Schulbezogene Kaufbelege oder Schulrechnungen"
+          }
+        ],
+        "steps": [
+          "Beantragen Sie die Zulage beim Sozialdienst des ÖSHZ Kortenaken (socialedienst@kortenaken.be, 011 49 03 56)",
+          "Ein Sozialarbeiter prüft Ihre Lage und der Sonderausschuss für den Sozialdienst entscheidet",
+          "Reichen Sie die Schulbelege oder -rechnungen ein; danach wird die Zulage gezahlt"
+        ]
+      }
+    },
+    "eligibility": {
+      "checked": "29 Nov 2026",
+      "source_url": [
+        "https://www.kortenaken.be/bestuur-organisatie/reglementen/subsidies-premies/reglement-op-de-toekenning-van-een-toelage-voor-de-maand-september"
+      ],
+      "conditions": {
+        "en": [
+          "For people in budget management at the OCMW, in collective debt settlement, or receiving the leefloon or equivalent support; others get a social inquiry into income and expenses.",
+          "Every file needs a positive opinion from the social worker.",
+          "Apply from 1 August to 31 October; payment only against school-related receipts or school bills."
+        ],
+        "nl": [
+          "Voor personen in budgetbeheer bij het OCMW, in collectieve schuldenregeling of met een leefloon of equivalente steun; anderen krijgen een sociaal onderzoek naar inkomsten en uitgaven.",
+          "Elk dossier vereist een positief advies van de maatschappelijk werker.",
+          "Aanvragen van 1 augustus tot 31 oktober; uitbetaling enkel tegen schoolgerelateerde aankoopbewijzen of schoolrekeningen."
+        ],
+        "fr": [
+          "Pour les personnes en gestion budgétaire au CPAS, en règlement collectif de dettes, ou bénéficiant du revenu d'intégration ou d'une aide équivalente ; pour les autres, enquête sociale sur revenus et dépenses.",
+          "Chaque dossier requiert un avis positif de l'assistant(e) social(e).",
+          "Demande du 1er août au 31 octobre ; paiement uniquement sur preuves d'achat ou factures scolaires."
+        ],
+        "de": [
+          "Für Personen in Budgetverwaltung beim ÖSHZ, in kollektiver Schuldenregelung oder mit Eingliederungseinkommen bzw. gleichwertiger Hilfe; bei anderen erfolgt eine Sozialuntersuchung zu Einnahmen und Ausgaben.",
+          "Jede Akte braucht eine positive Stellungnahme des Sozialarbeiters.",
+          "Antrag vom 1. August bis 31. Oktober; Zahlung nur gegen schulbezogene Belege oder Schulrechnungen."
+        ]
+      }
+    }
+  },
+  {
+    "id": 607,
+    "category": "health",
+    "situations": [
+      "health-issue"
+    ],
+    "region": [
+      "Flanders"
+    ],
+    "communes": [
+      "24055"
+    ],
+    "institution": "Gemeente Kortenberg",
+    "verified": "29 Nov 2026",
+    "status": "verified",
+    "source_url": "https://www.kortenberg.be/gemeentelijke-mantelzorgpremie",
+    "request_url": "https://www.kortenberg.be/gemeentelijke-mantelzorgpremie-aanvraagformulier",
+    "content": {
+      "en": {
+        "title": "Gemeentelijke mantelzorgpremie (Carer Premium, Kortenberg)",
+        "desc": "Kortenberg pays carers €20 a month, once a year, on top of the Flemish care budget for the person they look after.",
+        "deadline": "Apply by 31 January for the previous year.",
+        "amount": "€20 per month, paid yearly (by 30 April)",
+        "requirements": [
+          {
+            "type": "doc",
+            "label": "Proof of address of the person cared for from the Civil Affairs service"
+          },
+          {
+            "type": "doc",
+            "label": "A December bank statement showing the care budget for people with a high care need, and the certificate of that right"
+          }
+        ],
+        "steps": [
+          "Make sure the person you care for already receives the Flemish care budget for people with a high care need",
+          "Submit the signed form online or at the Kortenberg Service Centre (02 755 23 10) by 31 January",
+          "You hear in March; the premium is paid to the carer by 30 April"
+        ]
+      },
+      "nl": {
+        "title": "Gemeentelijke mantelzorgpremie (Kortenberg)",
+        "desc": "Kortenberg betaalt mantelzorgers €20 per maand, één keer per jaar uitbetaald, bovenop het Vlaamse zorgbudget van de zorgbehoevende.",
+        "deadline": "Ten laatste op 31 januari aanvragen voor het voorbije jaar.",
+        "amount": "€20 per maand, jaarlijks uitbetaald (uiterlijk 30 april)",
+        "requirements": [
+          {
+            "type": "doc",
+            "label": "Bewijs van woonst van de zorgbehoevende van de dienst Burgerzaken"
+          },
+          {
+            "type": "doc",
+            "label": "Een rekeninguittreksel van december met de uitbetaling van het zorgbudget voor zwaar zorgbehoevenden, en het attest van dat recht"
+          }
+        ],
+        "steps": [
+          "Zorg dat de zorgbehoevende al het Vlaamse zorgbudget voor zwaar zorgbehoevenden ontvangt",
+          "Dien het ondertekende formulier online of in het Dienstencentrum van Kortenberg (02 755 23 10) in vóór 31 januari",
+          "Je verneemt de beslissing in maart; de premie wordt uiterlijk 30 april aan de mantelzorger betaald"
+        ]
+      },
+      "fr": {
+        "title": "Gemeentelijke mantelzorgpremie (prime communale pour aidant proche, Kortenberg)",
+        "desc": "Kortenberg verse aux aidants 20 € par mois, payés une fois par an, en plus du budget de soins flamand de la personne aidée.",
+        "deadline": "Demande au plus tard le 31 janvier pour l'année précédente.",
+        "amount": "20 € par mois, versés annuellement (au plus tard le 30 avril)",
+        "requirements": [
+          {
+            "type": "doc",
+            "label": "Une attestation de domicile de la personne aidée délivrée par le service Population"
+          },
+          {
+            "type": "doc",
+            "label": "Un extrait de compte de décembre montrant le budget de soins pour personnes fortement dépendantes, et l'attestation de ce droit"
+          }
+        ],
+        "steps": [
+          "Vérifiez que la personne aidée reçoit déjà le budget flamand de soins pour personnes fortement dépendantes",
+          "Introduisez le formulaire signé en ligne ou au Dienstencentrum de Kortenberg (02 755 23 10) avant le 31 janvier",
+          "Vous recevez la décision en mars ; la prime est versée à l'aidant au plus tard le 30 avril"
+        ]
+      },
+      "de": {
+        "title": "Gemeentelijke mantelzorgpremie (Gemeindeprämie für pflegende Angehörige, Kortenberg)",
+        "desc": "Kortenberg zahlt pflegenden Angehörigen 20 € pro Monat, einmal jährlich, zusätzlich zum flämischen Pflegebudget der gepflegten Person.",
+        "deadline": "Antrag bis spätestens 31. Januar für das Vorjahr.",
+        "amount": "20 € pro Monat, jährlich ausgezahlt (spätestens 30. April)",
+        "requirements": [
+          {
+            "type": "doc",
+            "label": "Eine Wohnsitzbescheinigung der gepflegten Person vom Bürgerdienst"
+          },
+          {
+            "type": "doc",
+            "label": "Ein Dezember-Kontoauszug mit dem Pflegebudget für schwer Pflegebedürftige und die Bescheinigung dieses Anspruchs"
+          }
+        ],
+        "steps": [
+          "Stellen Sie sicher, dass die gepflegte Person bereits das flämische Pflegebudget für schwer Pflegebedürftige erhält",
+          "Reichen Sie das unterschriebene Formular online oder im Dienstencentrum Kortenberg (02 755 23 10) bis 31. Januar ein",
+          "Sie erhalten die Entscheidung im März; die Prämie wird spätestens am 30. April an den pflegenden Angehörigen gezahlt"
+        ]
+      }
+    },
+    "eligibility": {
+      "checked": "29 Nov 2026",
+      "source_url": [
+        "https://www.kortenberg.be/gemeentelijke-mantelzorgpremie"
+      ],
+      "conditions": {
+        "en": [
+          "The person cared for is domiciled in Kortenberg and lives at home, not in a care home or other institution.",
+          "The person cared for receives the Flemish care budget for people with a high care need and no other municipal social allowance such as the social-pedagogical allowance.",
+          "The carer is a relative, friend, acquaintance or neighbour giving long-term unpaid care; apply by 31 January for the previous year."
+        ],
+        "nl": [
+          "De zorgbehoevende is gedomicilieerd in Kortenberg en woont thuis, niet in een woonzorgcentrum of andere instelling.",
+          "De zorgbehoevende ontvangt het Vlaamse zorgbudget voor zwaar zorgbehoevenden en geen andere gemeentelijke sociale toelage zoals de sociaal-pedagogische toelage.",
+          "De mantelzorger is een familielid, vriend, kennis of buur die langdurig en onbezoldigd zorg geeft; aanvragen vóór 31 januari voor het voorbije jaar."
+        ],
+        "fr": [
+          "La personne aidée est domiciliée à Kortenberg et vit à domicile, pas en maison de repos ou autre institution.",
+          "La personne aidée reçoit le budget flamand de soins pour personnes fortement dépendantes et aucune autre allocation sociale communale comme l'allocation socio-pédagogique.",
+          "L'aidant est un membre de la famille, un ami, une connaissance ou un voisin qui apporte des soins durables et non rémunérés ; demande avant le 31 janvier pour l'année précédente."
+        ],
+        "de": [
+          "Die gepflegte Person hat ihren Wohnsitz in Kortenberg und lebt zu Hause, nicht in einem Pflegeheim oder einer anderen Einrichtung.",
+          "Die gepflegte Person erhält das flämische Pflegebudget für schwer Pflegebedürftige und keine andere kommunale Sozialzulage wie die sozialpädagogische Zulage.",
+          "Der pflegende Angehörige ist Familienmitglied, Freund, Bekannter oder Nachbar und pflegt langfristig und unbezahlt; Antrag bis 31. Januar für das Vorjahr."
+        ]
+      }
+    }
+  },
+  {
+    "id": 608,
+    "category": "family",
+    "situations": [
+      "pregnancy",
+      "children"
+    ],
+    "region": [
+      "Wallonia"
+    ],
+    "communes": [
+      "63038"
+    ],
+    "institution": "Commune de Jalhay",
+    "verified": "29 Nov 2026",
+    "status": "verified",
+    "source_url": "https://www.jalhay.be/administration/services-communaux/population-etat-civil/prime-cadeau-de-naissance/",
+    "content": {
+      "en": {
+        "title": "Prime de naissance ou d'adoption (Birth or Adoption Premium, Jalhay)",
+        "desc": "Jalhay gives €75 per birth or adoption, or instead a €150 voucher for a washable nappy kit.",
+        "deadline": "No deadline on the page; the form arrives when the child is registered.",
+        "amount": "€75, or a €150 voucher for a washable nappy kit",
+        "requirements": [
+          {
+            "type": "doc",
+            "label": "The form the commune sends you after the child is registered"
+          }
+        ],
+        "steps": [
+          "Register the child at the Population service of Jalhay; the form is sent to you automatically",
+          "Choose the €75 premium or the €150 nappy-kit voucher and hand the form back to the commune",
+          "The commune pays the premium or gives you the voucher; you may also collect a native tree or honey plant"
+        ]
+      },
+      "nl": {
+        "title": "Prime de naissance ou d'adoption (geboorte- of adoptiepremie, Jalhay)",
+        "desc": "Jalhay geeft €75 per geboorte of adoptie, of in de plaats daarvan een waardebon van €150 voor een pakket wasbare luiers.",
+        "deadline": "Geen termijn vermeld op de pagina; het formulier komt bij de inschrijving van het kind.",
+        "amount": "€75, of een waardebon van €150 voor een pakket wasbare luiers",
+        "requirements": [
+          {
+            "type": "doc",
+            "label": "Het formulier dat de gemeente je stuurt na de inschrijving van het kind"
+          }
+        ],
+        "steps": [
+          "Schrijf het kind in bij de dienst Bevolking van Jalhay; het formulier wordt je automatisch toegestuurd",
+          "Kies de premie van €75 of de waardebon van €150 voor luiers en bezorg het formulier terug aan de gemeente",
+          "De gemeente betaalt de premie of geeft je de waardebon; je kunt ook een inheemse boom of bijenplant krijgen"
+        ]
+      },
+      "fr": {
+        "title": "Prime de naissance ou d'adoption (Jalhay)",
+        "desc": "Jalhay octroie 75 € par naissance ou adoption, ou à la place un bon de 150 € pour un kit de langes lavables.",
+        "deadline": "Aucun délai indiqué sur la page ; le formulaire arrive lors de l'inscription de l'enfant.",
+        "amount": "75 €, ou un bon de 150 € pour un kit de langes lavables",
+        "requirements": [
+          {
+            "type": "doc",
+            "label": "Le formulaire que la commune vous envoie après l'inscription de l'enfant"
+          }
+        ],
+        "steps": [
+          "Inscrivez l'enfant au service Population de Jalhay ; le formulaire vous est envoyé automatiquement",
+          "Choisissez la prime de 75 € ou le bon de 150 € pour les langes et rendez le formulaire à la commune",
+          "La commune verse la prime ou remet le bon ; vous pouvez aussi recevoir un arbre indigène ou une plante mellifère"
+        ]
+      },
+      "de": {
+        "title": "Prime de naissance ou d'adoption (Geburts- oder Adoptionsprämie, Jalhay)",
+        "desc": "Jalhay gewährt 75 € pro Geburt oder Adoption oder stattdessen einen Gutschein über 150 € für ein Stoffwindel-Set.",
+        "deadline": "Keine Frist auf der Seite; das Formular kommt bei der Anmeldung des Kindes.",
+        "amount": "75 € oder ein Gutschein über 150 € für ein Stoffwindel-Set",
+        "requirements": [
+          {
+            "type": "doc",
+            "label": "Das Formular, das die Gemeinde Ihnen nach der Anmeldung des Kindes zusendet"
+          }
+        ],
+        "steps": [
+          "Melden Sie das Kind beim Bevölkerungsdienst von Jalhay an; das Formular wird Ihnen automatisch zugesandt",
+          "Wählen Sie die Prämie von 75 € oder den Windel-Gutschein von 150 € und geben Sie das Formular bei der Gemeinde ab",
+          "Die Gemeinde zahlt die Prämie oder gibt den Gutschein aus; Sie können auch einen heimischen Baum oder eine Bienenpflanze erhalten"
+        ]
+      }
+    },
+    "eligibility": {
+      "checked": "29 Nov 2026",
+      "source_url": [
+        "https://www.jalhay.be/administration/services-communaux/population-etat-civil/prime-cadeau-de-naissance/",
+        "https://www.jalhay.be/wp-content/uploads/2022/02/Scan20220224101137.pdf"
+      ],
+      "conditions": {
+        "en": [
+          "The premium goes to the mother, or failing that the person who has the child in their care.",
+          "That person is domiciled in Jalhay on the date of birth or adoption and entered in the population register or the foreigners' register.",
+          "One premium per birth or adoption: €75 or the washable nappy kit."
+        ],
+        "nl": [
+          "De premie gaat naar de moeder, of anders naar de persoon die het kind ten laste heeft.",
+          "Die persoon is gedomicilieerd in Jalhay op de datum van geboorte of adoptie en ingeschreven in het bevolkings- of vreemdelingenregister.",
+          "Eén premie per geboorte of adoptie: €75 of het pakket wasbare luiers."
+        ],
+        "fr": [
+          "La prime revient à la maman ou, à défaut, à la personne ayant la charge de l'enfant.",
+          "Cette personne est domiciliée à Jalhay à la date de la naissance ou de l'adoption et inscrite au registre de la population ou au registre des étrangers.",
+          "Une prime par naissance ou adoption : 75 € ou le kit de langes lavables."
+        ],
+        "de": [
+          "Die Prämie geht an die Mutter oder ersatzweise an die Person, die das Kind betreut.",
+          "Diese Person hat am Tag der Geburt oder Adoption ihren Wohnsitz in Jalhay und ist im Bevölkerungs- oder Fremdenregister eingetragen.",
+          "Eine Prämie pro Geburt oder Adoption: 75 € oder das Stoffwindel-Set."
+        ]
+      }
+    }
+  },
+  {
+    "id": 609,
+    "category": "family",
+    "situations": [
+      "children",
+      "low-income",
+      "school"
+    ],
+    "region": [
+      "Flanders"
+    ],
+    "communes": [
+      "23099"
+    ],
+    "institution": "OCMW Kraainem",
+    "verified": "29 Nov 2026",
+    "status": "verified",
+    "source_url": "https://www.kraainem.be/gelijke-kansen-secundair-onderwijs",
+    "content": {
+      "en": {
+        "title": "Gelijke Kansen Secundair Onderwijs (Secondary School Allowance, Kraainem)",
+        "desc": "Kraainem's OCMW gives low-income families €100 per child per year towards secondary school costs.",
+        "deadline": "No deadline on the page.",
+        "amount": "€100 per child per year",
+        "requirements": [
+          {
+            "type": "doc",
+            "label": "Certificate of enrolment in secondary school"
+          }
+        ],
+        "steps": [
+          "Go to the Social Service permanence (Monday or Wednesday 9.00-11.30) or make an appointment (02 719 20 40, socialedienst@kraainem.be)",
+          "Bring the certificate of enrolment in secondary school",
+          "A social worker carries out a social inquiry before the OCMW decides"
+        ]
+      },
+      "nl": {
+        "title": "Gelijke Kansen Secundair Onderwijs (Kraainem)",
+        "desc": "Het OCMW van Kraainem geeft gezinnen met een laag inkomen €100 per kind per jaar voor de kosten van het secundair onderwijs.",
+        "deadline": "Geen termijn vermeld op de pagina.",
+        "amount": "€100 per kind per jaar",
+        "requirements": [
+          {
+            "type": "doc",
+            "label": "Attest van inschrijving in het secundair onderwijs"
+          }
+        ],
+        "steps": [
+          "Ga naar de permanentie van de Sociale Dienst (maandag of woensdag 9.00-11.30 uur) of maak een afspraak (02 719 20 40, socialedienst@kraainem.be)",
+          "Breng het attest van inschrijving in het secundair onderwijs mee",
+          "Een maatschappelijk werker voert een sociaal onderzoek uit voordat het OCMW beslist"
+        ]
+      },
+      "fr": {
+        "title": "Gelijke Kansen Secundair Onderwijs (allocation enseignement secondaire, Kraainem)",
+        "desc": "Le CPAS de Kraainem verse aux familles à faibles revenus 100 € par enfant et par an pour les frais de l'enseignement secondaire.",
+        "deadline": "Aucun délai indiqué sur la page.",
+        "amount": "100 € par enfant et par an",
+        "requirements": [
+          {
+            "type": "doc",
+            "label": "Attestation d'inscription dans l'enseignement secondaire"
+          }
+        ],
+        "steps": [
+          "Rendez-vous à la permanence du service social (lundi ou mercredi 9h00-11h30) ou prenez rendez-vous (02 719 20 40, socialedienst@kraainem.be)",
+          "Apportez l'attestation d'inscription dans le secondaire",
+          "Un(e) assistant(e) social(e) mène une enquête sociale avant la décision du CPAS"
+        ]
+      },
+      "de": {
+        "title": "Gelijke Kansen Secundair Onderwijs (Zulage für die Sekundarschule, Kraainem)",
+        "desc": "Das ÖSHZ Kraainem gibt Familien mit geringem Einkommen 100 € pro Kind und Jahr für die Kosten der Sekundarschule.",
+        "deadline": "Keine Frist auf der Seite angegeben.",
+        "amount": "100 € pro Kind und Jahr",
+        "requirements": [
+          {
+            "type": "doc",
+            "label": "Bescheinigung der Einschreibung in der Sekundarschule"
+          }
+        ],
+        "steps": [
+          "Kommen Sie zur Sprechstunde des Sozialdienstes (Montag oder Mittwoch 9.00-11.30 Uhr) oder vereinbaren Sie einen Termin (02 719 20 40, socialedienst@kraainem.be)",
+          "Bringen Sie die Einschreibungsbescheinigung der Sekundarschule mit",
+          "Ein Sozialarbeiter führt eine Sozialuntersuchung durch, bevor das ÖSHZ entscheidet"
+        ]
+      }
+    },
+    "eligibility": {
+      "checked": "29 Nov 2026",
+      "source_url": [
+        "https://www.kraainem.be/gelijke-kansen-secundair-onderwijs"
+      ],
+      "conditions": {
+        "en": [
+          "You have one or more children in secondary education.",
+          "Your household income is below €1,445.66 (125% of the leefloon on 1 June 2016); with a cadastral income above €1,350, part of it is added to your income.",
+          "All OCMW support follows a social inquiry by a social worker."
+        ],
+        "nl": [
+          "Je hebt één of meer kinderen in het secundair onderwijs.",
+          "Je gezinsinkomen is lager dan €1.445,66 (125% van het leefloon op 1 juni 2016); bij een kadastraal inkomen boven €1.350 wordt een deel daarvan bij je inkomen geteld.",
+          "Elke steun van het OCMW wordt voorafgegaan door een sociaal onderzoek door een maatschappelijk werker."
+        ],
+        "fr": [
+          "Vous avez un ou plusieurs enfants dans l'enseignement secondaire.",
+          "Le revenu du ménage est inférieur à 1.445,66 € (125 % du revenu d'intégration au 1er juin 2016) ; avec un revenu cadastral supérieur à 1.350 €, une partie est ajoutée à vos revenus.",
+          "Toute aide du CPAS est précédée d'une enquête sociale par un(e) assistant(e) social(e)."
+        ],
+        "de": [
+          "Sie haben ein oder mehrere Kinder in der Sekundarschule.",
+          "Ihr Haushaltseinkommen liegt unter 1.445,66 € (125 % des Eingliederungseinkommens am 1. Juni 2016); bei einem Katastereinkommen über 1.350 € wird ein Teil davon Ihrem Einkommen zugerechnet.",
+          "Jeder Hilfe des ÖSHZ geht eine Sozialuntersuchung durch einen Sozialarbeiter voraus."
+        ]
+      }
+    }
+  },
+  {
+    "id": 610,
+    "category": "health",
+    "situations": [
+      "health-issue"
+    ],
+    "region": [
+      "Flanders"
+    ],
+    "communes": [
+      "45068"
+    ],
+    "institution": "OCMW Kruisem",
+    "verified": "29 Nov 2026",
+    "status": "verified",
+    "source_url": "https://www.kruisem.be/dienstverlening/welzijn-en-sociale-dienstverlening/senioren/mantelzorgtoelage",
+    "content": {
+      "en": {
+        "title": "Mantelzorgtoelage (Carer Allowance, Kruisem)",
+        "desc": "Kruisem's OCMW pays €30 a month, up to €360 a year, to a household member who cares at home for someone with a heavy care need.",
+        "deadline": "For care year 2026: apply from 1 December 2026 to 28 February 2027.",
+        "amount": "€30 per month, up to €360 per year per person cared for",
+        "requirements": [
+          {
+            "type": "doc",
+            "label": "The application form for the care year"
+          },
+          {
+            "type": "doc",
+            "label": "A certificate proving the care need (e.g. FPS Social Security points, BelRAI or Katz score, BOB, PVB or PAB)"
+          }
+        ],
+        "steps": [
+          "Download the application form for the care year from the Kruisem website",
+          "Hand it in with the care-need certificate at the Welfare service of OCMW Kruisem (welzijn@kruisem.be, 09 389 68 16)",
+          "The OCMW pays the allowance to the carer"
+        ]
+      },
+      "nl": {
+        "title": "Mantelzorgtoelage (Kruisem)",
+        "desc": "Het OCMW van Kruisem betaalt €30 per maand, tot €360 per jaar, aan een gezinslid dat thuis zorgt voor een zwaar zorgbehoevende.",
+        "deadline": "Voor zorgjaar 2026: aanvragen van 1 december 2026 t.e.m. 28 februari 2027.",
+        "amount": "€30 per maand, maximaal €360 per jaar per zorgbehoevende",
+        "requirements": [
+          {
+            "type": "doc",
+            "label": "Het aanvraagformulier voor het zorgjaar"
+          },
+          {
+            "type": "doc",
+            "label": "Een attest dat de zorgnood aantoont (bv. punten FOD Sociale Zekerheid, BelRAI- of Katz-score, BOB, PVB of PAB)"
+          }
+        ],
+        "steps": [
+          "Download het aanvraagformulier voor het zorgjaar van de website van Kruisem",
+          "Dien het met het attest van zorgnood in bij de dienst Welzijn van het OCMW Kruisem (welzijn@kruisem.be, 09 389 68 16)",
+          "Het OCMW betaalt de toelage aan de mantelzorger"
+        ]
+      },
+      "fr": {
+        "title": "Mantelzorgtoelage (allocation pour aidant proche, Kruisem)",
+        "desc": "Le CPAS de Kruisem verse 30 € par mois, jusqu'à 360 € par an, au membre du ménage qui soigne à domicile une personne fortement dépendante.",
+        "deadline": "Pour l'année de soins 2026 : demande du 1er décembre 2026 au 28 février 2027.",
+        "amount": "30 € par mois, au maximum 360 € par an par personne aidée",
+        "requirements": [
+          {
+            "type": "doc",
+            "label": "Le formulaire de demande pour l'année de soins"
+          },
+          {
+            "type": "doc",
+            "label": "Une attestation prouvant le besoin de soins (p. ex. points du SPF Sécurité sociale, score BelRAI ou Katz, BOB, PVB ou PAB)"
+          }
+        ],
+        "steps": [
+          "Téléchargez le formulaire de demande pour l'année de soins sur le site de Kruisem",
+          "Remettez-le avec l'attestation au service Bien-être du CPAS de Kruisem (welzijn@kruisem.be, 09 389 68 16)",
+          "Le CPAS verse l'allocation à l'aidant"
+        ]
+      },
+      "de": {
+        "title": "Mantelzorgtoelage (Zulage für pflegende Angehörige, Kruisem)",
+        "desc": "Das ÖSHZ Kruisem zahlt 30 € pro Monat, bis zu 360 € pro Jahr, an ein Haushaltsmitglied, das zu Hause eine schwer pflegebedürftige Person pflegt.",
+        "deadline": "Für das Pflegejahr 2026: Antrag vom 1. Dezember 2026 bis 28. Februar 2027.",
+        "amount": "30 € pro Monat, höchstens 360 € pro Jahr pro gepflegter Person",
+        "requirements": [
+          {
+            "type": "doc",
+            "label": "Das Antragsformular für das Pflegejahr"
+          },
+          {
+            "type": "doc",
+            "label": "Eine Bescheinigung über den Pflegebedarf (z. B. Punkte des FÖD Soziale Sicherheit, BelRAI- oder Katz-Wert, BOB, PVB oder PAB)"
+          }
+        ],
+        "steps": [
+          "Laden Sie das Antragsformular für das Pflegejahr von der Website von Kruisem herunter",
+          "Reichen Sie es mit der Bescheinigung beim Sozialdienst des ÖSHZ Kruisem ein (welzijn@kruisem.be, 09 389 68 16)",
+          "Das ÖSHZ zahlt die Zulage an den pflegenden Angehörigen"
+        ]
+      }
+    },
+    "eligibility": {
+      "checked": "29 Nov 2026",
+      "source_url": [
+        "https://www.kruisem.be/dienstverlening/welzijn-en-sociale-dienstverlening/senioren/mantelzorgtoelage",
+        "https://www.kruisem.be/sites/default/files/2025-10/Reglement-Toelage-Mantelzorg-2025.pdf"
+      ],
+      "conditions": {
+        "en": [
+          "Carer and person cared for belong to the same household, are both domiciled in Kruisem and live at the same address.",
+          "The person cared for is cared for fully at home (or with external day care) and proves the care need with a certificate that fits their age group.",
+          "One allowance per person cared for per year; apply each year within the application period."
+        ],
+        "nl": [
+          "Mantelzorger en zorgbehoevende maken deel uit van hetzelfde gezin, zijn beiden gedomicilieerd in Kruisem en verblijven op hetzelfde adres.",
+          "De zorgbehoevende wordt volledig thuis verzorgd (of krijgt externe dagverzorging) en toont de zorgnood aan met een attest dat past bij de leeftijdsgroep.",
+          "Eén toelage per zorgbehoevende per jaar; jaarlijks aanvragen binnen de aanvraagperiode."
+        ],
+        "fr": [
+          "L'aidant et la personne aidée font partie du même ménage, sont tous deux domiciliés à Kruisem et vivent à la même adresse.",
+          "La personne aidée est soignée entièrement à domicile (ou en accueil de jour) et prouve son besoin de soins par une attestation adaptée à sa tranche d'âge.",
+          "Une allocation par personne aidée et par an ; demande chaque année pendant la période prévue."
+        ],
+        "de": [
+          "Pflegender Angehöriger und gepflegte Person gehören zum selben Haushalt, haben beide ihren Wohnsitz in Kruisem und leben an derselben Adresse.",
+          "Die gepflegte Person wird vollständig zu Hause (oder in Tagespflege) versorgt und weist den Pflegebedarf mit einer für ihre Altersgruppe passenden Bescheinigung nach.",
+          "Eine Zulage pro gepflegter Person und Jahr; Antrag jedes Jahr im Antragszeitraum."
+        ]
+      }
+    }
+  },
+  {
+    "id": 611,
+    "category": "family",
+    "situations": [
+      "children"
+    ],
+    "region": [
+      "Wallonia"
+    ],
+    "communes": [
+      "53044"
+    ],
+    "institution": "Commune de Jurbise",
+    "verified": "29 Nov 2026",
+    "status": "verified",
+    "source_url": "https://www.jurbise.be/ma-commune/services-communaux/service-finances-taxes-marches-publics/primes-communales",
+    "request_url": "https://www.jurbise.be/ma-commune/services-communaux/service-finances-taxes-marches-publics/form-couches.pdf",
+    "content": {
+      "en": {
+        "title": "Prime couches lavables (Washable Nappies Premium, Jurbise)",
+        "desc": "Jurbise refunds half of what you spend on washable nappies, up to €100 per child, once.",
+        "deadline": "Apply before the child is 2½; invoices may date from 3 months before the birth.",
+        "amount": "50% of the invoices, up to €100 per child (once)",
+        "requirements": [
+          {
+            "type": "doc",
+            "label": "The completed application form"
+          },
+          {
+            "type": "doc",
+            "label": "The purchase invoice(s) in the applicant's name"
+          }
+        ],
+        "steps": [
+          "Download the form from the Jurbise website or get it from the Finance service",
+          "Send it with the invoices to the Finance service of Jurbise (065 37 74 23, compta@commune-jurbise.be)",
+          "The commune pays the premium to your account"
+        ]
+      },
+      "nl": {
+        "title": "Prime couches lavables (premie wasbare luiers, Jurbise)",
+        "desc": "Jurbise betaalt de helft terug van wat je aan wasbare luiers uitgeeft, tot €100 per kind, één keer.",
+        "deadline": "Aanvragen voor het kind 2,5 jaar is; facturen mogen tot 3 maanden vóór de geboorte dateren.",
+        "amount": "50% van de facturen, maximaal €100 per kind (eenmalig)",
+        "requirements": [
+          {
+            "type": "doc",
+            "label": "Het ingevulde aanvraagformulier"
+          },
+          {
+            "type": "doc",
+            "label": "De aankoopfactuur of -facturen op naam van de aanvrager"
+          }
+        ],
+        "steps": [
+          "Download het formulier van de website van Jurbise of haal het bij de dienst Financiën",
+          "Stuur het met de facturen naar de dienst Financiën van Jurbise (065 37 74 23, compta@commune-jurbise.be)",
+          "De gemeente stort de premie op je rekening"
+        ]
+      },
+      "fr": {
+        "title": "Prime couches lavables (Jurbise)",
+        "desc": "Jurbise rembourse la moitié de vos achats de couches lavables, jusqu'à 100 € par enfant, en une fois.",
+        "deadline": "Demande avant les 2 ans et demi de l'enfant ; les factures peuvent dater de 3 mois avant la naissance.",
+        "amount": "50 % des factures, plafonnée à 100 € par enfant (une fois)",
+        "requirements": [
+          {
+            "type": "doc",
+            "label": "Le formulaire de demande complété"
+          },
+          {
+            "type": "doc",
+            "label": "La ou les facture(s) d'achat au nom du demandeur"
+          }
+        ],
+        "steps": [
+          "Téléchargez le formulaire sur le site de Jurbise ou demandez-le au service Finances",
+          "Envoyez-le avec les factures au service Finances de Jurbise (065/37.74.23, compta@commune-jurbise.be)",
+          "La commune verse la prime sur votre compte"
+        ]
+      },
+      "de": {
+        "title": "Prime couches lavables (Prämie für Stoffwindeln, Jurbise)",
+        "desc": "Jurbise erstattet die Hälfte Ihrer Ausgaben für Stoffwindeln, bis zu 100 € pro Kind, einmalig.",
+        "deadline": "Antrag, bevor das Kind 2½ Jahre alt ist; Rechnungen dürfen bis 3 Monate vor der Geburt datieren.",
+        "amount": "50 % der Rechnungen, höchstens 100 € pro Kind (einmalig)",
+        "requirements": [
+          {
+            "type": "doc",
+            "label": "Das ausgefüllte Antragsformular"
+          },
+          {
+            "type": "doc",
+            "label": "Die Kaufrechnung(en) auf den Namen des Antragstellers"
+          }
+        ],
+        "steps": [
+          "Laden Sie das Formular von der Website von Jurbise herunter oder holen Sie es beim Finanzdienst ab",
+          "Senden Sie es mit den Rechnungen an den Finanzdienst von Jurbise (065 37 74 23, compta@commune-jurbise.be)",
+          "Die Gemeinde überweist die Prämie auf Ihr Konto"
+        ]
+      }
+    },
+    "eligibility": {
+      "checked": "29 Nov 2026",
+      "source_url": [
+        "https://www.jurbise.be/ma-commune/services-communaux/service-finances-taxes-marches-publics/primes-communales",
+        "https://www.jurbise.be/ma-commune/services-communaux/service-finances-taxes-marches-publics/acj-primelanges.pdf"
+      ],
+      "conditions": {
+        "en": [
+          "The mother, father, legal guardian or another person authorised by an administrative or court decision applies for a child under 2½.",
+          "Applicant and child are entered in Jurbise's population register on the date of the application.",
+          "One premium per child, capped at €100, within the commune's budget."
+        ],
+        "nl": [
+          "De moeder, vader, wettelijke voogd of een andere persoon aangewezen door een administratieve of gerechtelijke beslissing vraagt aan voor een kind jonger dan 2,5 jaar.",
+          "Aanvrager en kind zijn op de datum van de aanvraag ingeschreven in het bevolkingsregister van Jurbise.",
+          "Eén premie per kind, maximaal €100, binnen het budget van de gemeente."
+        ],
+        "fr": [
+          "La mère, le père, le tuteur légal ou toute personne habilitée par une décision administrative ou judiciaire introduit la demande pour un enfant de moins de 2 ans et demi.",
+          "Le demandeur et l'enfant sont inscrits au registre de la population de Jurbise à la date de la demande.",
+          "Une seule prime par enfant, plafonnée à 100 €, dans les limites du budget communal."
+        ],
+        "de": [
+          "Mutter, Vater, gesetzlicher Vormund oder eine durch Verwaltungs- oder Gerichtsentscheid befugte Person beantragt für ein Kind unter 2½ Jahren.",
+          "Antragsteller und Kind sind am Tag des Antrags im Bevölkerungsregister von Jurbise eingetragen.",
+          "Eine Prämie pro Kind, höchstens 100 €, im Rahmen des Gemeindebudgets."
+        ]
+      },
+      "statuses": {
+        "intl-student": {
+          "verdict": "no",
+          "text": {
+            "en": "Not open to you: you must be in the population register, and a temporary study permit puts you in the foreigners' register.",
+            "nl": "Niet voor jou: je moet in het bevolkingsregister staan, en met een tijdelijke verblijfsvergunning voor studies sta je in het vreemdelingenregister.",
+            "fr": "Pas accessible : il faut être inscrit(e) au registre de la population, et un titre de séjour temporaire pour études vous inscrit au registre des étrangers.",
+            "de": "Nicht für Sie: Sie müssen im Bevölkerungsregister stehen, und eine vorübergehende Aufenthaltserlaubnis zum Studium führt ins Fremdenregister."
+          }
+        }
+      }
+    }
   }
 ]
