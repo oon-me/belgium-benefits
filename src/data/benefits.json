@@ -77125,5 +77125,961 @@
         }
       }
     }
+  },
+  {
+    "id": 612,
+    "category": "housing",
+    "situations": [
+      "buying-home"
+    ],
+    "region": [
+      "Wallonia"
+    ],
+    "communes": [
+      "25015"
+    ],
+    "institution": "Commune de Braine-le-Château",
+    "verified": "30 Nov 2026",
+    "status": "verified",
+    "source_url": "https://www.braine-le-chateau.be/ma-commune/services-communaux/energie/energie",
+    "content": {
+      "en": {
+        "title": "Prime communale audit énergétique (Energy Audit Premium, Braine-le-Château)",
+        "desc": "Braine-le-Château adds €250 to the Walloon premium when an approved auditor carries out a PAE2 home energy audit.",
+        "deadline": "Apply within 9 months of the audit invoice.",
+        "amount": "€250 per audit (less if the commune and regional premiums together would exceed the invoice)",
+        "requirements": [
+          {
+            "type": "doc",
+            "label": "The commune's application form"
+          },
+          {
+            "type": "doc",
+            "label": "The original invoice of the approved auditor (category R1: also the Walloon premium award letter)"
+          }
+        ],
+        "steps": [
+          "Have a PAE2 audit carried out by an auditor approved by the Walloon Region",
+          "Fill in the commune's application form from the Braine-le-Château website",
+          "Send it with the auditor's original invoice to the commune (02 366 90 93, info@braine-le-chateau.be)",
+          "After the College's decision, the commune pays the premium to your account"
+        ]
+      },
+      "nl": {
+        "title": "Prime communale audit énergétique (gemeentelijke auditpremie, Braine-le-Château)",
+        "desc": "Braine-le-Château legt €250 bovenop de Waalse premie wanneer een erkende auditeur een PAE2-energieaudit van je woning uitvoert.",
+        "deadline": "Aanvragen binnen 9 maanden na de factuur van de audit.",
+        "amount": "€250 per audit (minder als gemeentelijke en gewestelijke premie samen de factuur zouden overschrijden)",
+        "requirements": [
+          {
+            "type": "doc",
+            "label": "Het aanvraagformulier van de gemeente"
+          },
+          {
+            "type": "doc",
+            "label": "De originele factuur van de erkende auditeur (categorie R1: ook de toekenningsbrief van de Waalse premie)"
+          }
+        ],
+        "steps": [
+          "Laat een PAE2-audit uitvoeren door een auditeur erkend door het Waals Gewest",
+          "Vul het aanvraagformulier van de gemeente in (website van Braine-le-Château)",
+          "Stuur het met de originele factuur van de auditeur naar de gemeente (02 366 90 93, info@braine-le-chateau.be)",
+          "Na de beslissing van het college stort de gemeente de premie op je rekening"
+        ]
+      },
+      "fr": {
+        "title": "Prime communale audit énergétique (Braine-le-Château)",
+        "desc": "Braine-le-Château ajoute 250 € à la prime wallonne lorsqu'un auditeur agréé réalise l'audit énergétique PAE2 de votre logement.",
+        "deadline": "Demande dans les 9 mois de la facture de l'audit.",
+        "amount": "250 € par audit (moins si les primes communale et régionale cumulées dépassent la facture)",
+        "requirements": [
+          {
+            "type": "doc",
+            "label": "Le formulaire de demande de la commune"
+          },
+          {
+            "type": "doc",
+            "label": "La facture originale de l'auditeur agréé (catégorie R1 : aussi la notification d'octroi de la prime régionale)"
+          }
+        ],
+        "steps": [
+          "Faites réaliser un audit PAE2 par un auditeur agréé par la Région wallonne",
+          "Complétez le formulaire de demande de la commune (site de Braine-le-Château)",
+          "Envoyez-le avec la facture originale de l'auditeur à la commune (02 366 90 93, info@braine-le-chateau.be)",
+          "Après décision du Collège, la commune verse la prime sur votre compte"
+        ]
+      },
+      "de": {
+        "title": "Prime communale audit énergétique (Gemeindeprämie Energieaudit, Braine-le-Château)",
+        "desc": "Braine-le-Château legt 250 € auf die wallonische Prämie, wenn ein zugelassener Auditor ein PAE2-Energieaudit Ihrer Wohnung durchführt.",
+        "deadline": "Antrag innerhalb von 9 Monaten nach der Auditrechnung.",
+        "amount": "250 € pro Audit (weniger, wenn Gemeinde- und Regionalprämie zusammen die Rechnung übersteigen würden)",
+        "requirements": [
+          {
+            "type": "doc",
+            "label": "Das Antragsformular der Gemeinde"
+          },
+          {
+            "type": "doc",
+            "label": "Die Originalrechnung des zugelassenen Auditors (Kategorie R1: auch der Bewilligungsbescheid der Regionalprämie)"
+          }
+        ],
+        "steps": [
+          "Lassen Sie ein PAE2-Audit von einem von der Wallonischen Region zugelassenen Auditor durchführen",
+          "Füllen Sie das Antragsformular der Gemeinde aus (Website von Braine-le-Château)",
+          "Senden Sie es mit der Originalrechnung des Auditors an die Gemeinde (02 366 90 93, info@braine-le-chateau.be)",
+          "Nach dem Beschluss des Kollegiums überweist die Gemeinde die Prämie auf Ihr Konto"
+        ]
+      }
+    },
+    "eligibility": {
+      "checked": "30 Nov 2026",
+      "source_url": [
+        "https://www.braine-le-chateau.be/ma-commune/services-communaux/energie/energie/documentations/reglement_prime_audit.pdf/@@download/file/octroi_prime_audit_r%C3%A8glement_CC20250312.pdf"
+      ],
+      "conditions": {
+        "en": [
+          "The applicant is a natural person aged 18 or over (or an emancipated minor) holding a real right on the home (owner, usufructuary, bare owner…).",
+          "The home is in Braine-le-Château and the PAE2 audit is done by an auditor approved by the Walloon Region, invoiced after 12 March 2025's regulation took effect.",
+          "One premium per applicant, for one home, per year, within the commune's budget (applications are handled in order of arrival)."
+        ],
+        "nl": [
+          "De aanvrager is een natuurlijk persoon van minstens 18 jaar (of ontvoogde minderjarige) met een zakelijk recht op de woning (eigenaar, vruchtgebruiker, blote eigenaar…).",
+          "De woning ligt in Braine-le-Château en de PAE2-audit gebeurt door een door het Waals Gewest erkende auditeur, gefactureerd na de inwerkingtreding van het reglement van 12 maart 2025.",
+          "Eén premie per aanvrager, voor één woning, per jaar, binnen het gemeentebudget (aanvragen in volgorde van ontvangst)."
+        ],
+        "fr": [
+          "Le demandeur est une personne physique de 18 ans au moins (ou mineur émancipé) titulaire d'un droit réel sur le logement (propriétaire, usufruitier, nu-propriétaire…).",
+          "Le logement est situé à Braine-le-Château et l'audit PAE2 est réalisé par un auditeur agréé par la Région wallonne, facturé après l'entrée en vigueur du règlement du 12 mars 2025.",
+          "Une seule prime par demandeur, pour un seul logement et par an, dans les limites du budget communal (ordre chronologique des dossiers complets)."
+        ],
+        "de": [
+          "Antragsteller ist eine natürliche Person ab 18 Jahren (oder ein für mündig erklärter Minderjähriger) mit einem dinglichen Recht an der Wohnung (Eigentümer, Nießbraucher, bloßer Eigentümer…).",
+          "Die Wohnung liegt in Braine-le-Château und das PAE2-Audit wird von einem von der Wallonischen Region zugelassenen Auditor durchgeführt und nach Inkrafttreten der Regelung vom 12. März 2025 abgerechnet.",
+          "Eine Prämie pro Antragsteller, für eine Wohnung, pro Jahr, im Rahmen des Gemeindebudgets (Bearbeitung in Eingangsreihenfolge)."
+        ]
+      }
+    }
+  },
+  {
+    "id": 613,
+    "category": "health",
+    "situations": [
+      "health-issue"
+    ],
+    "region": [
+      "Flanders"
+    ],
+    "communes": [
+      "13053"
+    ],
+    "institution": "Lokaal bestuur Laakdal",
+    "verified": "30 Nov 2026",
+    "status": "verified",
+    "source_url": "https://www.laakdal.be/mantelzorgpremie",
+    "content": {
+      "en": {
+        "title": "Mantelzorgpremie (Carer Premium, Laakdal)",
+        "desc": "Laakdal pays €20 a month, once a year, to a resident with a recognised care need who is cared for at home by one or more informal carers.",
+        "deadline": "Apply by 31 December of the year the premium is for.",
+        "amount": "€20 per month, paid yearly (up to €240 a year)",
+        "requirements": [
+          {
+            "type": "doc",
+            "label": "The application form, signed by the person cared for and the carer"
+          },
+          {
+            "type": "doc",
+            "label": "A care-need certificate: Groeipakket care supplement (under 21) or FPS Social Security disability recognition with at least 12 points on reduced self-reliance (18 and over)"
+          }
+        ],
+        "steps": [
+          "Get the application form at the Zorgloket or via Laakdal's e-loket",
+          "The person cared for (or their legal representative) and the carer sign it together",
+          "Hand it in with the care-need certificate at the Zorgloket (Markt 19, 013 67 01 10, zorgloket@laakdal.be)",
+          "After approval in February, the premium is paid to the account of the person cared for"
+        ]
+      },
+      "nl": {
+        "title": "Mantelzorgpremie (Laakdal)",
+        "desc": "Laakdal betaalt €20 per maand, jaarlijks uitgekeerd, aan een zorgbehoevende inwoner die thuis door een of meer mantelzorgers wordt verzorgd.",
+        "deadline": "Aanvragen uiterlijk op 31 december van het jaar waarvoor de premie bedoeld is.",
+        "amount": "€20 per maand, jaarlijks uitbetaald (tot €240 per jaar)",
+        "requirements": [
+          {
+            "type": "doc",
+            "label": "Het aanvraagformulier, ondertekend door zorgbehoevende en mantelzorger"
+          },
+          {
+            "type": "doc",
+            "label": "Een attest van zorgnood: zorgtoeslag Groeipakket (jonger dan 21) of attest erkenning handicap FOD Sociale Zekerheid met minstens 12 punten zelfredzaamheid (vanaf 18)"
+          }
+        ],
+        "steps": [
+          "Haal het aanvraagformulier bij het Zorgloket of via het e-loket van Laakdal",
+          "De zorgbehoevende (of wettelijke vertegenwoordiger) en de mantelzorger ondertekenen het samen",
+          "Dien het met het attest van zorgnood in bij het Zorgloket (Markt 19, 013 67 01 10, zorgloket@laakdal.be)",
+          "Na goedkeuring in februari wordt de premie gestort op de rekening van de zorgbehoevende"
+        ]
+      },
+      "fr": {
+        "title": "Mantelzorgpremie (prime pour aidant proche, Laakdal)",
+        "desc": "Laakdal verse 20 € par mois, payés une fois par an, à l'habitant dépendant soigné à domicile par un ou plusieurs aidants proches.",
+        "deadline": "Demande au plus tard le 31 décembre de l'année concernée.",
+        "amount": "20 € par mois, payés annuellement (jusqu'à 240 € par an)",
+        "requirements": [
+          {
+            "type": "doc",
+            "label": "Le formulaire de demande signé par la personne aidée et l'aidant"
+          },
+          {
+            "type": "doc",
+            "label": "Une attestation de besoin de soins : supplément de soins du Groeipakket (moins de 21 ans) ou reconnaissance de handicap du SPF Sécurité sociale avec au moins 12 points d'autonomie (dès 18 ans)"
+          }
+        ],
+        "steps": [
+          "Procurez-vous le formulaire au Zorgloket ou via l'e-guichet de Laakdal",
+          "La personne aidée (ou son représentant légal) et l'aidant le signent ensemble",
+          "Remettez-le avec l'attestation de besoin de soins au Zorgloket (Markt 19, 013 67 01 10, zorgloket@laakdal.be)",
+          "Après approbation en février, la prime est versée sur le compte de la personne aidée"
+        ]
+      },
+      "de": {
+        "title": "Mantelzorgpremie (Prämie für pflegende Angehörige, Laakdal)",
+        "desc": "Laakdal zahlt 20 € pro Monat, einmal jährlich ausgezahlt, an einen pflegebedürftigen Einwohner, der zu Hause von einem oder mehreren pflegenden Angehörigen versorgt wird.",
+        "deadline": "Antrag spätestens am 31. Dezember des betreffenden Jahres.",
+        "amount": "20 € pro Monat, jährlich ausgezahlt (bis zu 240 € pro Jahr)",
+        "requirements": [
+          {
+            "type": "doc",
+            "label": "Das Antragsformular, unterschrieben von der gepflegten Person und dem pflegenden Angehörigen"
+          },
+          {
+            "type": "doc",
+            "label": "Eine Bescheinigung über den Pflegebedarf: Pflegezuschlag des Groeipakket (unter 21) oder Anerkennung einer Behinderung durch den FÖD Soziale Sicherheit mit mindestens 12 Punkten Selbständigkeit (ab 18)"
+          }
+        ],
+        "steps": [
+          "Holen Sie das Antragsformular beim Zorgloket oder über das E-Loket von Laakdal",
+          "Die pflegebedürftige Person (oder ihr gesetzlicher Vertreter) und der pflegende Angehörige unterschreiben es gemeinsam",
+          "Reichen Sie es mit der Bescheinigung über den Pflegebedarf beim Zorgloket ein (Markt 19, 013 67 01 10, zorgloket@laakdal.be)",
+          "Nach der Genehmigung im Februar wird die Prämie auf das Konto der pflegebedürftigen Person überwiesen"
+        ]
+      }
+    },
+    "eligibility": {
+      "checked": "30 Nov 2026",
+      "source_url": [
+        "https://www.laakdal.be/mantelzorgpremie",
+        "https://laakdal.be/sites/default/files/2025-10/Reglement-mantelzorgpremie-RMW-20250924.pdf"
+      ],
+      "conditions": {
+        "en": [
+          "The person cared for lives in Laakdal and has been domiciled there for at least 1 year on the application date (children under 1: since birth), and does not live permanently in a residential institution.",
+          "Care need: under 18, a Groeipakket care supplement with at least 4 points in pillar 1 or 6 points in all three pillars; 18-21, that or an FPS Social Security certificate with at least 12 points on reduced self-reliance; 21 and over, the FPS certificate.",
+          "The carer is an adult who regularly supports the person at home; the person cared for cannot also be a carer receiving this premium for someone else."
+        ],
+        "nl": [
+          "De zorgbehoevende verblijft in Laakdal en is er op de aanvraagdatum minstens 1 jaar gedomicilieerd (kinderen jonger dan 1 jaar: vanaf de geboorte), en verblijft niet permanent in een residentiële instelling.",
+          "Zorgnood: jonger dan 18, zorgtoeslag met minstens 4 punten in pijler 1 of 6 punten over de drie pijlers; 18-21 jaar, dat of een attest FOD Sociale Zekerheid met minstens 12 punten vermindering van zelfredzaamheid; vanaf 21 jaar, het attest van de FOD.",
+          "De mantelzorger is meerderjarig en ondersteunt de zorgbehoevende regelmatig thuis; de zorgbehoevende kan zelf geen mantelzorger zijn voor iemand anders."
+        ],
+        "fr": [
+          "La personne aidée vit à Laakdal et y est domiciliée depuis au moins 1 an à la date de la demande (enfants de moins d'1 an : depuis la naissance), et ne réside pas en permanence en institution.",
+          "Besoin de soins : moins de 18 ans, supplément de soins d'au moins 4 points au pilier 1 ou 6 points sur les trois piliers ; 18-21 ans, cela ou une attestation du SPF Sécurité sociale d'au moins 12 points de réduction d'autonomie ; dès 21 ans, l'attestation du SPF.",
+          "L'aidant est majeur et soutient régulièrement la personne à domicile ; la personne aidée ne peut pas elle-même être aidant pour quelqu'un d'autre."
+        ],
+        "de": [
+          "Die gepflegte Person wohnt in Laakdal und ist dort am Antragstag seit mindestens 1 Jahr gemeldet (Kinder unter 1 Jahr: seit der Geburt) und lebt nicht dauerhaft in einer Einrichtung.",
+          "Pflegebedarf: unter 18 ein Pflegezuschlag mit mindestens 4 Punkten in Säule 1 oder 6 Punkten in allen drei Säulen; 18-21 Jahre dies oder eine Bescheinigung des FÖD Soziale Sicherheit mit mindestens 12 Punkten verminderter Selbständigkeit; ab 21 die FÖD-Bescheinigung.",
+          "Der pflegende Angehörige ist volljährig und unterstützt die Person regelmäßig zu Hause; die gepflegte Person kann selbst nicht pflegender Angehöriger für jemand anderen sein."
+        ]
+      }
+    }
+  },
+  {
+    "id": 614,
+    "category": "family",
+    "situations": [
+      "children",
+      "pregnancy"
+    ],
+    "region": [
+      "Flanders"
+    ],
+    "communes": [
+      "13053"
+    ],
+    "institution": "Lokaal bestuur Laakdal",
+    "verified": "30 Nov 2026",
+    "status": "verified",
+    "source_url": "https://www.laakdal.be/afval-milieu/premies/herbruikbare-luiers",
+    "request_url": "https://www.laakdal.be/form/subsidies-voor-herbruikbare-luie",
+    "content": {
+      "en": {
+        "title": "Premie herbruikbare luiers (Reusable Nappies Premium, Laakdal)",
+        "desc": "Laakdal refunds half of what you pay to buy or rent reusable nappies, up to €125, once per child under 2.",
+        "deadline": "Apply before the child turns 2; the invoice may be at most 1 year old.",
+        "amount": "50% of the purchase or rental price, up to €125 per child (once)",
+        "requirements": [
+          {
+            "type": "doc",
+            "label": "The purchase or rental invoice showing price and date"
+          },
+          {
+            "type": "doc",
+            "label": "A copy of the child's birth certificate"
+          }
+        ],
+        "steps": [
+          "Fill in the online form 'Subsidies voor herbruikbare luiers' on the Laakdal website",
+          "Upload the invoice and a copy of the birth certificate",
+          "The commune pays the premium to your account (questions: Omgeving, 013 67 01 10, omgeving@laakdal.be)"
+        ]
+      },
+      "nl": {
+        "title": "Premie herbruikbare luiers (Laakdal)",
+        "desc": "Laakdal betaalt de helft terug van wat je betaalt voor de aankoop of huur van herbruikbare luiers, tot €125, één keer per kind jonger dan 2 jaar.",
+        "deadline": "Aanvragen voor het kind 2 jaar wordt; de factuur mag maximaal 1 jaar oud zijn.",
+        "amount": "50% van de aankoop- of huurprijs, maximaal €125 per kind (eenmalig)",
+        "requirements": [
+          {
+            "type": "doc",
+            "label": "Het aankoopbewijs of de huurfactuur met prijs en datum"
+          },
+          {
+            "type": "doc",
+            "label": "Een kopie van het geboortebewijs van het kind"
+          }
+        ],
+        "steps": [
+          "Vul het online formulier 'Subsidies voor herbruikbare luiers' in op de website van Laakdal",
+          "Laad de factuur en een kopie van het geboortebewijs op",
+          "De gemeente stort de premie op je rekening (vragen: Omgeving, 013 67 01 10, omgeving@laakdal.be)"
+        ]
+      },
+      "fr": {
+        "title": "Premie herbruikbare luiers (prime couches réutilisables, Laakdal)",
+        "desc": "Laakdal rembourse la moitié de l'achat ou de la location de couches réutilisables, jusqu'à 125 €, une fois par enfant de moins de 2 ans.",
+        "deadline": "Demande avant les 2 ans de l'enfant ; la facture date d'un an au plus.",
+        "amount": "50 % du prix d'achat ou de location, au maximum 125 € par enfant (une fois)",
+        "requirements": [
+          {
+            "type": "doc",
+            "label": "La preuve d'achat ou la facture de location avec prix et date"
+          },
+          {
+            "type": "doc",
+            "label": "Une copie de l'acte de naissance de l'enfant"
+          }
+        ],
+        "steps": [
+          "Complétez le formulaire en ligne « Subsidies voor herbruikbare luiers » sur le site de Laakdal",
+          "Joignez la facture et une copie de l'acte de naissance",
+          "La commune verse la prime sur votre compte (questions : Omgeving, 013 67 01 10, omgeving@laakdal.be)"
+        ]
+      },
+      "de": {
+        "title": "Premie herbruikbare luiers (Prämie für Mehrwegwindeln, Laakdal)",
+        "desc": "Laakdal erstattet die Hälfte des Kauf- oder Mietpreises für Mehrwegwindeln, bis zu 125 €, einmal pro Kind unter 2 Jahren.",
+        "deadline": "Antrag, bevor das Kind 2 Jahre alt ist; die Rechnung darf höchstens 1 Jahr alt sein.",
+        "amount": "50 % des Kauf- oder Mietpreises, höchstens 125 € pro Kind (einmalig)",
+        "requirements": [
+          {
+            "type": "doc",
+            "label": "Der Kaufbeleg oder die Mietrechnung mit Preis und Datum"
+          },
+          {
+            "type": "doc",
+            "label": "Eine Kopie der Geburtsurkunde des Kindes"
+          }
+        ],
+        "steps": [
+          "Füllen Sie das Online-Formular „Subsidies voor herbruikbare luiers“ auf der Website von Laakdal aus",
+          "Laden Sie die Rechnung und eine Kopie der Geburtsurkunde hoch",
+          "Die Gemeinde überweist die Prämie auf Ihr Konto (Fragen: Omgeving, 013 67 01 10, omgeving@laakdal.be)"
+        ]
+      }
+    },
+    "eligibility": {
+      "checked": "30 Nov 2026",
+      "source_url": [
+        "https://www.laakdal.be/afval-milieu/premies/herbruikbare-luiers"
+      ],
+      "conditions": {
+        "en": [
+          "For residents of Laakdal; the father, mother or legal guardian of the child applies.",
+          "The child is under 2; the purchase or rental invoice is at most 1 year old.",
+          "Once per child: 50% of the purchase or rental amount, up to €125."
+        ],
+        "nl": [
+          "Voor inwoners van Laakdal; de vader, moeder of wettelijke voogd van het kind vraagt aan.",
+          "Het kind is jonger dan 2 jaar; het aankoopbewijs of de huurfactuur is maximaal 1 jaar oud.",
+          "Eén keer per kind: 50% van het aankoop- of huurbedrag, maximaal €125."
+        ],
+        "fr": [
+          "Pour les habitants de Laakdal ; le père, la mère ou le tuteur légal de l'enfant introduit la demande.",
+          "L'enfant a moins de 2 ans ; la preuve d'achat ou la facture de location date d'un an au plus.",
+          "Une fois par enfant : 50 % du montant d'achat ou de location, au maximum 125 €."
+        ],
+        "de": [
+          "Für Einwohner von Laakdal; Vater, Mutter oder gesetzlicher Vormund des Kindes stellt den Antrag.",
+          "Das Kind ist jünger als 2 Jahre; Kaufbeleg oder Mietrechnung ist höchstens 1 Jahr alt.",
+          "Einmal pro Kind: 50 % des Kauf- oder Mietbetrags, höchstens 125 €."
+        ]
+      }
+    }
+  },
+  {
+    "id": 615,
+    "category": "health",
+    "situations": [
+      "health-issue"
+    ],
+    "region": [
+      "Flanders"
+    ],
+    "communes": [
+      "42010"
+    ],
+    "institution": "OCMW Laarne",
+    "verified": "30 Nov 2026",
+    "status": "verified",
+    "source_url": "https://www.laarne.be/mantelzorgpremie",
+    "content": {
+      "en": {
+        "title": "Mantelzorgpremie (Carer Premium, Laarne)",
+        "desc": "Laarne's OCMW pays €200 a year to one informal carer of a Laarne resident with a recognised care need who lives at home.",
+        "deadline": "Apply each year, at the latest within the year for that calendar year.",
+        "amount": "€200 per year",
+        "requirements": [
+          {
+            "type": "doc",
+            "label": "The application form signed by the carer and the person cared for"
+          },
+          {
+            "type": "id",
+            "label": "Copies of both identity cards and of the carer's bank card"
+          },
+          {
+            "type": "doc",
+            "label": "A care-need certificate (FPS Social Security at least 7 points, Groeipakket care supplement at least 6 points, or a BelRAI Screener score)"
+          }
+        ],
+        "steps": [
+          "Make an appointment with the social service of OCMW Laarne (Nerenweg 3, 09 365 46 90, sociale.dienst@laarne.be) or the mantel- en thuiszorg service of the Zorgband",
+          "At a joint appointment (home visit or office) with the carer and the person cared for, hand in the signed form and documents",
+          "The OCMW pays the premium to the carer's account"
+        ]
+      },
+      "nl": {
+        "title": "Mantelzorgpremie (Laarne)",
+        "desc": "Het OCMW van Laarne betaalt €200 per jaar aan één mantelzorger van een zorgbehoevende inwoner van Laarne die thuis woont.",
+        "deadline": "Jaarlijks aanvragen, uiterlijk binnen het jaar voor dat kalenderjaar.",
+        "amount": "€200 per jaar",
+        "requirements": [
+          {
+            "type": "doc",
+            "label": "Het aanvraagformulier, ondertekend door mantelzorger en zorgbehoevende"
+          },
+          {
+            "type": "id",
+            "label": "Kopie van beide identiteitskaarten en van de bankkaart van de mantelzorger"
+          },
+          {
+            "type": "doc",
+            "label": "Een attest van zorgbehoevendheid (FOD Sociale Zekerheid minstens 7 punten, zorgtoeslag Groeipakket minstens 6 punten of een BelRAI Screener-score)"
+          }
+        ],
+        "steps": [
+          "Maak een afspraak met de sociale dienst van OCMW Laarne (Nerenweg 3, 09 365 46 90, sociale.dienst@laarne.be) of de dienst mantel- en thuiszorg van de Zorgband",
+          "Breng op een gezamenlijke afspraak (huisbezoek of kantoor) met mantelzorger en zorgbehoevende het ondertekende formulier en de documenten mee",
+          "Het OCMW stort de premie op de rekening van de mantelzorger"
+        ]
+      },
+      "fr": {
+        "title": "Mantelzorgpremie (prime pour aidant proche, Laarne)",
+        "desc": "Le CPAS de Laarne verse 200 € par an à un aidant proche d'un habitant de Laarne dépendant qui vit à domicile.",
+        "deadline": "Demande chaque année, au plus tard dans l'année pour l'année civile concernée.",
+        "amount": "200 € par an",
+        "requirements": [
+          {
+            "type": "doc",
+            "label": "Le formulaire de demande signé par l'aidant et la personne aidée"
+          },
+          {
+            "type": "id",
+            "label": "Copies des deux cartes d'identité et de la carte bancaire de l'aidant"
+          },
+          {
+            "type": "doc",
+            "label": "Une attestation de besoin de soins (SPF Sécurité sociale au moins 7 points, supplément de soins Groeipakket au moins 6 points ou score BelRAI Screener)"
+          }
+        ],
+        "steps": [
+          "Prenez rendez-vous avec le service social du CPAS de Laarne (Nerenweg 3, 09 365 46 90, sociale.dienst@laarne.be) ou le service d'aide à domicile de la Zorgband",
+          "Lors d'un rendez-vous commun (visite à domicile ou bureau) avec l'aidant et la personne aidée, remettez le formulaire signé et les documents",
+          "Le CPAS verse la prime sur le compte de l'aidant"
+        ]
+      },
+      "de": {
+        "title": "Mantelzorgpremie (Prämie für pflegende Angehörige, Laarne)",
+        "desc": "Das ÖSHZ Laarne zahlt 200 € pro Jahr an einen pflegenden Angehörigen eines pflegebedürftigen Einwohners von Laarne, der zu Hause lebt.",
+        "deadline": "Antrag jedes Jahr, spätestens innerhalb des Jahres für das betreffende Kalenderjahr.",
+        "amount": "200 € pro Jahr",
+        "requirements": [
+          {
+            "type": "doc",
+            "label": "Das Antragsformular, unterschrieben von pflegendem Angehörigen und gepflegter Person"
+          },
+          {
+            "type": "id",
+            "label": "Kopien beider Personalausweise und der Bankkarte des pflegenden Angehörigen"
+          },
+          {
+            "type": "doc",
+            "label": "Eine Bescheinigung über den Pflegebedarf (FÖD Soziale Sicherheit mindestens 7 Punkte, Pflegezuschlag Groeipakket mindestens 6 Punkte oder BelRAI-Screener-Wert)"
+          }
+        ],
+        "steps": [
+          "Vereinbaren Sie einen Termin beim Sozialdienst des ÖSHZ Laarne (Nerenweg 3, 09 365 46 90, sociale.dienst@laarne.be) oder beim Dienst mantel- en thuiszorg der Zorgband",
+          "Bringen Sie zum gemeinsamen Termin (Hausbesuch oder Büro) mit pflegendem Angehörigen und gepflegter Person das unterschriebene Formular und die Unterlagen mit",
+          "Das ÖSHZ überweist die Prämie auf das Konto des pflegenden Angehörigen"
+        ]
+      }
+    },
+    "eligibility": {
+      "checked": "30 Nov 2026",
+      "source_url": [
+        "https://www.laarne.be/mantelzorgpremie"
+      ],
+      "conditions": {
+        "en": [
+          "The person cared for is domiciled and lives in Laarne, at home (day centre, boarding school or short stay up to 3 months counts as home; a nursing home does not).",
+          "The person cared for has a valid certificate for the year: FPS Social Security at least 7 points, Groeipakket care supplement at least 6 points over 3 pillars, or a BelRAI Screener score of at least 12/30 (or 5/12 ADL+IADL, or 3-4/6 cognition).",
+          "The carer is an adult with a provable family or emotional tie (need not live in Laarne; for a child under 18, only the (foster) parent or guardian); one premium per carer and per person cared for each year."
+        ],
+        "nl": [
+          "De zorgbehoevende is gedomicilieerd en woont in Laarne, thuis (dagcentrum, internaat of kortverblijf tot 3 maanden geldt als thuis; een woonzorgcentrum niet).",
+          "De zorgbehoevende heeft een geldig attest voor het jaar: FOD Sociale Zekerheid minstens 7 punten, zorgtoeslag minstens 6 punten over 3 pijlers, of BelRAI Screener minstens 12/30 (of 5/12 ADL+IADL, of 3-4/6 cognitie).",
+          "De mantelzorger is meerderjarig met een aantoonbare familiale of affectieve band (hoeft geen inwoner van Laarne te zijn; bij een min-18-jarige enkel de (pleeg)ouder of voogd); één premie per mantelzorger en per zorgbehoevende per jaar."
+        ],
+        "fr": [
+          "La personne aidée est domiciliée et vit à Laarne, à domicile (centre de jour, internat ou court séjour jusqu'à 3 mois comptent comme domicile ; une maison de repos non).",
+          "La personne aidée a une attestation valable pour l'année : SPF Sécurité sociale au moins 7 points, supplément de soins au moins 6 points sur 3 piliers, ou BelRAI Screener d'au moins 12/30 (ou 5/12 AVQ+AIVQ, ou 3-4/6 cognition).",
+          "L'aidant est majeur avec un lien familial ou affectif prouvable (pas besoin d'habiter Laarne ; pour un enfant de moins de 18 ans, seulement le parent (d'accueil) ou tuteur) ; une prime par aidant et par personne aidée et par an."
+        ],
+        "de": [
+          "Die gepflegte Person ist in Laarne gemeldet und wohnt dort zu Hause (Tageszentrum, Internat oder Kurzaufenthalt bis 3 Monate gelten als Zuhause; ein Wohn- und Pflegezentrum nicht).",
+          "Die gepflegte Person hat eine für das Jahr gültige Bescheinigung: FÖD Soziale Sicherheit mindestens 7 Punkte, Pflegezuschlag mindestens 6 Punkte über 3 Säulen oder BelRAI-Screener mindestens 12/30 (oder 5/12 ADL+IADL oder 3-4/6 Kognition).",
+          "Der pflegende Angehörige ist volljährig mit nachweisbarer familiärer oder emotionaler Bindung (muss nicht in Laarne wohnen; bei Kindern unter 18 nur der (Pflege-)Elternteil oder Vormund); eine Prämie pro pflegendem Angehörigen und gepflegter Person pro Jahr."
+        ]
+      }
+    }
+  },
+  {
+    "id": 616,
+    "category": "housing",
+    "situations": [
+      "buying-home",
+      "renting"
+    ],
+    "region": [
+      "Flanders"
+    ],
+    "communes": [
+      "73042"
+    ],
+    "institution": "Gemeente Lanaken",
+    "verified": "30 Nov 2026",
+    "status": "verified",
+    "source_url": "https://www.lanaken.be/premie-inbraakpreventie",
+    "request_url": "https://eforms.lanaken.be/f/633",
+    "content": {
+      "en": {
+        "title": "Premie inbraakpreventie (Burglary Prevention Premium, Lanaken)",
+        "desc": "Lanaken pays 30% of the cost of burglary-proofing a home (locks, lighting, security glass…), up to €250, once per home.",
+        "deadline": "Apply before buying or installing; send the invoice within 4 months after the work.",
+        "amount": "30% of purchase and installation costs, up to €250 per home (once)",
+        "requirements": [
+          {
+            "type": "doc",
+            "label": "Proof of the non-indexed cadastral income and the age of the home (tenants: the owner's written consent)"
+          },
+          {
+            "type": "doc",
+            "label": "The invoice, proof of payment and a photo file of the work"
+          }
+        ],
+        "steps": [
+          "Apply via Lanaken's e-form before the purchase or installation (tenants: add the owner's written consent, plus proof of the cadastral income and age of the home)",
+          "Have an approved firm secure all entrances to the home",
+          "Within 4 months, send the invoice, proof of payment and photos of the work",
+          "After a check by the finance department, the college decides and pays the premium (Gemeentehuis, 089 730 730, info@lanaken.be)"
+        ]
+      },
+      "nl": {
+        "title": "Premie inbraakpreventie (Lanaken)",
+        "desc": "Lanaken betaalt 30% van de kosten om een woning tegen inbraak te beveiligen (sloten, verlichting, inbraakwerend glas…), tot €250, één keer per woning.",
+        "deadline": "Aanvragen vóór aankoop of plaatsing; factuur binnen 4 maanden na de werken bezorgen.",
+        "amount": "30% van de aankoop- en installatiekosten, maximaal €250 per woning (eenmalig)",
+        "requirements": [
+          {
+            "type": "doc",
+            "label": "Bewijs van het niet-geïndexeerd KI en de leeftijd van de woning (huurders: schriftelijk akkoord van de eigenaar)"
+          },
+          {
+            "type": "doc",
+            "label": "De factuur, het betalingsbewijs en een fotodossier van de werken"
+          }
+        ],
+        "steps": [
+          "Vraag aan via het e-formulier van Lanaken vóór de aankoop of plaatsing (huurders: met schriftelijk akkoord van de eigenaar, plus bewijs van KI en leeftijd van de woning)",
+          "Laat alle toegangen tot de woning beveiligen door een erkende firma",
+          "Bezorg binnen 4 maanden de factuur, het betalingsbewijs en een fotodossier",
+          "Na controle door de financiële dienst beslist het college en betaalt de premie uit (Gemeentehuis, 089 730 730, info@lanaken.be)"
+        ]
+      },
+      "fr": {
+        "title": "Premie inbraakpreventie (prime prévention cambriolage, Lanaken)",
+        "desc": "Lanaken paie 30 % du coût de la sécurisation d'un logement contre le cambriolage (serrures, éclairage, vitrage anti-effraction…), jusqu'à 250 €, une fois par logement.",
+        "deadline": "Demande avant l'achat ou le placement ; facture à fournir dans les 4 mois après les travaux.",
+        "amount": "30 % des frais d'achat et d'installation, au maximum 250 € par logement (une fois)",
+        "requirements": [
+          {
+            "type": "doc",
+            "label": "Preuve du revenu cadastral non indexé et de l'âge du logement (locataires : accord écrit du propriétaire)"
+          },
+          {
+            "type": "doc",
+            "label": "La facture, la preuve de paiement et un dossier photo des travaux"
+          }
+        ],
+        "steps": [
+          "Introduisez la demande via l'e-formulaire de Lanaken avant l'achat ou le placement (locataires : avec l'accord écrit du propriétaire, plus la preuve du RC et de l'âge du logement)",
+          "Faites sécuriser tous les accès du logement par une firme agréée",
+          "Dans les 4 mois, envoyez la facture, la preuve de paiement et des photos des travaux",
+          "Après contrôle du service financier, le collège décide et verse la prime (Gemeentehuis, 089 730 730, info@lanaken.be)"
+        ]
+      },
+      "de": {
+        "title": "Premie inbraakpreventie (Prämie Einbruchschutz, Lanaken)",
+        "desc": "Lanaken zahlt 30 % der Kosten für die Einbruchsicherung einer Wohnung (Schlösser, Beleuchtung, einbruchhemmendes Glas…), bis zu 250 €, einmal pro Wohnung.",
+        "deadline": "Antrag vor Kauf oder Einbau; Rechnung innerhalb von 4 Monaten nach den Arbeiten einreichen.",
+        "amount": "30 % der Kauf- und Einbaukosten, höchstens 250 € pro Wohnung (einmalig)",
+        "requirements": [
+          {
+            "type": "doc",
+            "label": "Nachweis des nicht indexierten Katastereinkommens und des Alters der Wohnung (Mieter: schriftliche Zustimmung des Eigentümers)"
+          },
+          {
+            "type": "doc",
+            "label": "Rechnung, Zahlungsnachweis und eine Fotodokumentation der Arbeiten"
+          }
+        ],
+        "steps": [
+          "Beantragen Sie die Prämie über das E-Formular von Lanaken vor Kauf oder Einbau (Mieter: mit schriftlicher Zustimmung des Eigentümers sowie Nachweis des Katastereinkommens und Alters der Wohnung)",
+          "Lassen Sie alle Zugänge der Wohnung von einer zugelassenen Firma sichern",
+          "Senden Sie innerhalb von 4 Monaten Rechnung, Zahlungsnachweis und Fotos der Arbeiten",
+          "Nach Prüfung durch die Finanzabteilung entscheidet das Kollegium und zahlt die Prämie aus (Gemeentehuis, 089 730 730, info@lanaken.be)"
+        ]
+      }
+    },
+    "eligibility": {
+      "checked": "30 Nov 2026",
+      "source_url": [
+        "https://www.lanaken.be/premie-inbraakpreventie"
+      ],
+      "conditions": {
+        "en": [
+          "The applicant is a private individual (no companies) who owns or rents a house or flat in Lanaken used as a private home.",
+          "The home is at least 10 years old and has a non-indexed cadastral income of at most €1,240; no premium has yet been granted for it.",
+          "An approved firm secures all entrances (lighting, security locks, door chains, security glass…); alarms, cameras, roller shutters and new windows or doors do not count."
+        ],
+        "nl": [
+          "De aanvrager is een particulier (geen vennootschap) die eigenaar of huurder is van een huis of appartement in Lanaken dat voor private huisvesting dient.",
+          "De woning is minstens 10 jaar oud en heeft een niet-geïndexeerd KI van maximaal €1.240; er is voor de woning nog geen premie toegekend.",
+          "Een erkende firma beveiligt alle toegangen (verlichting, veiligheidssloten, kierstandhouders, inbraakwerend glas…); alarm, camera's, rolluiken en nieuwe ramen of deuren komen niet in aanmerking."
+        ],
+        "fr": [
+          "Le demandeur est un particulier (pas de société), propriétaire ou locataire d'une maison ou d'un appartement à Lanaken servant de logement privé.",
+          "Le logement a au moins 10 ans et un revenu cadastral non indexé de 1.240 € au maximum ; aucune prime n'a encore été accordée pour ce logement.",
+          "Une firme agréée sécurise tous les accès (éclairage, serrures de sécurité, entrebâilleurs, vitrage anti-effraction…) ; alarmes, caméras, volets roulants et nouvelles fenêtres ou portes ne comptent pas."
+        ],
+        "de": [
+          "Antragsteller ist eine Privatperson (keine Gesellschaft), Eigentümer oder Mieter eines Hauses oder einer Wohnung in Lanaken, die privat bewohnt wird.",
+          "Die Wohnung ist mindestens 10 Jahre alt und hat ein nicht indexiertes Katastereinkommen von höchstens 1.240 €; für sie wurde noch keine Prämie gewährt.",
+          "Eine zugelassene Firma sichert alle Zugänge (Beleuchtung, Sicherheitsschlösser, Türspaltsperren, einbruchhemmendes Glas…); Alarmanlagen, Kameras, Rollläden und neue Fenster oder Türen zählen nicht."
+        ]
+      }
+    }
+  },
+  {
+    "id": 617,
+    "category": "health",
+    "situations": [
+      "health-issue"
+    ],
+    "region": [
+      "Flanders"
+    ],
+    "communes": [
+      "24059"
+    ],
+    "institution": "Stad Landen",
+    "verified": "30 Nov 2026",
+    "status": "verified",
+    "source_url": "https://www.landen.be/mantelzorgpremie",
+    "content": {
+      "en": {
+        "title": "Gemeentelijke mantelzorgpremie (Carer Voucher, Landen)",
+        "desc": "Landen gives carers of a resident who receives the Flemish care budget for severe care needs a gift voucher of €5 per month of care, up to €60 a year.",
+        "deadline": "For care year 2026: apply from 1 January to 28 February 2027.",
+        "amount": "€5 per month, up to €60 per year per person cared for, as a gift voucher for Landen shops and cafés (paid in June)",
+        "requirements": [
+          {
+            "type": "doc",
+            "label": "The signed application form"
+          },
+          {
+            "type": "doc",
+            "label": "Proof of the care budget received (health fund certificate or bank statement)"
+          }
+        ],
+        "steps": [
+          "Get the form at the town hall desk, at Welzijn (Huis van het Kind, Oscar Huysecomlaan 2a) or from the Landen website",
+          "Add proof of the care budget received the previous year",
+          "Hand it in at the town hall (Stationsstraat 29), at Welzijn or by e-mail to welzijn@landen.be (011 67 29 15)",
+          "The town sends the gift voucher in June"
+        ]
+      },
+      "nl": {
+        "title": "Gemeentelijke mantelzorgpremie - cadeaubon (Landen)",
+        "desc": "Landen geeft mantelzorgers van een inwoner met een zorgbudget voor zwaar zorgbehoevenden een cadeaubon van €5 per maand zorg, tot €60 per jaar.",
+        "deadline": "Voor zorgjaar 2026: aanvragen van 1 januari t.e.m. 28 februari 2027.",
+        "amount": "€5 per maand, maximaal €60 per jaar per zorgbehoevende, als cadeaubon voor Landense handels- en horecazaken (uitbetaald in juni)",
+        "requirements": [
+          {
+            "type": "doc",
+            "label": "Het ondertekende aanvraagformulier"
+          },
+          {
+            "type": "doc",
+            "label": "Bewijs van ontvangen zorgbudget (attest mutualiteit of bankafschrift)"
+          }
+        ],
+        "steps": [
+          "Haal het formulier aan de balie van het stadhuis, bij Welzijn (Huis van het Kind, Oscar Huysecomlaan 2a) of op de website van Landen",
+          "Voeg een bewijs toe van het zorgbudget dat het voorgaande jaar werd ontvangen",
+          "Dien het in aan de balie van het stadhuis (Stationsstraat 29), bij Welzijn of via welzijn@landen.be (011 67 29 15)",
+          "De stad bezorgt de cadeaubon in juni"
+        ]
+      },
+      "fr": {
+        "title": "Gemeentelijke mantelzorgpremie (chèque-cadeau pour aidant proche, Landen)",
+        "desc": "Landen offre aux aidants proches d'un habitant qui reçoit le budget flamand pour personnes fortement dépendantes un chèque-cadeau de 5 € par mois de soins, jusqu'à 60 € par an.",
+        "deadline": "Pour l'année de soins 2026 : demande du 1er janvier au 28 février 2027.",
+        "amount": "5 € par mois, au maximum 60 € par an par personne aidée, en chèque-cadeau pour les commerces et cafés de Landen (versé en juin)",
+        "requirements": [
+          {
+            "type": "doc",
+            "label": "Le formulaire de demande signé"
+          },
+          {
+            "type": "doc",
+            "label": "Preuve du budget de soins reçu (attestation de la mutualité ou extrait bancaire)"
+          }
+        ],
+        "steps": [
+          "Procurez-vous le formulaire au guichet de l'hôtel de ville, au service Welzijn (Huis van het Kind, Oscar Huysecomlaan 2a) ou sur le site de Landen",
+          "Joignez la preuve du budget de soins reçu l'année précédente",
+          "Déposez-le à l'hôtel de ville (Stationsstraat 29), au service Welzijn ou par e-mail à welzijn@landen.be (011 67 29 15)",
+          "La ville remet le chèque-cadeau en juin"
+        ]
+      },
+      "de": {
+        "title": "Gemeentelijke mantelzorgpremie (Geschenkgutschein für pflegende Angehörige, Landen)",
+        "desc": "Landen gibt pflegenden Angehörigen eines Einwohners, der das flämische Pflegebudget für schwer Pflegebedürftige erhält, einen Geschenkgutschein von 5 € pro Pflegemonat, bis zu 60 € pro Jahr.",
+        "deadline": "Für das Pflegejahr 2026: Antrag vom 1. Januar bis 28. Februar 2027.",
+        "amount": "5 € pro Monat, höchstens 60 € pro Jahr pro gepflegter Person, als Geschenkgutschein für Geschäfte und Gaststätten in Landen (Auszahlung im Juni)",
+        "requirements": [
+          {
+            "type": "doc",
+            "label": "Das unterschriebene Antragsformular"
+          },
+          {
+            "type": "doc",
+            "label": "Nachweis des erhaltenen Pflegebudgets (Bescheinigung der Krankenkasse oder Kontoauszug)"
+          }
+        ],
+        "steps": [
+          "Holen Sie das Formular am Schalter des Rathauses, bei Welzijn (Huis van het Kind, Oscar Huysecomlaan 2a) oder auf der Website von Landen",
+          "Fügen Sie einen Nachweis des im Vorjahr erhaltenen Pflegebudgets bei",
+          "Reichen Sie es im Rathaus (Stationsstraat 29), bei Welzijn oder per E-Mail an welzijn@landen.be ein (011 67 29 15)",
+          "Die Stadt übergibt den Geschenkgutschein im Juni"
+        ]
+      }
+    },
+    "eligibility": {
+      "checked": "30 Nov 2026",
+      "source_url": [
+        "https://www.landen.be/mantelzorgpremie"
+      ],
+      "conditions": {
+        "en": [
+          "The person cared for lives at home in Landen (or with children/family or in an assistance flat, not in a nursing home) and received the care budget for severe care needs (€140 a month) in the previous year.",
+          "The carer is at least 18 and does not receive a severe-care-need benefit themselves.",
+          "€5 for each month of actual care in the previous year; several carers of the same person can each receive a premium."
+        ],
+        "nl": [
+          "De zorgbehoevende woont thuis in Landen (of bij kinderen/familie of in een assistentiewoning, niet in een woonzorgcentrum) en ontving het voorgaande jaar een zorgbudget voor zwaar zorgbehoevenden (€140 per maand).",
+          "De mantelzorger is minstens 18 jaar en ontvangt zelf geen uitkering als zwaar zorgbehoevende.",
+          "€5 per maand waarin effectief zorg werd gedragen in het voorgaande jaar; meerdere mantelzorgers van dezelfde zorgbehoevende kunnen een premie ontvangen."
+        ],
+        "fr": [
+          "La personne aidée vit à domicile à Landen (ou chez ses enfants/sa famille ou en résidence-services, pas en maison de repos) et a reçu le budget de soins pour personnes fortement dépendantes (140 € par mois) l'année précédente.",
+          "L'aidant a au moins 18 ans et ne reçoit pas lui-même d'allocation de personne fortement dépendante.",
+          "5 € par mois de soins effectifs l'année précédente ; plusieurs aidants de la même personne peuvent chacun recevoir une prime."
+        ],
+        "de": [
+          "Die gepflegte Person lebt zu Hause in Landen (oder bei Kindern/Familie oder in einer Assistenzwohnung, nicht in einem Pflegeheim) und hat im Vorjahr das Pflegebudget für schwer Pflegebedürftige (140 € pro Monat) erhalten.",
+          "Der pflegende Angehörige ist mindestens 18 Jahre alt und erhält selbst keine Leistung als schwer Pflegebedürftiger.",
+          "5 € pro Monat tatsächlicher Pflege im Vorjahr; mehrere pflegende Angehörige derselben Person können jeweils eine Prämie erhalten."
+        ]
+      }
+    }
+  },
+  {
+    "id": 618,
+    "category": "family",
+    "situations": [
+      "children",
+      "health-issue",
+      "low-income"
+    ],
+    "region": [
+      "Flanders"
+    ],
+    "communes": [
+      "33040"
+    ],
+    "institution": "Gemeente Langemark-Poelkapelle",
+    "verified": "30 Nov 2026",
+    "status": "verified",
+    "source_url": "https://www.langemark-poelkapelle.be/sociaal-pedagogische-toelage",
+    "content": {
+      "en": {
+        "title": "Sociaal Pedagogische Toelage (Care Allowance for Children, Langemark-Poelkapelle)",
+        "desc": "Langemark-Poelkapelle pays €35 a month towards the care costs of a resident child with a recognised support need in a family with increased reimbursement.",
+        "deadline": "Paid until the child's 18th birthday.",
+        "amount": "€35 per month",
+        "requirements": [
+          {
+            "type": "doc",
+            "label": "Proof of increased reimbursement (verhoogde tegemoetkoming) from the health fund"
+          },
+          {
+            "type": "doc",
+            "label": "A certificate from the FPS Social Security or the Groeipakket payer showing at least 4 points in pillar 1"
+          }
+        ],
+        "steps": [
+          "Contact Thuishulp De Wissel (Kasteelstraat 1, 057 49 08 15)",
+          "A social worker can visit you at home and checks whether you are entitled",
+          "Hand in the documents the social worker asks for; the commune then pays the allowance"
+        ]
+      },
+      "nl": {
+        "title": "Sociaal Pedagogische Toelage (Langemark-Poelkapelle)",
+        "desc": "Langemark-Poelkapelle betaalt €35 per maand voor de zorgkosten van een minderjarige inwoner met een erkende ondersteuningsnood in een gezin met verhoogde tegemoetkoming.",
+        "deadline": "Uitbetaald tot de 18de verjaardag van het kind.",
+        "amount": "€35 per maand",
+        "requirements": [
+          {
+            "type": "doc",
+            "label": "Bewijs van verhoogde tegemoetkoming bij de mutualiteit"
+          },
+          {
+            "type": "doc",
+            "label": "Een attest van de FOD Sociale Zekerheid of de uitbetaler van het Groeipakket met minstens 4 punten in pijler 1"
+          }
+        ],
+        "steps": [
+          "Neem contact op met Thuishulp De Wissel (Kasteelstraat 1, 057 49 08 15)",
+          "Een maatschappelijk werker kan op huisbezoek komen en gaat na of je recht hebt",
+          "Bezorg de gevraagde documenten; daarna betaalt de gemeente de toelage uit"
+        ]
+      },
+      "fr": {
+        "title": "Sociaal Pedagogische Toelage (allocation socio-pédagogique, Langemark-Poelkapelle)",
+        "desc": "Langemark-Poelkapelle verse 35 € par mois pour les frais de soins d'un enfant habitant la commune avec un besoin de soutien reconnu, dans une famille bénéficiant de l'intervention majorée.",
+        "deadline": "Versée jusqu'aux 18 ans de l'enfant.",
+        "amount": "35 € par mois",
+        "requirements": [
+          {
+            "type": "doc",
+            "label": "Preuve de l'intervention majorée auprès de la mutualité"
+          },
+          {
+            "type": "doc",
+            "label": "Une attestation du SPF Sécurité sociale ou de la caisse du Groeipakket indiquant au moins 4 points au pilier 1"
+          }
+        ],
+        "steps": [
+          "Contactez Thuishulp De Wissel (Kasteelstraat 1, 057 49 08 15)",
+          "Un travailleur social peut venir à domicile et vérifie si vous y avez droit",
+          "Remettez les documents demandés ; la commune verse ensuite l'allocation"
+        ]
+      },
+      "de": {
+        "title": "Sociaal Pedagogische Toelage (sozialpädagogische Zulage, Langemark-Poelkapelle)",
+        "desc": "Langemark-Poelkapelle zahlt 35 € pro Monat für die Pflegekosten eines minderjährigen Einwohners mit anerkanntem Unterstützungsbedarf in einer Familie mit erhöhter Kostenerstattung.",
+        "deadline": "Gezahlt bis zum 18. Geburtstag des Kindes.",
+        "amount": "35 € pro Monat",
+        "requirements": [
+          {
+            "type": "doc",
+            "label": "Nachweis der erhöhten Kostenerstattung bei der Krankenkasse"
+          },
+          {
+            "type": "doc",
+            "label": "Eine Bescheinigung des FÖD Soziale Sicherheit oder der Groeipakket-Kasse mit mindestens 4 Punkten in Säule 1"
+          }
+        ],
+        "steps": [
+          "Wenden Sie sich an Thuishulp De Wissel (Kasteelstraat 1, 057 49 08 15)",
+          "Ein Sozialarbeiter kann Sie zu Hause besuchen und prüft, ob Sie Anspruch haben",
+          "Reichen Sie die angeforderten Unterlagen ein; danach zahlt die Gemeinde die Zulage"
+        ]
+      }
+    },
+    "eligibility": {
+      "checked": "30 Nov 2026",
+      "source_url": [
+        "https://www.langemark-poelkapelle.be/sociaal-pedagogische-toelage"
+      ],
+      "conditions": {
+        "en": [
+          "The child is under 18, lives in Langemark-Poelkapelle and is domiciled there (a child in an institution must be home at least 90 days a year, proven by a certificate).",
+          "The applicant has increased reimbursement (verhoogde tegemoetkoming) from the health fund, and an FPS Social Security or Groeipakket certificate gives at least 4 points in pillar 1.",
+          "Not granted if the child receives the care budget for severe care needs, the basic support budget (basisondersteuningsbudget) or a personal assistance budget."
+        ],
+        "nl": [
+          "Het kind is jonger dan 18, inwoner van Langemark-Poelkapelle, er gedomicilieerd en verblijft er effectief (wie in een instelling verblijft, moet minstens 90 dagen per jaar thuis zijn, met attest).",
+          "De aanvrager geniet een verhoogde tegemoetkoming bij de mutualiteit en een attest van de FOD Sociale Zekerheid of de uitbetaler van het Groeipakket kent minstens 4 punten toe in pijler 1.",
+          "Niet toegekend als het kind een zorgbudget voor zwaar zorgbehoevenden, een basisondersteuningsbudget of een persoonlijk assistentiebudget ontvangt."
+        ],
+        "fr": [
+          "L'enfant a moins de 18 ans, habite Langemark-Poelkapelle, y est domicilié et y réside effectivement (en institution : au moins 90 jours par an à domicile, attestation à l'appui).",
+          "Le demandeur bénéficie de l'intervention majorée à la mutualité et une attestation du SPF Sécurité sociale ou de la caisse du Groeipakket accorde au moins 4 points au pilier 1.",
+          "Pas accordée si l'enfant reçoit le budget de soins pour personnes fortement dépendantes, le budget d'assistance de base ou un budget d'assistance personnelle."
+        ],
+        "de": [
+          "Das Kind ist unter 18, wohnt in Langemark-Poelkapelle, ist dort gemeldet und hält sich tatsächlich dort auf (bei Aufenthalt in einer Einrichtung mindestens 90 Tage pro Jahr zu Hause, mit Bescheinigung).",
+          "Der Antragsteller hat bei der Krankenkasse eine erhöhte Kostenerstattung, und eine Bescheinigung des FÖD Soziale Sicherheit oder der Groeipakket-Kasse gibt mindestens 4 Punkte in Säule 1.",
+          "Nicht gewährt, wenn das Kind das Pflegebudget für schwer Pflegebedürftige, das Basisunterstützungsbudget oder ein persönliches Assistenzbudget erhält."
+        ]
+      }
+    }
   }
 ]

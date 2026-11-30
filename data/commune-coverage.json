@@ -2433,49 +2433,82 @@
       "ids": [
         611
       ]
-    }
-  ],
-  "queue": [
+    },
     {
       "nis": "25015",
-      "name": "Kasteelbrakel / Braine-le-Château"
+      "name": "Kasteelbrakel / Braine-le-Château",
+      "checked": "30 Nov 2026",
+      "ids": [
+        612
+      ]
     },
     {
       "nis": "13053",
-      "name": "Laakdal"
+      "name": "Laakdal",
+      "checked": "30 Nov 2026",
+      "ids": [
+        613,
+        614
+      ]
     },
     {
       "nis": "63040",
-      "name": "Kelmis / La Calamine"
+      "name": "Kelmis / La Calamine",
+      "checked": "30 Nov 2026",
+      "ids": []
     },
     {
       "nis": "42010",
-      "name": "Laarne"
+      "name": "Laarne",
+      "checked": "30 Nov 2026",
+      "ids": [
+        615
+      ]
     },
     {
       "nis": "57097",
-      "name": "Komen-Waasten / Comines-Warneton"
+      "name": "Komen-Waasten / Comines-Warneton",
+      "checked": "30 Nov 2026",
+      "ids": []
     },
     {
       "nis": "73042",
-      "name": "Lanaken"
+      "name": "Lanaken",
+      "checked": "30 Nov 2026",
+      "ids": [
+        616
+      ]
     },
     {
       "nis": "92141",
-      "name": "La Bruyère"
+      "name": "La Bruyère",
+      "checked": "30 Nov 2026",
+      "ids": []
     },
     {
       "nis": "24059",
-      "name": "Landen"
+      "name": "Landen",
+      "checked": "30 Nov 2026",
+      "ids": [
+        617
+      ]
     },
     {
       "nis": "33040",
-      "name": "Langemark-Poelkapelle"
+      "name": "Langemark-Poelkapelle",
+      "checked": "30 Nov 2026",
+      "ids": [
+        618
+      ]
     },
     {
       "nis": "83031",
-      "name": "La Roche-en-Ardenne"
-    },
+      "name": "La Roche-en-Ardenne",
+      "checked": "30 Nov 2026",
+      "ids": []
+    }
+  ],
+  "queue": [
     {
       "nis": "42011",
       "name": "Lebbeke"
