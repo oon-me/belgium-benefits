@@ -2506,49 +2506,84 @@
       "name": "La Roche-en-Ardenne",
       "checked": "30 Nov 2026",
       "ids": []
-    }
-  ],
-  "queue": [
+    },
     {
       "nis": "42011",
-      "name": "Lebbeke"
+      "name": "Lebbeke",
+      "checked": "1 Dec 2026",
+      "ids": [
+        619,
+        620
+      ]
     },
     {
       "nis": "25119",
-      "name": "Lasne"
+      "name": "Lasne",
+      "checked": "1 Dec 2026",
+      "ids": [
+        621
+      ]
     },
     {
       "nis": "41034",
-      "name": "Lede"
+      "name": "Lede",
+      "checked": "1 Dec 2026",
+      "ids": [
+        622
+      ]
     },
     {
       "nis": "55035",
-      "name": "Le Roeulx"
+      "name": "Le Roeulx",
+      "checked": "1 Dec 2026",
+      "ids": []
     },
     {
       "nis": "36010",
-      "name": "Ledegem"
+      "name": "Ledegem",
+      "checked": "1 Dec 2026",
+      "ids": [
+        623
+      ]
     },
     {
       "nis": "84033",
-      "name": "Léglise"
+      "name": "Léglise",
+      "checked": "1 Dec 2026",
+      "ids": []
     },
     {
       "nis": "34025",
-      "name": "Lendelede"
+      "name": "Lendelede",
+      "checked": "1 Dec 2026",
+      "ids": [
+        624
+      ]
     },
     {
       "nis": "53046",
-      "name": "Lens"
+      "name": "Lens",
+      "checked": "1 Dec 2026",
+      "ids": [
+        625
+      ]
     },
     {
       "nis": "23104",
-      "name": "Lennik"
+      "name": "Lennik",
+      "checked": "1 Dec 2026",
+      "ids": [
+        626
+      ]
     },
     {
       "nis": "52075",
-      "name": "Les Bons Villers"
-    },
+      "name": "Les Bons Villers",
+      "checked": "1 Dec 2026",
+      "ids": []
+    }
+  ],
+  "queue": [
     {
       "nis": "71034",
       "name": "Leopoldsburg / Bourg-Léopold"

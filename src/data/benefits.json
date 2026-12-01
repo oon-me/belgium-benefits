@@ -78081,5 +78081,1165 @@
         ]
       }
     }
+  },
+  {
+    "id": 619,
+    "category": "health",
+    "situations": [
+      "health-issue"
+    ],
+    "region": [
+      "Flanders"
+    ],
+    "communes": [
+      "42011"
+    ],
+    "institution": "Gemeente Lebbeke",
+    "verified": "1 Dec 2026",
+    "status": "verified",
+    "source_url": "https://www.lebbeke.be/mantelzorgpremie",
+    "content": {
+      "en": {
+        "title": "Gemeentelijke mantelzorgpremie (Carer Premium, Lebbeke)",
+        "desc": "Lebbeke pays a yearly premium of up to €150 to carers who look after a resident aged 70 or over living at home and receiving a Flemish care budget.",
+        "deadline": "For care year 2026: apply from 1 January to 28 February 2027.",
+        "amount": "Up to €150 per year (less for everyone if the €25,000 yearly budget is exceeded)",
+        "requirements": [
+          {
+            "type": "doc",
+            "label": "The completed application form"
+          },
+          {
+            "type": "doc",
+            "label": "The care budget certificate (older people with care needs or severe care needs)"
+          },
+          {
+            "type": "doc",
+            "label": "A copy of the carer's bank card"
+          },
+          {
+            "type": "doc",
+            "label": "A copy of the identity cards of the carer and the person cared for"
+          }
+        ],
+        "steps": [
+          "Fill in the application form (online via the Lebbeke e-loket, on the website or at the Sociaal Huis)",
+          "Have the person cared for co-sign it if possible and add the documents",
+          "Hand it in at the Sociaal Huis (Brusselsesteenweg 47) or e-mail socialedienst@lebbeke.be",
+          "The standing committee decides within 30 days after 28 February and the premium is paid"
+        ]
+      },
+      "nl": {
+        "title": "Gemeentelijke mantelzorgpremie (Lebbeke)",
+        "desc": "Lebbeke geeft mantelzorgers van een thuiswonende inwoner van 70 jaar of ouder met een Vlaams zorgbudget een jaarlijkse premie tot €150.",
+        "deadline": "Voor zorgjaar 2026: aanvragen van 1 januari t.e.m. 28 februari 2027.",
+        "amount": "Maximaal €150 per jaar (voor iedereen minder als het jaarbudget van €25.000 overschreden wordt)",
+        "requirements": [
+          {
+            "type": "doc",
+            "label": "Het ingevulde aanvraagformulier"
+          },
+          {
+            "type": "doc",
+            "label": "Het attest zorgbudget (ouderen met een zorgnood of zwaar zorgbehoevenden)"
+          },
+          {
+            "type": "doc",
+            "label": "Een kopie van de bankkaart van de mantelzorger"
+          },
+          {
+            "type": "doc",
+            "label": "Een kopie van de identiteitskaart van de mantelzorger en de zorgbehoevende"
+          }
+        ],
+        "steps": [
+          "Vul het aanvraagformulier in (online via het e-loket van Lebbeke, op de website of in het Sociaal Huis)",
+          "Laat de zorgbehoevende indien mogelijk mee ondertekenen en voeg de documenten toe",
+          "Dien het in bij het Sociaal Huis (Brusselsesteenweg 47) of via socialedienst@lebbeke.be",
+          "Het vast bureau beslist binnen 30 dagen na 28 februari, daarna volgt de uitbetaling"
+        ]
+      },
+      "fr": {
+        "title": "Gemeentelijke mantelzorgpremie (prime pour aidant proche, Lebbeke)",
+        "desc": "Lebbeke verse une prime annuelle de 150 € maximum aux aidants proches d'un habitant de 70 ans ou plus vivant à domicile et bénéficiant d'un budget de soins flamand.",
+        "deadline": "Pour l'année de soins 2026 : demande du 1er janvier au 28 février 2027.",
+        "amount": "150 € maximum par an (moins pour tous si le budget annuel de 25.000 € est dépassé)",
+        "requirements": [
+          {
+            "type": "doc",
+            "label": "Le formulaire de demande complété"
+          },
+          {
+            "type": "doc",
+            "label": "L'attestation de budget de soins (personnes âgées ayant besoin de soins ou personnes fortement dépendantes)"
+          },
+          {
+            "type": "doc",
+            "label": "Une copie de la carte bancaire de l'aidant"
+          },
+          {
+            "type": "doc",
+            "label": "Une copie des cartes d'identité de l'aidant et de la personne aidée"
+          }
+        ],
+        "steps": [
+          "Complétez le formulaire (en ligne via l'e-guichet de Lebbeke, sur le site ou au Sociaal Huis)",
+          "Faites-le cosigner si possible par la personne aidée et joignez les documents",
+          "Déposez-le au Sociaal Huis (Brusselsesteenweg 47) ou envoyez-le à socialedienst@lebbeke.be",
+          "Le bureau permanent décide dans les 30 jours après le 28 février, puis la prime est versée"
+        ]
+      },
+      "de": {
+        "title": "Gemeentelijke mantelzorgpremie (Prämie für pflegende Angehörige, Lebbeke)",
+        "desc": "Lebbeke zahlt pflegenden Angehörigen eines zu Hause lebenden Einwohners ab 70 Jahren mit flämischem Pflegebudget eine jährliche Prämie von bis zu 150 €.",
+        "deadline": "Für das Pflegejahr 2026: Antrag vom 1. Januar bis 28. Februar 2027.",
+        "amount": "Höchstens 150 € pro Jahr (weniger für alle, wenn das Jahresbudget von 25.000 € überschritten wird)",
+        "requirements": [
+          {
+            "type": "doc",
+            "label": "Das ausgefüllte Antragsformular"
+          },
+          {
+            "type": "doc",
+            "label": "Die Bescheinigung über das Pflegebudget (ältere Menschen mit Pflegebedarf oder schwer Pflegebedürftige)"
+          },
+          {
+            "type": "doc",
+            "label": "Eine Kopie der Bankkarte des pflegenden Angehörigen"
+          },
+          {
+            "type": "doc",
+            "label": "Eine Kopie der Personalausweise des pflegenden Angehörigen und der gepflegten Person"
+          }
+        ],
+        "steps": [
+          "Füllen Sie das Antragsformular aus (online über den E-Schalter von Lebbeke, auf der Website oder im Sociaal Huis)",
+          "Lassen Sie die gepflegte Person nach Möglichkeit mitunterschreiben und fügen Sie die Unterlagen bei",
+          "Reichen Sie es im Sociaal Huis (Brusselsesteenweg 47) oder per E-Mail an socialedienst@lebbeke.be ein",
+          "Das ständige Präsidium entscheidet binnen 30 Tagen nach dem 28. Februar, danach wird die Prämie ausgezahlt"
+        ]
+      }
+    },
+    "eligibility": {
+      "checked": "1 Dec 2026",
+      "source_url": [
+        "https://www.lebbeke.be/mantelzorgpremie",
+        "https://www.lebbeke.be/file/download/14070/FC437F1864AE7E4AC5B38BC96961BA2F"
+      ],
+      "conditions": {
+        "en": [
+          "The person cared for turns 70 or older in the year concerned and lives at home (alone or with others), not in a nursing home or other collective housing; short stays, day care or hospital are allowed.",
+          "The person cared for receives the care budget for older people with care needs or the care budget for severe care needs.",
+          "The carer applies and both carer and person cared for are domiciled in Lebbeke, checked in the population register; at different addresses the carer signs a sworn statement that they really provide care.",
+          "One application per year per carer and per person cared for."
+        ],
+        "nl": [
+          "De zorgbehoevende wordt in het betrokken jaar 70 jaar of ouder en woont thuis (zelfstandig of inwonend), niet in een woonzorgcentrum of andere gemeenschappelijke woonvorm; kortverblijf, dagverzorging of ziekenhuis mag.",
+          "De zorgbehoevende ontvangt het zorgbudget voor ouderen met een zorgnood of het zorgbudget voor zwaar zorgbehoevenden.",
+          "De mantelzorger vraagt aan en mantelzorger en zorgbehoevende zijn beiden gedomicilieerd in Lebbeke, na te gaan in het bevolkingsregister; op verschillende adressen bewijst de mantelzorger de zorg met een verklaring op erewoord.",
+          "Eén aanvraag per jaar per mantelzorger en per zorgbehoevende."
+        ],
+        "fr": [
+          "La personne aidée atteint 70 ans ou plus dans l'année concernée et vit à domicile (seule ou chez quelqu'un), pas en maison de repos ou autre habitat collectif ; court séjour, centre de jour ou hôpital sont admis.",
+          "La personne aidée reçoit le budget de soins pour personnes âgées ayant besoin de soins ou le budget de soins pour personnes fortement dépendantes.",
+          "L'aidant introduit la demande et l'aidant comme la personne aidée sont domiciliés à Lebbeke, vérifié au registre de la population ; à des adresses différentes, l'aidant prouve les soins par une déclaration sur l'honneur.",
+          "Une demande par an par aidant et par personne aidée."
+        ],
+        "de": [
+          "Die gepflegte Person wird im betreffenden Jahr 70 Jahre oder älter und lebt zu Hause (allein oder bei anderen), nicht in einem Pflegeheim oder einer anderen Gemeinschaftswohnform; Kurzzeitpflege, Tagespflege oder Krankenhaus sind erlaubt.",
+          "Die gepflegte Person erhält das Pflegebudget für ältere Menschen mit Pflegebedarf oder das Pflegebudget für schwer Pflegebedürftige.",
+          "Der pflegende Angehörige beantragt, und beide sind in Lebbeke gemeldet, geprüft im Bevölkerungsregister; bei verschiedenen Adressen belegt der Angehörige die Pflege mit einer ehrenwörtlichen Erklärung.",
+          "Ein Antrag pro Jahr pro pflegendem Angehörigen und pro gepflegter Person."
+        ]
+      },
+      "statuses": {
+        "intl-student": {
+          "verdict": "no",
+          "text": {
+            "en": "Not open to you: you must be in the population register, and a temporary study permit puts you in the foreigners' register.",
+            "nl": "Niet voor jou: je moet in het bevolkingsregister staan, en met een tijdelijke verblijfsvergunning voor studies sta je in het vreemdelingenregister.",
+            "fr": "Pas accessible : il faut être inscrit(e) au registre de la population, et un titre de séjour temporaire pour études vous inscrit au registre des étrangers.",
+            "de": "Nicht für Sie: Sie müssen im Bevölkerungsregister stehen, und eine vorübergehende Aufenthaltserlaubnis zum Studium führt ins Fremdenregister."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": 620,
+    "category": "family",
+    "situations": [
+      "children",
+      "pregnancy"
+    ],
+    "region": [
+      "Flanders"
+    ],
+    "communes": [
+      "42011"
+    ],
+    "institution": "Gemeente Lebbeke",
+    "verified": "1 Dec 2026",
+    "status": "verified",
+    "source_url": "https://www.lebbeke.be/subsidie-voor-de-aankoop-van-herbruikbare-luiers",
+    "content": {
+      "en": {
+        "title": "Subsidie voor de aankoop van herbruikbare luiers (Reusable Nappies Subsidy, Lebbeke)",
+        "desc": "Lebbeke refunds half of what you pay for new reusable nappies for a baby under one year old, up to €125 per child.",
+        "deadline": "Apply at the latest the day before the child's first birthday; the invoice may be at most one year old.",
+        "amount": "50% of the purchase price, up to €125 per child",
+        "requirements": [
+          {
+            "type": "doc",
+            "label": "The application form"
+          },
+          {
+            "type": "doc",
+            "label": "The child's birth certificate"
+          },
+          {
+            "type": "doc",
+            "label": "The purchase invoice in your name (products, price and date) and proof of payment"
+          }
+        ],
+        "steps": [
+          "Fill in the form (online via the Lebbeke e-loket or from the environment department)",
+          "Add the birth certificate, the invoice and the proof of payment",
+          "Send it to the environment department (Flor Hofmanslaan 1, milieudienst@lebbeke.be, 052 46 82 47)",
+          "The college decides and the subsidy is paid into your bank account"
+        ]
+      },
+      "nl": {
+        "title": "Subsidie voor de aankoop van herbruikbare luiers (Lebbeke)",
+        "desc": "Lebbeke betaalt de helft terug van wat je uitgeeft aan nieuwe herbruikbare luiers voor een baby jonger dan één jaar, tot €125 per kind.",
+        "deadline": "Aanvragen uiterlijk de dag voor de eerste verjaardag van het kind; de factuur is maximaal één jaar oud.",
+        "amount": "50% van de aankoopprijs, maximaal €125 per kind",
+        "requirements": [
+          {
+            "type": "doc",
+            "label": "Het aanvraagformulier"
+          },
+          {
+            "type": "doc",
+            "label": "De geboorteakte van het kind"
+          },
+          {
+            "type": "doc",
+            "label": "De aankoopfactuur op naam van de aanvrager (producten, prijs en datum) en het betalingsbewijs"
+          }
+        ],
+        "steps": [
+          "Vul het formulier in (online via het e-loket van Lebbeke of op te vragen bij de milieudienst)",
+          "Voeg de geboorteakte, de factuur en het betalingsbewijs toe",
+          "Bezorg het aan de milieudienst (Flor Hofmanslaan 1, milieudienst@lebbeke.be, 052 46 82 47)",
+          "Het college beslist en de subsidie wordt op je rekening gestort"
+        ]
+      },
+      "fr": {
+        "title": "Subsidie voor de aankoop van herbruikbare luiers (subside pour langes réutilisables, Lebbeke)",
+        "desc": "Lebbeke rembourse la moitié du prix de langes réutilisables neufs pour un bébé de moins d'un an, jusqu'à 125 € par enfant.",
+        "deadline": "Demande au plus tard la veille du premier anniversaire de l'enfant ; la facture a au maximum un an.",
+        "amount": "50 % du prix d'achat, au maximum 125 € par enfant",
+        "requirements": [
+          {
+            "type": "doc",
+            "label": "Le formulaire de demande"
+          },
+          {
+            "type": "doc",
+            "label": "L'acte de naissance de l'enfant"
+          },
+          {
+            "type": "doc",
+            "label": "La facture d'achat à votre nom (produits, prix et date) et la preuve de paiement"
+          }
+        ],
+        "steps": [
+          "Complétez le formulaire (en ligne via l'e-guichet de Lebbeke ou auprès du service environnement)",
+          "Joignez l'acte de naissance, la facture et la preuve de paiement",
+          "Envoyez-le au service environnement (Flor Hofmanslaan 1, milieudienst@lebbeke.be, 052 46 82 47)",
+          "Le collège décide et le subside est versé sur votre compte"
+        ]
+      },
+      "de": {
+        "title": "Subsidie voor de aankoop van herbruikbare luiers (Zuschuss für Mehrwegwindeln, Lebbeke)",
+        "desc": "Lebbeke erstattet die Hälfte des Preises neuer Mehrwegwindeln für ein Baby unter einem Jahr, bis zu 125 € pro Kind.",
+        "deadline": "Antrag spätestens am Tag vor dem ersten Geburtstag des Kindes; die Rechnung ist höchstens ein Jahr alt.",
+        "amount": "50 % des Kaufpreises, höchstens 125 € pro Kind",
+        "requirements": [
+          {
+            "type": "doc",
+            "label": "Das Antragsformular"
+          },
+          {
+            "type": "doc",
+            "label": "Die Geburtsurkunde des Kindes"
+          },
+          {
+            "type": "doc",
+            "label": "Die Kaufrechnung auf Ihren Namen (Produkte, Preis und Datum) und der Zahlungsnachweis"
+          }
+        ],
+        "steps": [
+          "Füllen Sie das Formular aus (online über den E-Schalter von Lebbeke oder beim Umweltdienst)",
+          "Fügen Sie Geburtsurkunde, Rechnung und Zahlungsnachweis bei",
+          "Senden Sie es an den Umweltdienst (Flor Hofmanslaan 1, milieudienst@lebbeke.be, 052 46 82 47)",
+          "Das Kollegium entscheidet und der Zuschuss wird auf Ihr Konto überwiesen"
+        ]
+      }
+    },
+    "eligibility": {
+      "checked": "1 Dec 2026",
+      "source_url": [
+        "https://www.lebbeke.be/file/download/14026/2B77916D2DE99B201ACEF31D34AEC3C0"
+      ],
+      "conditions": {
+        "en": [
+          "The applicant is registered in Lebbeke's population or foreigners' register, with the child as a dependant also registered there.",
+          "The child is under one year old when the application is made.",
+          "Only new reusable nappies count: second-hand nappies are excluded."
+        ],
+        "nl": [
+          "De aanvrager staat ingeschreven in het bevolkings- of vreemdelingenregister van Lebbeke, met het kind ten laste dat er eveneens ingeschreven is.",
+          "Het kind is jonger dan één jaar op het moment van de aanvraag.",
+          "Enkel nieuwe herbruikbare luiers: tweedehands luiers komen niet in aanmerking."
+        ],
+        "fr": [
+          "Le demandeur est inscrit au registre de la population ou des étrangers de Lebbeke, avec l'enfant à charge également inscrit à Lebbeke.",
+          "L'enfant a moins d'un an au moment de la demande.",
+          "Seuls les langes réutilisables neufs comptent : les langes de seconde main sont exclus."
+        ],
+        "de": [
+          "Der Antragsteller ist im Bevölkerungs- oder Fremdenregister von Lebbeke eingetragen, mit dem unterhaltsberechtigten Kind, das ebenfalls dort eingetragen ist.",
+          "Das Kind ist bei der Antragstellung jünger als ein Jahr.",
+          "Nur neue Mehrwegwindeln zählen: gebrauchte Windeln sind ausgeschlossen."
+        ]
+      }
+    }
+  },
+  {
+    "id": 621,
+    "category": "family",
+    "situations": [
+      "children",
+      "pregnancy"
+    ],
+    "region": [
+      "Wallonia"
+    ],
+    "communes": [
+      "25119"
+    ],
+    "institution": "Commune de Lasne",
+    "verified": "1 Dec 2026",
+    "status": "verified",
+    "source_url": "https://www.lasne.be/ma-commune/services-communaux/environnement/copy_of_primes-subsides",
+    "content": {
+      "en": {
+        "title": "Prime communale à l'achat de langes lavables et réutilisables pour bébé (Washable Nappies Premium, Lasne)",
+        "desc": "Lasne refunds half of what you pay for washable, reusable nappies for a child under three, up to €125.",
+        "deadline": "Apply before the child turns three.",
+        "amount": "50% of the purchase invoice, up to €125, once per child",
+        "requirements": [
+          {
+            "type": "doc",
+            "label": "The commune's application form for washable baby nappies"
+          },
+          {
+            "type": "doc",
+            "label": "The purchase invoice"
+          }
+        ],
+        "steps": [
+          "Download the application form from the Lasne website (Environnement – Primes)",
+          "Fill it in and add the purchase invoice",
+          "Send it to the commune's Environment department (environnement@lasne.be)",
+          "The commune pays the premium"
+        ]
+      },
+      "nl": {
+        "title": "Prime communale à l'achat de langes lavables et réutilisables pour bébé (premie voor wasbare luiers, Lasne)",
+        "desc": "Lasne betaalt de helft terug van wat je uitgeeft aan wasbare, herbruikbare luiers voor een kind jonger dan drie jaar, tot €125.",
+        "deadline": "Aanvragen voor het kind drie jaar wordt.",
+        "amount": "50% van de aankoopfactuur, maximaal €125, één keer per kind",
+        "requirements": [
+          {
+            "type": "doc",
+            "label": "Het aanvraagformulier van de gemeente voor wasbare babyluiers"
+          },
+          {
+            "type": "doc",
+            "label": "De aankoopfactuur"
+          }
+        ],
+        "steps": [
+          "Download het aanvraagformulier op de website van Lasne (Environnement – Primes)",
+          "Vul het in en voeg de aankoopfactuur toe",
+          "Stuur het naar de milieudienst van de gemeente (environnement@lasne.be)",
+          "De gemeente betaalt de premie uit"
+        ]
+      },
+      "fr": {
+        "title": "Prime communale à l'achat de langes lavables et réutilisables pour bébé (Lasne)",
+        "desc": "Lasne rembourse la moitié du prix de langes lavables et réutilisables pour un enfant de moins de trois ans, jusqu'à 125 €.",
+        "deadline": "Demande avant les trois ans de l'enfant.",
+        "amount": "50 % de la facture d'achat, au maximum 125 €, une fois par enfant",
+        "requirements": [
+          {
+            "type": "doc",
+            "label": "Le formulaire communal de demande de prime langes lavables pour bébé"
+          },
+          {
+            "type": "doc",
+            "label": "La facture d'achat"
+          }
+        ],
+        "steps": [
+          "Téléchargez le formulaire sur le site de Lasne (Environnement – Primes)",
+          "Complétez-le et joignez la facture d'achat",
+          "Envoyez-le au service Environnement de la commune (environnement@lasne.be)",
+          "La commune verse la prime"
+        ]
+      },
+      "de": {
+        "title": "Prime communale à l'achat de langes lavables et réutilisables pour bébé (Prämie für Stoffwindeln, Lasne)",
+        "desc": "Lasne erstattet die Hälfte des Preises waschbarer Mehrwegwindeln für ein Kind unter drei Jahren, bis zu 125 €.",
+        "deadline": "Antrag, bevor das Kind drei Jahre alt wird.",
+        "amount": "50 % der Kaufrechnung, höchstens 125 €, einmal pro Kind",
+        "requirements": [
+          {
+            "type": "doc",
+            "label": "Das Antragsformular der Gemeinde für Stoffwindeln für Babys"
+          },
+          {
+            "type": "doc",
+            "label": "Die Kaufrechnung"
+          }
+        ],
+        "steps": [
+          "Laden Sie das Antragsformular von der Website von Lasne herunter (Environnement – Primes)",
+          "Füllen Sie es aus und fügen Sie die Kaufrechnung bei",
+          "Senden Sie es an den Umweltdienst der Gemeinde (environnement@lasne.be)",
+          "Die Gemeinde zahlt die Prämie aus"
+        ]
+      }
+    },
+    "eligibility": {
+      "checked": "1 Dec 2026",
+      "source_url": [
+        "https://www.lasne.be/ma-commune/services-communaux/environnement/copy_of_primes-subsides"
+      ],
+      "conditions": {
+        "en": [
+          "The child is under three and domiciled in the commune of Lasne.",
+          "The father, the mother or the person with whom the child is domiciled applies, and commits to using the nappies.",
+          "Covers only washable, reusable nappies, not accessories; one premium per child."
+        ],
+        "nl": [
+          "Het kind is jonger dan drie jaar en gedomicilieerd in de gemeente Lasne.",
+          "De vader, de moeder of de persoon bij wie het kind gedomicilieerd is vraagt aan en verbindt zich ertoe de luiers te gebruiken.",
+          "Enkel wasbare, herbruikbare luiers, geen bijbehorende producten; één premie per kind."
+        ],
+        "fr": [
+          "L'enfant a moins de trois ans et est domicilié dans la commune de Lasne.",
+          "Le père, la mère ou la personne chez qui l'enfant est domicilié introduit la demande et s'engage à utiliser les langes.",
+          "Uniquement des langes lavables et réutilisables, pas les produits annexes ; une seule prime par enfant."
+        ],
+        "de": [
+          "Das Kind ist jünger als drei Jahre und in der Gemeinde Lasne gemeldet.",
+          "Der Vater, die Mutter oder die Person, bei der das Kind gemeldet ist, beantragt und verpflichtet sich, die Windeln zu benutzen.",
+          "Nur waschbare Mehrwegwindeln, kein Zubehör; eine Prämie pro Kind."
+        ]
+      }
+    }
+  },
+  {
+    "id": 622,
+    "category": "health",
+    "situations": [
+      "health-issue"
+    ],
+    "region": [
+      "Flanders"
+    ],
+    "communes": [
+      "41034"
+    ],
+    "institution": "Lokaal bestuur Lede",
+    "verified": "1 Dec 2026",
+    "status": "verified",
+    "source_url": "https://lede.be/leven-en-zorgen/zorg-en-welzijn/zorgloket/mantelzorgpremie",
+    "content": {
+      "en": {
+        "title": "Mantelzorgpremie (Carer Premium, Lede)",
+        "desc": "Lede pays carers a yearly premium of up to €300 when they look after a resident at home who receives the care budget for severe care needs.",
+        "deadline": "For care year 2026: apply from 1 January to the last day of February 2027.",
+        "amount": "Up to €300 per year (the yearly budget is shared among all applications)",
+        "requirements": [
+          {
+            "type": "doc",
+            "label": "The completed application form, signed by the carer and the person cared for"
+          },
+          {
+            "type": "doc",
+            "label": "A copy of the certificate of the care budget for severe care needs for the care year"
+          },
+          {
+            "type": "doc",
+            "label": "An extract from the population register showing both are registered in Lede during the care year"
+          }
+        ],
+        "steps": [
+          "Download the form from the Lede website or get it at the town hall or the OCMW social service",
+          "Have it signed by the carer and the person cared for and add the documents",
+          "Hand it in at the Burgerhuis reception, by post or by e-mail to mantelzorgpremie@lede.be",
+          "The college decides within 30 days after the deadline and pays the premium in the first half of the year"
+        ]
+      },
+      "nl": {
+        "title": "Mantelzorgpremie (Lede)",
+        "desc": "Lede geeft mantelzorgers een jaarlijkse premie tot €300 als ze thuis zorgen voor een inwoner met een zorgbudget voor zwaar zorgbehoevenden.",
+        "deadline": "Voor zorgjaar 2026: aanvragen van 1 januari t.e.m. de laatste dag van februari 2027.",
+        "amount": "Maximaal €300 per jaar (het jaarbudget wordt verdeeld over alle aanvragen)",
+        "requirements": [
+          {
+            "type": "doc",
+            "label": "Het volledig ingevulde aanvraagformulier, ondertekend door mantelzorger en zorgbehoevende"
+          },
+          {
+            "type": "doc",
+            "label": "Een kopie van het attest van het zorgbudget voor zwaar zorgbehoevenden voor het zorgjaar"
+          },
+          {
+            "type": "doc",
+            "label": "Een uittreksel uit het bevolkingsregister dat de inschrijving van beiden in Lede tijdens het zorgjaar bewijst"
+          }
+        ],
+        "steps": [
+          "Download het formulier op de website van Lede of haal het bij burgerzaken of de sociale dienst van het OCMW",
+          "Laat het ondertekenen door mantelzorger en zorgbehoevende en voeg de documenten toe",
+          "Dien het in aan het onthaal van het Burgerhuis, per post of via mantelzorgpremie@lede.be",
+          "Het college beslist binnen 30 dagen na de uiterste datum en betaalt in het eerste semester uit"
+        ]
+      },
+      "fr": {
+        "title": "Mantelzorgpremie (prime pour aidant proche, Lede)",
+        "desc": "Lede verse aux aidants proches une prime annuelle de 300 € maximum lorsqu'ils soignent à domicile un habitant bénéficiant du budget de soins pour personnes fortement dépendantes.",
+        "deadline": "Pour l'année de soins 2026 : demande du 1er janvier au dernier jour de février 2027.",
+        "amount": "300 € maximum par an (le budget annuel est partagé entre toutes les demandes)",
+        "requirements": [
+          {
+            "type": "doc",
+            "label": "Le formulaire de demande complété, signé par l'aidant et la personne aidée"
+          },
+          {
+            "type": "doc",
+            "label": "Une copie de l'attestation du budget de soins pour personnes fortement dépendantes pour l'année de soins"
+          },
+          {
+            "type": "doc",
+            "label": "Un extrait du registre de la population prouvant l'inscription des deux à Lede pendant l'année de soins"
+          }
+        ],
+        "steps": [
+          "Téléchargez le formulaire sur le site de Lede ou retirez-le à l'état civil ou au service social du CPAS",
+          "Faites-le signer par l'aidant et la personne aidée et joignez les documents",
+          "Déposez-le à l'accueil du Burgerhuis, par la poste ou par e-mail à mantelzorgpremie@lede.be",
+          "Le collège décide dans les 30 jours après la date limite et paie au premier semestre"
+        ]
+      },
+      "de": {
+        "title": "Mantelzorgpremie (Prämie für pflegende Angehörige, Lede)",
+        "desc": "Lede zahlt pflegenden Angehörigen eine jährliche Prämie von bis zu 300 €, wenn sie zu Hause einen Einwohner mit Pflegebudget für schwer Pflegebedürftige versorgen.",
+        "deadline": "Für das Pflegejahr 2026: Antrag vom 1. Januar bis zum letzten Februartag 2027.",
+        "amount": "Höchstens 300 € pro Jahr (das Jahresbudget wird auf alle Anträge verteilt)",
+        "requirements": [
+          {
+            "type": "doc",
+            "label": "Das vollständig ausgefüllte Antragsformular, unterschrieben vom pflegenden Angehörigen und der gepflegten Person"
+          },
+          {
+            "type": "doc",
+            "label": "Eine Kopie der Bescheinigung über das Pflegebudget für schwer Pflegebedürftige für das Pflegejahr"
+          },
+          {
+            "type": "doc",
+            "label": "Ein Auszug aus dem Bevölkerungsregister, der die Eintragung beider in Lede während des Pflegejahres belegt"
+          }
+        ],
+        "steps": [
+          "Laden Sie das Formular von der Website von Lede herunter oder holen Sie es beim Bürgerdienst oder Sozialdienst des ÖSHZ",
+          "Lassen Sie es vom pflegenden Angehörigen und der gepflegten Person unterschreiben und fügen Sie die Unterlagen bei",
+          "Reichen Sie es am Empfang des Burgerhuis, per Post oder per E-Mail an mantelzorgpremie@lede.be ein",
+          "Das Kollegium entscheidet binnen 30 Tagen nach Fristende und zahlt im ersten Halbjahr aus"
+        ]
+      }
+    },
+    "eligibility": {
+      "checked": "1 Dec 2026",
+      "source_url": [
+        "https://lede.be/sites/default/files/2026-01/GR-15.01.2026-Reglement-tot-het-verlenen-van-een-mantelzorgpremie-gecoordineerde-versie_1.pdf"
+      ],
+      "conditions": {
+        "en": [
+          "The carer is at least 18, domiciled and actually living in Lede, not in need of care themselves, and gives regular unpaid help as a relative, partner, friend or neighbour (not as a professional).",
+          "The person cared for is domiciled and actually living in Lede, at home (not in a nursing home or care institution), and receives the care budget for severe care needs.",
+          "Care lasted at least nine months in the care year; one premium per person cared for and per address, renewed every year."
+        ],
+        "nl": [
+          "De mantelzorger is minstens 18 jaar, gedomicilieerd en effectief verblijvend in Lede, zelf niet hulpbehoevend, en helpt regelmatig en kosteloos als familielid, partner, vriend of buur (geen professionele hulpverlener).",
+          "De zorgbehoevende is gedomicilieerd en effectief verblijvend in Lede, woont thuis (niet in een woonzorgcentrum of verzorgingsinstelling) en heeft recht op het zorgbudget voor zwaar zorgbehoevenden.",
+          "Minstens negen maanden effectieve mantelzorg in het zorgjaar; één premie per zorgbehoevende en per adres, jaarlijks opnieuw aan te vragen."
+        ],
+        "fr": [
+          "L'aidant a au moins 18 ans, est domicilié et réside effectivement à Lede, n'a pas lui-même besoin d'aide et aide régulièrement et gratuitement comme parent, partenaire, ami ou voisin (pas comme professionnel).",
+          "La personne aidée est domiciliée et réside effectivement à Lede, vit à domicile (pas en maison de repos ou institution de soins) et a droit au budget de soins pour personnes fortement dépendantes.",
+          "Au moins neuf mois de soins effectifs dans l'année ; une prime par personne aidée et par adresse, à redemander chaque année."
+        ],
+        "de": [
+          "Der pflegende Angehörige ist mindestens 18, in Lede gemeldet und wohnt tatsächlich dort, ist selbst nicht hilfsbedürftig und hilft regelmäßig und unentgeltlich als Familienmitglied, Partner, Freund oder Nachbar (nicht beruflich).",
+          "Die gepflegte Person ist in Lede gemeldet und wohnt tatsächlich dort, zu Hause (nicht in einem Pflegeheim oder einer Pflegeeinrichtung), und hat Anspruch auf das Pflegebudget für schwer Pflegebedürftige.",
+          "Mindestens neun Monate tatsächliche Pflege im Pflegejahr; eine Prämie pro gepflegter Person und pro Adresse, jedes Jahr neu zu beantragen."
+        ]
+      },
+      "statuses": {
+        "intl-student": {
+          "verdict": "no",
+          "text": {
+            "en": "Not open to you: you must be in the population register, and a temporary study permit puts you in the foreigners' register.",
+            "nl": "Niet voor jou: je moet in het bevolkingsregister staan, en met een tijdelijke verblijfsvergunning voor studies sta je in het vreemdelingenregister.",
+            "fr": "Pas accessible : il faut être inscrit(e) au registre de la population, et un titre de séjour temporaire pour études vous inscrit au registre des étrangers.",
+            "de": "Nicht für Sie: Sie müssen im Bevölkerungsregister stehen, und eine vorübergehende Aufenthaltserlaubnis zum Studium führt ins Fremdenregister."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": 623,
+    "category": "family",
+    "situations": [
+      "children",
+      "low-income"
+    ],
+    "region": [
+      "Flanders"
+    ],
+    "communes": [
+      "36010"
+    ],
+    "institution": "Gemeente Ledegem",
+    "verified": "1 Dec 2026",
+    "status": "verified",
+    "source_url": "https://www.ledegem.be/ledegem/zorg-en-ondersteuning/opvoeding-en-gezin/kansen-voor-ieder-kind",
+    "content": {
+      "en": {
+        "title": "Kansen voor ieder kind (Opportunities for Every Child Allowance, Ledegem)",
+        "desc": "Ledegem gives families with a low income a yearly allowance of €40 to €150 per child towards holidays, a computer, school, childcare, nappies, care products, leisure and sports or club fees.",
+        "deadline": "Once per child per calendar year, with receipts from the current year.",
+        "amount": "Per child per year: €40 (0-5 years), €55 (6-11), €130 (12-17), €150 (18 to 25)",
+        "requirements": [
+          {
+            "type": "doc",
+            "label": "Receipts or invoices for the costs, from the current calendar year"
+          }
+        ],
+        "steps": [
+          "Apply via the online form on the Ledegem website, or make an appointment at the welfare desk if the form is difficult",
+          "Add the receipts or invoices for the costs",
+          "The municipality checks the conditions and pays the allowance"
+        ]
+      },
+      "nl": {
+        "title": "Kansen voor ieder kind (Ledegem)",
+        "desc": "Ledegem geeft gezinnen met een laag inkomen een jaarlijkse toelage van €40 tot €150 per kind voor vakantie, computer, onderwijs, opvang, pampers, verzorgingsproducten, ontspanning en lidgelden voor sport en vrije tijd.",
+        "deadline": "Eén keer per kind per kalenderjaar, met betalingsbewijzen van het lopende jaar.",
+        "amount": "Per kind per jaar: €40 (0-5 jaar), €55 (6-11), €130 (12-17), €150 (18 tot 25)",
+        "requirements": [
+          {
+            "type": "doc",
+            "label": "Kastickets of facturen van de kosten, van het lopende kalenderjaar"
+          }
+        ],
+        "steps": [
+          "Vraag aan via het online formulier op de website van Ledegem, of maak een afspraak bij het welzijnsloket als het formulier moeilijk is",
+          "Voeg de kastickets of facturen toe",
+          "De gemeente controleert de voorwaarden en betaalt de toelage uit"
+        ]
+      },
+      "fr": {
+        "title": "Kansen voor ieder kind (allocation « une chance pour chaque enfant », Ledegem)",
+        "desc": "Ledegem accorde aux familles à faibles revenus une allocation annuelle de 40 € à 150 € par enfant pour les vacances, un ordinateur, l'école, l'accueil, les langes, les produits de soin, les loisirs et les cotisations sportives ou de loisirs.",
+        "deadline": "Une fois par enfant et par année civile, avec des preuves de paiement de l'année en cours.",
+        "amount": "Par enfant et par an : 40 € (0-5 ans), 55 € (6-11), 130 € (12-17), 150 € (18 à 25)",
+        "requirements": [
+          {
+            "type": "doc",
+            "label": "Tickets de caisse ou factures des frais, de l'année civile en cours"
+          }
+        ],
+        "steps": [
+          "Faites la demande via le formulaire en ligne sur le site de Ledegem, ou prenez rendez-vous au guichet social si le formulaire pose problème",
+          "Joignez les tickets de caisse ou factures",
+          "La commune vérifie les conditions et verse l'allocation"
+        ]
+      },
+      "de": {
+        "title": "Kansen voor ieder kind (Zuschuss „Chancen für jedes Kind“, Ledegem)",
+        "desc": "Ledegem gibt Familien mit geringem Einkommen einen jährlichen Zuschuss von 40 € bis 150 € pro Kind für Urlaub, Computer, Schule, Betreuung, Windeln, Pflegeprodukte, Freizeit und Mitgliedsbeiträge für Sport und Freizeit.",
+        "deadline": "Einmal pro Kind und Kalenderjahr, mit Zahlungsbelegen aus dem laufenden Jahr.",
+        "amount": "Pro Kind und Jahr: 40 € (0-5 Jahre), 55 € (6-11), 130 € (12-17), 150 € (18 bis 25)",
+        "requirements": [
+          {
+            "type": "doc",
+            "label": "Kassenbons oder Rechnungen der Kosten aus dem laufenden Kalenderjahr"
+          }
+        ],
+        "steps": [
+          "Beantragen Sie über das Online-Formular auf der Website von Ledegem oder vereinbaren Sie einen Termin am Sozialschalter, wenn das Formular schwierig ist",
+          "Fügen Sie die Kassenbons oder Rechnungen bei",
+          "Die Gemeinde prüft die Bedingungen und zahlt den Zuschuss aus"
+        ]
+      }
+    },
+    "eligibility": {
+      "checked": "1 Dec 2026",
+      "source_url": [
+        "https://www.ledegem.be/ledegem/zorg-en-ondersteuning/opvoeding-en-gezin/kansen-voor-ieder-kind"
+      ],
+      "conditions": {
+        "en": [
+          "A family or single parent with children, with at least one parent or carer domiciled in Ledegem; in shared parenting the child must be domiciled in Ledegem.",
+          "The child receives the social supplement of the Groeipakket, or the parent is in budget guidance, budget management, debt mediation or collective debt settlement with the OCMW of Ledegem.",
+          "Once per child per calendar year, with enough proof of payment (receipt or invoice) from the current year."
+        ],
+        "nl": [
+          "Een gezin of alleenstaande met kinderen waarvan minstens één ouder of opvoeder gedomicilieerd is in Ledegem; bij co-ouderschap moet het kind in Ledegem gedomicilieerd zijn.",
+          "Het kind heeft recht op de sociale toeslag van het Groeipakket, of de ouder is in budgetbegeleiding, budgetbeheer, schuldbemiddeling of collectieve schuldenregeling bij het OCMW van Ledegem.",
+          "Eén keer per kind per kalenderjaar, met voldoende betalingsbewijzen (kasticket of factuur) van het lopende jaar."
+        ],
+        "fr": [
+          "Une famille ou un parent seul avec enfants dont au moins un parent ou éducateur est domicilié à Ledegem ; en coparentalité, l'enfant doit être domicilié à Ledegem.",
+          "L'enfant a droit au supplément social du Groeipakket, ou le parent est en guidance budgétaire, gestion budgétaire, médiation de dettes ou règlement collectif de dettes auprès du CPAS de Ledegem.",
+          "Une fois par enfant et par année civile, avec des preuves de paiement suffisantes (ticket ou facture) de l'année en cours."
+        ],
+        "de": [
+          "Eine Familie oder ein Alleinerziehender mit Kindern, von denen mindestens ein Elternteil oder Erzieher in Ledegem gemeldet ist; bei Co-Elternschaft muss das Kind in Ledegem gemeldet sein.",
+          "Das Kind hat Anspruch auf den Sozialzuschlag des Groeipakket, oder der Elternteil ist in Budgetbegleitung, Budgetverwaltung, Schuldnerberatung oder kollektiver Schuldenregelung beim ÖSHZ Ledegem.",
+          "Einmal pro Kind und Kalenderjahr, mit ausreichenden Zahlungsbelegen (Kassenbon oder Rechnung) aus dem laufenden Jahr."
+        ]
+      }
+    }
+  },
+  {
+    "id": 624,
+    "category": "family",
+    "situations": [
+      "children",
+      "pregnancy"
+    ],
+    "region": [
+      "Flanders"
+    ],
+    "communes": [
+      "34025"
+    ],
+    "institution": "Gemeente Lendelede",
+    "verified": "1 Dec 2026",
+    "status": "verified",
+    "source_url": "https://www.lendelede.be/premie-wasbare-luiers",
+    "content": {
+      "en": {
+        "title": "Premie wasbare luiers (Washable Nappies Premium, Lendelede)",
+        "desc": "Lendelede refunds half of what you pay for reusable nappies for a child up to three, up to €125.",
+        "deadline": "Apply before the child's third birthday; you can apply before the birth with a GP's certificate.",
+        "amount": "Half of the cost, up to €125, paid after proof of purchase",
+        "requirements": [
+          {
+            "type": "doc",
+            "label": "The application form signed by the father, mother or legal guardian"
+          },
+          {
+            "type": "doc",
+            "label": "A copy of the invoice or proof of purchase"
+          }
+        ],
+        "steps": [
+          "Download the application form from the Lendelede website",
+          "Have it signed by the father, mother or legal guardian and add the invoice",
+          "Hand it in at the environment department (Dorpsplein 1, milieudienst@lendelede.be, 051 33 63 05)",
+          "The premium is paid after the proof of purchase is checked"
+        ]
+      },
+      "nl": {
+        "title": "Premie wasbare luiers (Lendelede)",
+        "desc": "Lendelede betaalt de helft terug van wat je uitgeeft aan herbruikbare luiers voor een kind tot drie jaar, tot €125.",
+        "deadline": "Aanvragen voor de derde verjaardag van het kind; aanvragen voor de geboorte kan met een attest van de huisarts.",
+        "amount": "De helft van de kostprijs, maximaal €125, uitbetaald na voorlegging van een aankoopbewijs",
+        "requirements": [
+          {
+            "type": "doc",
+            "label": "Het aanvraagformulier, ondertekend door vader, moeder of wettelijke voogd"
+          },
+          {
+            "type": "doc",
+            "label": "Een kopie van de factuur of het aankoopbewijs"
+          }
+        ],
+        "steps": [
+          "Download het aanvraagformulier op de website van Lendelede",
+          "Laat het ondertekenen door vader, moeder of wettelijke voogd en voeg de factuur toe",
+          "Dien het in bij de milieudienst (Dorpsplein 1, milieudienst@lendelede.be, 051 33 63 05)",
+          "De premie wordt uitbetaald na controle van het aankoopbewijs"
+        ]
+      },
+      "fr": {
+        "title": "Premie wasbare luiers (prime pour langes lavables, Lendelede)",
+        "desc": "Lendelede rembourse la moitié du prix de langes réutilisables pour un enfant jusqu'à trois ans, jusqu'à 125 €.",
+        "deadline": "Demande avant le troisième anniversaire de l'enfant ; possible avant la naissance avec une attestation du médecin traitant.",
+        "amount": "La moitié du coût, au maximum 125 €, versée sur preuve d'achat",
+        "requirements": [
+          {
+            "type": "doc",
+            "label": "Le formulaire de demande signé par le père, la mère ou le tuteur légal"
+          },
+          {
+            "type": "doc",
+            "label": "Une copie de la facture ou de la preuve d'achat"
+          }
+        ],
+        "steps": [
+          "Téléchargez le formulaire sur le site de Lendelede",
+          "Faites-le signer par le père, la mère ou le tuteur légal et joignez la facture",
+          "Déposez-le au service environnement (Dorpsplein 1, milieudienst@lendelede.be, 051 33 63 05)",
+          "La prime est versée après contrôle de la preuve d'achat"
+        ]
+      },
+      "de": {
+        "title": "Premie wasbare luiers (Prämie für Stoffwindeln, Lendelede)",
+        "desc": "Lendelede erstattet die Hälfte des Preises von Mehrwegwindeln für ein Kind bis drei Jahre, bis zu 125 €.",
+        "deadline": "Antrag vor dem dritten Geburtstag des Kindes; vor der Geburt möglich mit einer Bescheinigung des Hausarztes.",
+        "amount": "Die Hälfte der Kosten, höchstens 125 €, ausgezahlt nach Vorlage eines Kaufbelegs",
+        "requirements": [
+          {
+            "type": "doc",
+            "label": "Das vom Vater, der Mutter oder dem gesetzlichen Vormund unterschriebene Antragsformular"
+          },
+          {
+            "type": "doc",
+            "label": "Eine Kopie der Rechnung oder des Kaufbelegs"
+          }
+        ],
+        "steps": [
+          "Laden Sie das Antragsformular von der Website von Lendelede herunter",
+          "Lassen Sie es vom Vater, der Mutter oder dem gesetzlichen Vormund unterschreiben und fügen Sie die Rechnung bei",
+          "Reichen Sie es beim Umweltdienst ein (Dorpsplein 1, milieudienst@lendelede.be, 051 33 63 05)",
+          "Die Prämie wird nach Prüfung des Kaufbelegs ausgezahlt"
+        ]
+      }
+    },
+    "eligibility": {
+      "checked": "1 Dec 2026",
+      "source_url": [
+        "https://www.lendelede.be/premie-wasbare-luiers"
+      ],
+      "conditions": {
+        "en": [
+          "Families and single people registered in Lendelede's population and foreigners' register, with children up to three years old.",
+          "Apply before the child's third birthday, with a copy of the invoice or proof of purchase; before the birth, a GP's certificate is needed."
+        ],
+        "nl": [
+          "Gezinnen en alleenstaanden ingeschreven in het gemeentelijk bevolkings- en vreemdelingenregister van Lendelede, met kinderen tot drie jaar.",
+          "Aanvragen voor de derde verjaardag van het kind, met een kopie van de factuur of het aankoopbewijs; voor de geboorte is een attest van de huisarts nodig."
+        ],
+        "fr": [
+          "Les familles et personnes seules inscrites au registre de la population et des étrangers de Lendelede, avec des enfants jusqu'à trois ans.",
+          "Demande avant le troisième anniversaire de l'enfant, avec une copie de la facture ou de la preuve d'achat ; avant la naissance, une attestation du médecin traitant est nécessaire."
+        ],
+        "de": [
+          "Familien und Alleinstehende, die im Bevölkerungs- und Fremdenregister von Lendelede eingetragen sind, mit Kindern bis drei Jahre.",
+          "Antrag vor dem dritten Geburtstag des Kindes, mit einer Kopie der Rechnung oder des Kaufbelegs; vor der Geburt ist eine Bescheinigung des Hausarztes nötig."
+        ]
+      }
+    }
+  },
+  {
+    "id": 625,
+    "category": "family",
+    "situations": [
+      "pregnancy",
+      "children"
+    ],
+    "region": [
+      "Wallonia"
+    ],
+    "communes": [
+      "53046"
+    ],
+    "institution": "Commune de Lens",
+    "verified": "1 Dec 2026",
+    "status": "verified",
+    "source_url": "https://www.lens.be/ma-commune/services-communaux/finances-1/primes-communales/prime-de-naissance",
+    "content": {
+      "en": {
+        "title": "Prime communale de naissance ou d'adoption (Birth or Adoption Premium, Lens)",
+        "desc": "Lens gives €50 for every birth, and €50 for the adoption of a child under 18.",
+        "deadline": "No deadline stated; paid until the commune's yearly budget runs out (regulation 2026-2031).",
+        "amount": "€50 per birth or per adoption of a child under 18",
+        "requirements": [
+          {
+            "type": "doc",
+            "label": "The commune's application form for the birth or adoption premium"
+          }
+        ],
+        "steps": [
+          "Download the application form from the Lens website (Primes communales)",
+          "Fill it in",
+          "Hand it in at the commune, post it to the Service Finances (Place de la Trinité 1, 7870 Lens) or e-mail it as a PDF to finances@commune-lens.be"
+        ]
+      },
+      "nl": {
+        "title": "Prime communale de naissance ou d'adoption (geboorte- of adoptiepremie, Lens)",
+        "desc": "Lens geeft €50 bij elke geboorte, en €50 bij de adoptie van een kind jonger dan 18 jaar.",
+        "deadline": "Geen termijn vermeld; uitbetaald tot het jaarlijkse gemeentebudget op is (reglement 2026-2031).",
+        "amount": "€50 per geboorte of per adoptie van een kind jonger dan 18",
+        "requirements": [
+          {
+            "type": "doc",
+            "label": "Het aanvraagformulier van de gemeente voor de geboorte- of adoptiepremie"
+          }
+        ],
+        "steps": [
+          "Download het aanvraagformulier op de website van Lens (Primes communales)",
+          "Vul het in",
+          "Geef het af bij de gemeente, stuur het naar de Service Finances (Place de la Trinité 1, 7870 Lens) of mail het als pdf naar finances@commune-lens.be"
+        ]
+      },
+      "fr": {
+        "title": "Prime communale de naissance ou d'adoption (Lens)",
+        "desc": "Lens accorde 50 € pour chaque naissance, et 50 € pour l'adoption d'un enfant de moins de 18 ans.",
+        "deadline": "Pas de délai indiqué ; octroyée jusqu'à épuisement du crédit budgétaire annuel (règlement 2026-2031).",
+        "amount": "50 € par naissance ou par adoption d'un enfant de moins de 18 ans",
+        "requirements": [
+          {
+            "type": "doc",
+            "label": "Le formulaire communal de demande de prime de naissance ou d'adoption"
+          }
+        ],
+        "steps": [
+          "Téléchargez le formulaire sur le site de Lens (Primes communales)",
+          "Complétez-le",
+          "Déposez-le à la commune, envoyez-le au Service Finances (Place de la Trinité 1, 7870 Lens) ou par e-mail en PDF à finances@commune-lens.be"
+        ]
+      },
+      "de": {
+        "title": "Prime communale de naissance ou d'adoption (Geburts- oder Adoptionsprämie, Lens)",
+        "desc": "Lens gibt 50 € für jede Geburt und 50 € für die Adoption eines Kindes unter 18 Jahren.",
+        "deadline": "Keine Frist angegeben; gezahlt, bis das jährliche Gemeindebudget aufgebraucht ist (Regelung 2026-2031).",
+        "amount": "50 € pro Geburt oder pro Adoption eines Kindes unter 18",
+        "requirements": [
+          {
+            "type": "doc",
+            "label": "Das Antragsformular der Gemeinde für die Geburts- oder Adoptionsprämie"
+          }
+        ],
+        "steps": [
+          "Laden Sie das Antragsformular von der Website von Lens herunter (Primes communales)",
+          "Füllen Sie es aus",
+          "Geben Sie es bei der Gemeinde ab, senden Sie es an den Service Finances (Place de la Trinité 1, 7870 Lens) oder per E-Mail als PDF an finances@commune-lens.be"
+        ]
+      }
+    },
+    "eligibility": {
+      "checked": "1 Dec 2026",
+      "source_url": [
+        "https://www.lens.be/ma-commune/services-communaux/finances-1/primes-communales/prime-de-naissance/formulaire-prime-naissance/reglement-prime-naissance-2026-2031.pdf"
+      ],
+      "conditions": {
+        "en": [
+          "Birth: the mother (or the person with parental authority) is registered in the population or foreigners' register of Lens as main residence at the time of the birth.",
+          "Adoption: the legal adoptive parent is registered in the population or foreigners' register of Lens as main residence, and the child is under 18.",
+          "Granted until the commune's yearly budget is used up."
+        ],
+        "nl": [
+          "Geboorte: de moeder (of de persoon met het ouderlijk gezag) staat op het moment van de bevalling als hoofdverblijfplaats ingeschreven in het bevolkings- of vreemdelingenregister van Lens.",
+          "Adoptie: de wettelijke adoptieouder staat als hoofdverblijfplaats ingeschreven in het bevolkings- of vreemdelingenregister van Lens, en het kind is jonger dan 18.",
+          "Toegekend tot het jaarlijkse gemeentebudget op is."
+        ],
+        "fr": [
+          "Naissance : la mère (ou la personne investie de l'autorité parentale) est inscrite au registre de la population ou des étrangers de Lens à titre de résidence principale au moment de l'accouchement.",
+          "Adoption : le parent adoptant au sens de la loi est inscrit au registre de la population ou des étrangers de Lens à titre de résidence principale, et l'enfant a moins de 18 ans.",
+          "Octroyée jusqu'à épuisement du crédit budgétaire annuel."
+        ],
+        "de": [
+          "Geburt: Die Mutter (oder die Person mit elterlicher Sorge) ist zum Zeitpunkt der Entbindung mit Hauptwohnsitz im Bevölkerungs- oder Fremdenregister von Lens eingetragen.",
+          "Adoption: Der gesetzliche Adoptivelternteil ist mit Hauptwohnsitz im Bevölkerungs- oder Fremdenregister von Lens eingetragen, und das Kind ist unter 18.",
+          "Gewährt, bis das jährliche Gemeindebudget aufgebraucht ist."
+        ]
+      }
+    }
+  },
+  {
+    "id": 626,
+    "category": "health",
+    "situations": [
+      "health-issue",
+      "low-income"
+    ],
+    "region": [
+      "Flanders"
+    ],
+    "communes": [
+      "23104"
+    ],
+    "institution": "OCMW Lennik",
+    "verified": "1 Dec 2026",
+    "status": "verified",
+    "source_url": "https://www.lennik.be/producten/detail/742/mantelzorgpremie",
+    "content": {
+      "en": {
+        "title": "Mantelzorgpremie (Carer Premium, Lennik)",
+        "desc": "Lennik's OCMW pays €74 a month to a carer who lives with and looks after a resident with a care need on a low income, plus €75 in gift vouchers in December.",
+        "deadline": "No deadline: the right starts the month after you apply; renew every year.",
+        "amount": "€74 per month from January to November (indexed every January), paid in June and November, plus three €25 gift vouchers in December",
+        "requirements": [
+          {
+            "type": "doc",
+            "label": "The application form"
+          },
+          {
+            "type": "doc",
+            "label": "The tax assessment of the person cared for (income of two years earlier)"
+          },
+          {
+            "type": "doc",
+            "label": "Proof of the care need: a positive BelRAI Screener for the care budget, a disability recognition of at least 9 points (FOD Sociale Zekerheid), or for a child a care-need certificate (Opgroeien) of at least 6-8 points"
+          }
+        ],
+        "steps": [
+          "Download the application form from the Lennik website or ask the OCMW social service for it",
+          "Send it with the documents by e-mail or post to the OCMW social service (Deken Verbesseltstraat 9, sociale.dienst@lennik.be, 02 532 41 45)",
+          "If approved, the premium starts the month after your application; renew the documents each December"
+        ]
+      },
+      "nl": {
+        "title": "Mantelzorgpremie (Lennik)",
+        "desc": "Het OCMW van Lennik betaalt €74 per maand aan een mantelzorger die samenwoont met en zorgt voor een zorgbehoevende inwoner met een laag inkomen, plus €75 aan geschenkbonnen in december.",
+        "deadline": "Geen termijn: het recht gaat in de maand na de aanvraag; jaarlijks te hernieuwen.",
+        "amount": "€74 per maand van januari tot november (jaarlijks in januari geïndexeerd), uitbetaald in juni en november, plus drie geschenkbonnen van €25 in december",
+        "requirements": [
+          {
+            "type": "doc",
+            "label": "Het aanvraagformulier"
+          },
+          {
+            "type": "doc",
+            "label": "Het aanslagbiljet van de zorgbehoevende (inkomsten van twee jaar terug)"
+          },
+          {
+            "type": "doc",
+            "label": "Bewijs van zorgbehoevendheid: een positieve BelRAI Screener voor het zorgbudget, een erkenning van een handicap met minstens 9 punten (FOD Sociale Zekerheid), of voor een kind een attest zorgbehoefte (Opgroeien) met minstens 6-8 punten"
+          }
+        ],
+        "steps": [
+          "Download het aanvraagformulier op de website van Lennik of vraag het aan bij de sociale dienst van het OCMW",
+          "Bezorg het met de documenten via mail of post aan de sociale dienst van het OCMW (Deken Verbesseltstraat 9, sociale.dienst@lennik.be, 02 532 41 45)",
+          "Na goedkeuring gaat het recht in de maand na de aanvraag; hernieuw de documenten elk jaar in december"
+        ]
+      },
+      "fr": {
+        "title": "Mantelzorgpremie (prime pour aidant proche, Lennik)",
+        "desc": "Le CPAS de Lennik verse 74 € par mois à l'aidant proche qui vit avec un habitant dépendant à faibles revenus et le soigne, plus 75 € en chèques-cadeaux en décembre.",
+        "deadline": "Pas de délai : le droit commence le mois suivant la demande ; à renouveler chaque année.",
+        "amount": "74 € par mois de janvier à novembre (indexés chaque janvier), versés en juin et novembre, plus trois chèques-cadeaux de 25 € en décembre",
+        "requirements": [
+          {
+            "type": "doc",
+            "label": "Le formulaire de demande"
+          },
+          {
+            "type": "doc",
+            "label": "L'avertissement-extrait de rôle de la personne aidée (revenus d'il y a deux ans)"
+          },
+          {
+            "type": "doc",
+            "label": "La preuve de la dépendance : un BelRAI Screener positif pour le budget de soins, une reconnaissance de handicap d'au moins 9 points (SPF Sécurité sociale), ou pour un enfant une attestation de besoin de soins (Opgroeien) d'au moins 6-8 points"
+          }
+        ],
+        "steps": [
+          "Téléchargez le formulaire sur le site de Lennik ou demandez-le au service social du CPAS",
+          "Envoyez-le avec les documents par e-mail ou par la poste au service social du CPAS (Deken Verbesseltstraat 9, sociale.dienst@lennik.be, 02 532 41 45)",
+          "Si la demande est acceptée, le droit commence le mois suivant ; renouvelez les documents chaque année en décembre"
+        ]
+      },
+      "de": {
+        "title": "Mantelzorgpremie (Prämie für pflegende Angehörige, Lennik)",
+        "desc": "Das ÖSHZ Lennik zahlt 74 € pro Monat an pflegende Angehörige, die mit einem pflegebedürftigen Einwohner mit geringem Einkommen zusammenleben und ihn versorgen, dazu 75 € in Geschenkgutscheinen im Dezember.",
+        "deadline": "Keine Frist: Der Anspruch beginnt im Monat nach dem Antrag; jährlich zu erneuern.",
+        "amount": "74 € pro Monat von Januar bis November (jedes Jahr im Januar indexiert), ausgezahlt im Juni und November, dazu drei Geschenkgutscheine zu 25 € im Dezember",
+        "requirements": [
+          {
+            "type": "doc",
+            "label": "Das Antragsformular"
+          },
+          {
+            "type": "doc",
+            "label": "Der Steuerbescheid der gepflegten Person (Einkünfte von vor zwei Jahren)"
+          },
+          {
+            "type": "doc",
+            "label": "Nachweis des Pflegebedarfs: ein positiver BelRAI Screener für das Pflegebudget, eine Anerkennung einer Behinderung mit mindestens 9 Punkten (FÖD Soziale Sicherheit) oder für ein Kind eine Bescheinigung über den Pflegebedarf (Opgroeien) mit mindestens 6-8 Punkten"
+          }
+        ],
+        "steps": [
+          "Laden Sie das Antragsformular von der Website von Lennik herunter oder fragen Sie es beim Sozialdienst des ÖSHZ an",
+          "Senden Sie es mit den Unterlagen per E-Mail oder Post an den Sozialdienst des ÖSHZ (Deken Verbesseltstraat 9, sociale.dienst@lennik.be, 02 532 41 45)",
+          "Nach Genehmigung beginnt der Anspruch im Folgemonat; erneuern Sie die Unterlagen jedes Jahr im Dezember"
+        ]
+      }
+    },
+    "eligibility": {
+      "checked": "1 Dec 2026",
+      "source_url": [
+        "https://www.lennik.be/file/download/4b926369-8d3c-4670-97ad-010cbd577bc9/aSmERl5QiNNnaL9rdADjEiITCoJ7usNt9Dxfl1JnA3d.pdf"
+      ],
+      "conditions": {
+        "en": [
+          "The person cared for lives with the carer and both are registered at the same address in Lennik's population register.",
+          "The joint taxable income of the person cared for is within the limits for the increased reimbursement (verhoogde tegemoetkoming) of health insurance.",
+          "The person cared for cannot carry out daily activities independently: adults show a positive BelRAI Screener for the care budget or a disability recognition of at least 9 points; children a care-need certificate of at least 6-8 points over the three pillars with at least 4 in the first.",
+          "One premium per person cared for; a carer can look after at most two people; report changes or absences of more than a month, and renew every year."
+        ],
+        "nl": [
+          "De zorgbehoevende woont samen met de mantelzorger en beiden zijn op hetzelfde adres ingeschreven in het bevolkingsregister van Lennik.",
+          "Het gezamenlijk belastbaar inkomen van de zorgbehoevende blijft binnen de grenzen voor de verhoogde tegemoetkoming in de ziekte- en invaliditeitsverzekering.",
+          "De zorgbehoevende kan dagelijkse handelingen niet zelfstandig uitvoeren: volwassenen met een positieve BelRAI Screener voor het zorgbudget of een erkenning van een handicap met minstens 9 punten; kinderen met een attest zorgbehoefte van minstens 6-8 punten over de drie pijlers en minstens 4 in de eerste pijler.",
+          "Eén premie per zorgbehoevende; een mantelzorger kan maximaal twee zorgbehoevenden verzorgen; meld wijzigingen of afwezigheid van meer dan een maand, en hernieuw jaarlijks."
+        ],
+        "fr": [
+          "La personne aidée vit avec l'aidant et tous deux sont inscrits à la même adresse au registre de la population de Lennik.",
+          "Le revenu imposable globalement de la personne aidée reste dans les limites de l'intervention majorée de l'assurance soins de santé.",
+          "La personne aidée ne peut pas accomplir seule les actes quotidiens : adultes avec un BelRAI Screener positif pour le budget de soins ou une reconnaissance de handicap d'au moins 9 points ; enfants avec une attestation de besoin de soins d'au moins 6-8 points sur les trois piliers dont au moins 4 dans le premier.",
+          "Une prime par personne aidée ; un aidant peut soigner au maximum deux personnes ; signalez tout changement ou absence de plus d'un mois, et renouvelez chaque année."
+        ],
+        "de": [
+          "Die gepflegte Person wohnt mit dem pflegenden Angehörigen zusammen und beide sind unter derselben Adresse im Bevölkerungsregister von Lennik eingetragen.",
+          "Das gemeinsame steuerpflichtige Einkommen der gepflegten Person liegt innerhalb der Grenzen für die erhöhte Kostenerstattung der Krankenversicherung.",
+          "Die gepflegte Person kann alltägliche Handlungen nicht selbständig ausführen: Erwachsene mit positivem BelRAI Screener für das Pflegebudget oder anerkannter Behinderung von mindestens 9 Punkten; Kinder mit einer Bescheinigung über den Pflegebedarf von mindestens 6-8 Punkten über die drei Säulen und mindestens 4 in der ersten.",
+          "Eine Prämie pro gepflegter Person; ein Angehöriger kann höchstens zwei Personen pflegen; Änderungen oder Abwesenheiten von über einem Monat melden und jährlich erneuern."
+        ]
+      },
+      "statuses": {
+        "intl-student": {
+          "verdict": "no",
+          "text": {
+            "en": "Not open to you: you must be in the population register, and a temporary study permit puts you in the foreigners' register.",
+            "nl": "Niet voor jou: je moet in het bevolkingsregister staan, en met een tijdelijke verblijfsvergunning voor studies sta je in het vreemdelingenregister.",
+            "fr": "Pas accessible : il faut être inscrit(e) au registre de la population, et un titre de séjour temporaire pour études vous inscrit au registre des étrangers.",
+            "de": "Nicht für Sie: Sie müssen im Bevölkerungsregister stehen, und eine vorübergehende Aufenthaltserlaubnis zum Studium führt ins Fremdenregister."
+          }
+        }
+      }
+    }
   }
 ]
