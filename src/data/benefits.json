@@ -79241,5 +79241,1011 @@
         }
       }
     }
+  },
+  {
+    "id": 627,
+    "category": "housing",
+    "situations": [
+      "low-income"
+    ],
+    "region": [
+      "Flanders"
+    ],
+    "communes": [
+      "71034"
+    ],
+    "institution": "OCMW Leopoldsburg",
+    "verified": "2 Dec 2026",
+    "status": "verified",
+    "source_url": "https://www.leopoldsburg.be/budgetmeter-zomeroplading",
+    "content": {
+      "en": {
+        "title": "Budgetmeter - zomeroplading (Budget Meter Summer Top-up Refund, Leopoldsburg)",
+        "desc": "If you have a budget meter for gas or for electricity used only for heating, Leopoldsburg's OCMW refunds 20% of what you load onto the card between 1 May and 30 September, up to €100.",
+        "deadline": "Top-ups between 1 May and 30 September count.",
+        "amount": "20% of the amount topped up between 1 May and 30 September, up to €100",
+        "requirements": [
+          {
+            "type": "id",
+            "label": "Your identity card (copy)"
+          },
+          {
+            "type": "doc",
+            "label": "The registration document you received by post with the letter"
+          },
+          {
+            "type": "doc",
+            "label": "Your bank card (copy)"
+          }
+        ],
+        "steps": [
+          "Top up your budget meter card every month between 1 May and 30 September",
+          "Make an appointment with the social service (011 29 39 70 or socialedienst@leopoldsburg.be)",
+          "Hand in the registration document with copies of your identity card and bank card"
+        ]
+      },
+      "nl": {
+        "title": "Budgetmeter - zomeroplading (Leopoldsburg)",
+        "desc": "Heb je een budgetmeter voor aardgas of voor elektriciteit die alleen voor verwarming dient, dan betaalt het OCMW van Leopoldsburg 20% terug van wat je tussen 1 mei en 30 september op je kaart laadt, met een maximum van €100.",
+        "deadline": "Opladingen tussen 1 mei en 30 september tellen mee.",
+        "amount": "20% van het bedrag dat je tussen 1 mei en 30 september oplaadt, maximaal €100",
+        "requirements": [
+          {
+            "type": "id",
+            "label": "Je identiteitskaart (kopie)"
+          },
+          {
+            "type": "doc",
+            "label": "Het inschrijvingsdocument dat je met de brief via de post kreeg"
+          },
+          {
+            "type": "doc",
+            "label": "Je bankkaart (kopie)"
+          }
+        ],
+        "steps": [
+          "Laad je budgetmeterkaart elke maand op tussen 1 mei en 30 september",
+          "Maak een afspraak met de sociale dienst (011 29 39 70 of socialedienst@leopoldsburg.be)",
+          "Bezorg het inschrijvingsdocument met een kopie van je identiteitskaart en bankkaart"
+        ]
+      },
+      "fr": {
+        "title": "Budgetmeter - zomeroplading (remboursement des recharges d'été du compteur à budget, Leopoldsburg)",
+        "desc": "Si vous avez un compteur à budget pour le gaz ou pour l'électricité servant uniquement au chauffage, le CPAS (OCMW) de Leopoldsburg rembourse 20 % de ce que vous chargez sur la carte entre le 1er mai et le 30 septembre, avec un maximum de 100 €.",
+        "deadline": "Les recharges entre le 1er mai et le 30 septembre comptent.",
+        "amount": "20 % du montant rechargé entre le 1er mai et le 30 septembre, maximum 100 €",
+        "requirements": [
+          {
+            "type": "id",
+            "label": "Votre carte d'identité (copie)"
+          },
+          {
+            "type": "doc",
+            "label": "Le document d'inscription reçu par la poste avec la lettre"
+          },
+          {
+            "type": "doc",
+            "label": "Votre carte bancaire (copie)"
+          }
+        ],
+        "steps": [
+          "Rechargez votre carte de compteur à budget chaque mois entre le 1er mai et le 30 septembre",
+          "Prenez rendez-vous avec le service social (011 29 39 70 ou socialedienst@leopoldsburg.be)",
+          "Remettez le document d'inscription avec une copie de votre carte d'identité et de votre carte bancaire"
+        ]
+      },
+      "de": {
+        "title": "Budgetmeter - zomeroplading (Sommer-Aufladungsrückerstattung für den Budgetzähler, Leopoldsburg)",
+        "desc": "Wenn Sie einen Budgetzähler für Erdgas oder für nur zum Heizen genutzten Strom haben, erstattet das ÖSHZ (OCMW) Leopoldsburg 20 % dessen, was Sie zwischen dem 1. Mai und dem 30. September auf die Karte laden, höchstens 100 €.",
+        "deadline": "Aufladungen zwischen dem 1. Mai und dem 30. September zählen.",
+        "amount": "20 % des zwischen dem 1. Mai und dem 30. September aufgeladenen Betrags, höchstens 100 €",
+        "requirements": [
+          {
+            "type": "id",
+            "label": "Ihr Personalausweis (Kopie)"
+          },
+          {
+            "type": "doc",
+            "label": "Das Anmeldedokument, das Sie mit dem Brief per Post erhalten haben"
+          },
+          {
+            "type": "doc",
+            "label": "Ihre Bankkarte (Kopie)"
+          }
+        ],
+        "steps": [
+          "Laden Sie Ihre Budgetzählerkarte zwischen dem 1. Mai und dem 30. September jeden Monat auf",
+          "Vereinbaren Sie einen Termin beim Sozialdienst (011 29 39 70 oder socialedienst@leopoldsburg.be)",
+          "Reichen Sie das Anmeldedokument mit Kopien Ihres Personalausweises und Ihrer Bankkarte ein"
+        ]
+      }
+    },
+    "eligibility": {
+      "checked": "2 Dec 2026",
+      "source_url": [
+        "https://www.leopoldsburg.be/budgetmeter-zomeroplading"
+      ],
+      "conditions": {
+        "en": [
+          "You have a budget meter for natural gas, or for electricity used only for heating.",
+          "Only top-ups made between 1 May and 30 September count; the OCMW refunds 20% of them, up to €100."
+        ],
+        "nl": [
+          "Je hebt een budgetmeter voor aardgas, of voor elektriciteit die uitsluitend voor verwarming dient.",
+          "Alleen opladingen tussen 1 mei en 30 september tellen; het OCMW betaalt 20% ervan terug, maximaal €100."
+        ],
+        "fr": [
+          "Vous avez un compteur à budget pour le gaz naturel, ou pour l'électricité servant uniquement au chauffage.",
+          "Seules les recharges entre le 1er mai et le 30 septembre comptent ; le CPAS en rembourse 20 %, maximum 100 €."
+        ],
+        "de": [
+          "Sie haben einen Budgetzähler für Erdgas oder für ausschließlich zum Heizen genutzten Strom.",
+          "Nur Aufladungen zwischen dem 1. Mai und dem 30. September zählen; das ÖSHZ erstattet 20 % davon, höchstens 100 €."
+        ]
+      }
+    }
+  },
+  {
+    "id": 628,
+    "category": "health",
+    "situations": [
+      "health-issue"
+    ],
+    "region": [
+      "Flanders"
+    ],
+    "communes": [
+      "36011"
+    ],
+    "institution": "OCMW Lichtervelde",
+    "verified": "2 Dec 2026",
+    "status": "verified",
+    "source_url": "https://www.lichtervelde.be/financiele-tegemoetkoming-voor-incontinentiemateriaal",
+    "content": {
+      "en": {
+        "title": "Financiële tegemoetkoming voor incontinentiemateriaal (Incontinence Allowance, Lichtervelde)",
+        "desc": "People in Lichtervelde with an incontinence or kidney problem get €56 a year towards waste bags.",
+        "deadline": "Hand in a doctor's certificate every year; paid yearly.",
+        "amount": "€56 a year",
+        "requirements": [
+          {
+            "type": "id",
+            "label": "Proof of identity"
+          },
+          {
+            "type": "doc",
+            "label": "A doctor's certificate"
+          },
+          {
+            "type": "doc",
+            "label": "A sticker from your health fund and your bank account number"
+          }
+        ],
+        "steps": [
+          "Contact the OCMW at the Sociaal Huis",
+          "Talk through your situation with a social worker",
+          "Hand in the doctor's certificate, health-fund sticker and account number; renew every year"
+        ]
+      },
+      "nl": {
+        "title": "Financiële tegemoetkoming voor incontinentiemateriaal (Lichtervelde)",
+        "desc": "Inwoners van Lichtervelde met een incontinentieprobleem of een nierproblematiek krijgen jaarlijks €56 voor de aankoop van vuilniszakken.",
+        "deadline": "Bezorg jaarlijks een doktersattest; de premie wordt jaarlijks uitbetaald.",
+        "amount": "€56 per jaar",
+        "requirements": [
+          {
+            "type": "id",
+            "label": "Identiteitsbewijs"
+          },
+          {
+            "type": "doc",
+            "label": "Een doktersattest"
+          },
+          {
+            "type": "doc",
+            "label": "Een klevertje van je ziekenfonds en je rekeningnummer"
+          }
+        ],
+        "steps": [
+          "Neem contact op met het OCMW in het Sociaal Huis",
+          "Bespreek je situatie met een maatschappelijk werker",
+          "Bezorg het doktersattest, het klevertje van je ziekenfonds en je rekeningnummer; jaarlijks te hernieuwen"
+        ]
+      },
+      "fr": {
+        "title": "Financiële tegemoetkoming voor incontinentiemateriaal (intervention pour matériel d'incontinence, Lichtervelde)",
+        "desc": "Les habitants de Lichtervelde ayant un problème d'incontinence ou rénal reçoivent 56 € par an pour l'achat de sacs poubelles.",
+        "deadline": "Remettez un certificat médical chaque année ; paiement annuel.",
+        "amount": "56 € par an",
+        "requirements": [
+          {
+            "type": "id",
+            "label": "Une preuve d'identité"
+          },
+          {
+            "type": "doc",
+            "label": "Un certificat médical"
+          },
+          {
+            "type": "doc",
+            "label": "Une vignette de votre mutualité et votre numéro de compte"
+          }
+        ],
+        "steps": [
+          "Contactez le CPAS (OCMW) au Sociaal Huis",
+          "Examinez votre situation avec un assistant social",
+          "Remettez le certificat médical, la vignette de mutualité et votre numéro de compte ; à renouveler chaque année"
+        ]
+      },
+      "de": {
+        "title": "Financiële tegemoetkoming voor incontinentiemateriaal (Zuschuss für Inkontinenzmaterial, Lichtervelde)",
+        "desc": "Einwohner von Lichtervelde mit einem Inkontinenz- oder Nierenproblem erhalten jährlich 56 € für den Kauf von Müllsäcken.",
+        "deadline": "Reichen Sie jedes Jahr ein ärztliches Attest ein; jährliche Auszahlung.",
+        "amount": "56 € pro Jahr",
+        "requirements": [
+          {
+            "type": "id",
+            "label": "Ein Identitätsnachweis"
+          },
+          {
+            "type": "doc",
+            "label": "Ein ärztliches Attest"
+          },
+          {
+            "type": "doc",
+            "label": "Eine Vignette Ihrer Krankenkasse und Ihre Kontonummer"
+          }
+        ],
+        "steps": [
+          "Wenden Sie sich an das ÖSHZ (OCMW) im Sociaal Huis",
+          "Besprechen Sie Ihre Lage mit einem Sozialarbeiter",
+          "Reichen Sie das Attest, die Krankenkassenvignette und Ihre Kontonummer ein; jedes Jahr erneuern"
+        ]
+      }
+    },
+    "eligibility": {
+      "checked": "2 Dec 2026",
+      "source_url": [
+        "https://www.lichtervelde.be/financiele-tegemoetkoming-voor-incontinentiemateriaal"
+      ],
+      "conditions": {
+        "en": [
+          "You are an inhabitant of Lichtervelde.",
+          "You use incontinence material (incontinence or kidney problem), shown by a doctor's certificate handed in every year."
+        ],
+        "nl": [
+          "Je bent inwoner van de gemeente Lichtervelde.",
+          "Je gebruikt incontinentiemateriaal (incontinentie- of nierproblematiek), aangetoond met een doktersattest dat je jaarlijks bezorgt."
+        ],
+        "fr": [
+          "Vous êtes habitant(e) de la commune de Lichtervelde.",
+          "Vous utilisez du matériel d'incontinence (problème d'incontinence ou rénal), attesté par un certificat médical remis chaque année."
+        ],
+        "de": [
+          "Sie sind Einwohner der Gemeinde Lichtervelde.",
+          "Sie verwenden Inkontinenzmaterial (Inkontinenz- oder Nierenproblem), nachgewiesen durch ein jährlich eingereichtes ärztliches Attest."
+        ]
+      }
+    }
+  },
+  {
+    "id": 629,
+    "category": "health",
+    "situations": [
+      "health-issue"
+    ],
+    "region": [
+      "Flanders"
+    ],
+    "communes": [
+      "36011"
+    ],
+    "institution": "OCMW Lichtervelde",
+    "verified": "2 Dec 2026",
+    "status": "verified",
+    "source_url": "https://www.lichtervelde.be/mantelzorgpremie",
+    "content": {
+      "en": {
+        "title": "Mantelzorgpremie (Carer Premium, Lichtervelde)",
+        "desc": "If you give long-term unpaid care to someone in Lichtervelde who is entitled to the Flemish care insurance, you can get €150 a year, paid every six months.",
+        "deadline": "Starts the first day of the month after the application; reviewed every year.",
+        "amount": "€150 a year, paid every six months",
+        "requirements": [
+          {
+            "type": "doc",
+            "label": "The application form with a declaration on honour"
+          },
+          {
+            "type": "doc",
+            "label": "Proof that the Flemish care insurance (zorgverzekering) was granted"
+          }
+        ],
+        "steps": [
+          "Get the application form at the Sociaal Huis / De Ploeg",
+          "Fill it in with the declaration on honour and add the care-insurance approval",
+          "Hand it in at the Sociaal Huis; the OCMW council decides within a month"
+        ]
+      },
+      "nl": {
+        "title": "Mantelzorgpremie (Lichtervelde)",
+        "desc": "Verleen je langdurig en onbetaald zorg aan iemand in Lichtervelde die recht heeft op de Vlaamse zorgverzekering, dan kun je €150 per jaar krijgen, zesmaandelijks uitbetaald.",
+        "deadline": "Gaat in op de eerste dag van de maand na de aanvraag; jaarlijks herzien.",
+        "amount": "€150 per jaar, zesmaandelijks uitbetaald",
+        "requirements": [
+          {
+            "type": "doc",
+            "label": "Het aanvraagformulier met verklaring op erewoord"
+          },
+          {
+            "type": "doc",
+            "label": "Bewijs van goedkeuring van de Vlaamse zorgverzekering"
+          }
+        ],
+        "steps": [
+          "Vraag het aanvraagformulier in het Sociaal Huis / De Ploeg",
+          "Vul het in met de verklaring op erewoord en voeg het bewijs van de zorgverzekering toe",
+          "Dien het in bij het Sociaal Huis; de Raad voor Maatschappelijk Welzijn beslist binnen de maand"
+        ]
+      },
+      "fr": {
+        "title": "Mantelzorgpremie (prime aidant proche, Lichtervelde)",
+        "desc": "Si vous apportez à long terme des soins non rémunérés à une personne de Lichtervelde ayant droit à l'assurance soins flamande, vous pouvez recevoir 150 € par an, versés tous les six mois.",
+        "deadline": "Prend cours le premier jour du mois suivant la demande ; révision chaque année.",
+        "amount": "150 € par an, versés tous les six mois",
+        "requirements": [
+          {
+            "type": "doc",
+            "label": "Le formulaire de demande avec la déclaration sur l'honneur"
+          },
+          {
+            "type": "doc",
+            "label": "La preuve d'octroi de l'assurance soins flamande (zorgverzekering)"
+          }
+        ],
+        "steps": [
+          "Demandez le formulaire au Sociaal Huis / De Ploeg",
+          "Complétez-le avec la déclaration sur l'honneur et joignez la preuve de l'assurance soins",
+          "Déposez-le au Sociaal Huis ; le conseil de l'action sociale décide dans le mois"
+        ]
+      },
+      "de": {
+        "title": "Mantelzorgpremie (Prämie für pflegende Angehörige, Lichtervelde)",
+        "desc": "Wenn Sie langfristig und unbezahlt eine Person in Lichtervelde pflegen, die Anspruch auf die flämische Pflegeversicherung hat, können Sie 150 € pro Jahr erhalten, halbjährlich ausgezahlt.",
+        "deadline": "Beginnt am ersten Tag des Monats nach dem Antrag; jährliche Überprüfung.",
+        "amount": "150 € pro Jahr, halbjährlich ausgezahlt",
+        "requirements": [
+          {
+            "type": "doc",
+            "label": "Das Antragsformular mit ehrenwörtlicher Erklärung"
+          },
+          {
+            "type": "doc",
+            "label": "Nachweis der Bewilligung der flämischen Pflegeversicherung (zorgverzekering)"
+          }
+        ],
+        "steps": [
+          "Holen Sie das Antragsformular im Sociaal Huis / De Ploeg",
+          "Füllen Sie es mit der ehrenwörtlichen Erklärung aus und fügen Sie den Nachweis der Pflegeversicherung bei",
+          "Reichen Sie es im Sociaal Huis ein; der Sozialhilferat entscheidet innerhalb eines Monats"
+        ]
+      }
+    },
+    "eligibility": {
+      "checked": "2 Dec 2026",
+      "source_url": [
+        "https://www.lichtervelde.be/mantelzorgpremie"
+      ],
+      "conditions": {
+        "en": [
+          "The person cared for cannot look after themselves because of illness or accident, needs lasting help, and is entitled to the Flemish care insurance (zorgverzekering).",
+          "The person cared for has been domiciled in Lichtervelde for at least 3 months and does not live permanently in an institution such as a care home; one premium per domicile address.",
+          "The carer is an adult, lives within 15 km, is not a professional carer for that person, and declares on honour to give regular care at home.",
+          "No age or income condition; not combined with the municipal social-pedagogical allowance (under 21), which must be used first; suspended during a stay of more than a month in hospital or short stay."
+        ],
+        "nl": [
+          "De zorgbehoevende kan zichzelf door ziekte of ongeval niet meer verzorgen, heeft blijvend hulp nodig en heeft recht op de Vlaamse zorgverzekering.",
+          "De zorgbehoevende is minstens 3 maanden gedomicilieerd in Lichtervelde en is niet permanent opgenomen in een instelling zoals een WZC; één premie per domicilieadres.",
+          "De mantelzorger is meerderjarig, woont binnen een straal van 15 km, is geen professionele hulpverlener van de zorgbehoevende en verklaart op erewoord regelmatig thuiszorg te geven.",
+          "Geen leeftijds- of inkomensvoorwaarde; geen cumul met de gemeentelijke sociaal-pedagogische toelage (tot 21 jaar), die eerst moet worden uitgeput; geschorst bij een opname van meer dan een maand in ziekenhuis of kortverblijf."
+        ],
+        "fr": [
+          "La personne aidée ne peut plus prendre soin d'elle-même à cause d'une maladie ou d'un accident, a besoin d'une aide durable et a droit à l'assurance soins flamande.",
+          "La personne aidée est domiciliée à Lichtervelde depuis au moins 3 mois et ne vit pas en permanence dans une institution comme une maison de repos ; une prime par adresse de domicile.",
+          "L'aidant est majeur, habite dans un rayon de 15 km, n'est pas un soignant professionnel de cette personne et déclare sur l'honneur apporter des soins réguliers à domicile.",
+          "Pas de condition d'âge ni de revenus ; pas de cumul avec l'allocation socio-pédagogique communale (jusqu'à 21 ans), à épuiser d'abord ; suspendue en cas d'hospitalisation ou de court séjour de plus d'un mois."
+        ],
+        "de": [
+          "Die gepflegte Person kann sich wegen Krankheit oder Unfall nicht mehr selbst versorgen, braucht dauerhaft Hilfe und hat Anspruch auf die flämische Pflegeversicherung.",
+          "Die gepflegte Person hat seit mindestens 3 Monaten ihren Wohnsitz in Lichtervelde und lebt nicht dauerhaft in einer Einrichtung wie einem Pflegeheim; eine Prämie pro Wohnsitzadresse.",
+          "Der pflegende Angehörige ist volljährig, wohnt im Umkreis von 15 km, ist keine professionelle Pflegekraft dieser Person und erklärt ehrenwörtlich, regelmäßig häusliche Pflege zu leisten.",
+          "Keine Alters- oder Einkommensbedingung; nicht kumulierbar mit der kommunalen sozialpädagogischen Zulage (bis 21 Jahre), die zuerst auszuschöpfen ist; ausgesetzt bei einem Krankenhaus- oder Kurzaufenthalt von über einem Monat."
+        ]
+      }
+    }
+  },
+  {
+    "id": 630,
+    "category": "family",
+    "situations": [
+      "pregnancy",
+      "children"
+    ],
+    "region": [
+      "Wallonia"
+    ],
+    "communes": [
+      "84035"
+    ],
+    "institution": "Commune de Libin",
+    "verified": "2 Dec 2026",
+    "status": "verified",
+    "source_url": "https://www.libin.be/prime-de-naissance",
+    "content": {
+      "en": {
+        "title": "Prime de naissance (Birth Premium, Libin)",
+        "desc": "Libin gives up to €125 (a premium or an equivalent gift) for every newborn whose parent or parents are in Libin's population register.",
+        "deadline": "The population service sends the form within three months of the birth.",
+        "amount": "Up to €125 per newborn",
+        "requirements": [
+          {
+            "type": "doc",
+            "label": "The birth premium form sent by the population service"
+          },
+          {
+            "type": "doc",
+            "label": "Your bank account number"
+          }
+        ],
+        "steps": [
+          "Wait for the form the population service sends within three months of the birth",
+          "Fill it in with your bank account number",
+          "Return it to the commune (you can also give your account number at the Easter egg hunt you are invited to)"
+        ]
+      },
+      "nl": {
+        "title": "Prime de naissance (geboortepremie, Libin)",
+        "desc": "Libin geeft tot €125 (een premie of een gelijkwaardig geschenk) voor elke pasgeborene van wie de ouder(s) in het bevolkingsregister van Libin staan.",
+        "deadline": "De dienst bevolking stuurt het formulier binnen drie maanden na de geboorte.",
+        "amount": "Tot €125 per pasgeborene",
+        "requirements": [
+          {
+            "type": "doc",
+            "label": "Het formulier voor de geboortepremie dat de dienst bevolking stuurt"
+          },
+          {
+            "type": "doc",
+            "label": "Je bankrekeningnummer"
+          }
+        ],
+        "steps": [
+          "Wacht op het formulier dat de dienst bevolking binnen drie maanden na de geboorte stuurt",
+          "Vul het in met je bankrekeningnummer",
+          "Bezorg het terug aan de gemeente (je kunt je rekeningnummer ook doorgeven op de paaseierenzoektocht waarvoor je wordt uitgenodigd)"
+        ]
+      },
+      "fr": {
+        "title": "Prime de naissance (Libin)",
+        "desc": "Libin octroie jusqu'à 125 € (une prime ou un cadeau équivalent) pour tout nouveau-né dont le ou les parents sont inscrits au registre de la population de Libin.",
+        "deadline": "Le service population envoie le formulaire dans les trois mois de la naissance.",
+        "amount": "Jusqu'à 125 € par nouveau-né",
+        "requirements": [
+          {
+            "type": "doc",
+            "label": "Le formulaire de prime de naissance envoyé par le service population"
+          },
+          {
+            "type": "doc",
+            "label": "Votre numéro de compte bancaire"
+          }
+        ],
+        "steps": [
+          "Attendez le formulaire envoyé par le service population dans les trois mois de la naissance",
+          "Complétez-le avec votre numéro de compte",
+          "Renvoyez-le à la commune (vous pouvez aussi communiquer votre numéro de compte lors de la chasse aux œufs à laquelle vous êtes invités)"
+        ]
+      },
+      "de": {
+        "title": "Prime de naissance (Geburtsprämie, Libin)",
+        "desc": "Libin gewährt bis zu 125 € (eine Prämie oder ein gleichwertiges Geschenk) für jedes Neugeborene, dessen Elternteil oder Eltern im Bevölkerungsregister von Libin eingetragen sind.",
+        "deadline": "Der Bevölkerungsdienst schickt das Formular innerhalb von drei Monaten nach der Geburt.",
+        "amount": "Bis zu 125 € pro Neugeborenem",
+        "requirements": [
+          {
+            "type": "doc",
+            "label": "Das vom Bevölkerungsdienst geschickte Formular für die Geburtsprämie"
+          },
+          {
+            "type": "doc",
+            "label": "Ihre Bankkontonummer"
+          }
+        ],
+        "steps": [
+          "Warten Sie auf das Formular, das der Bevölkerungsdienst innerhalb von drei Monaten nach der Geburt schickt",
+          "Füllen Sie es mit Ihrer Kontonummer aus",
+          "Senden Sie es an die Gemeinde zurück (Sie können Ihre Kontonummer auch bei der Ostereiersuche angeben, zu der Sie eingeladen werden)"
+        ]
+      }
+    },
+    "eligibility": {
+      "checked": "2 Dec 2026",
+      "source_url": [
+        "https://www.libin.be/prime-la-naissance-et-lacquisition-de-couches-lavables",
+        "https://www.libin.be/prime-de-naissance"
+      ],
+      "conditions": {
+        "en": [
+          "The parent or parents of the newborn are registered in the population register of Libin.",
+          "Granted for births from 1 January 2023 onwards, as a premium or an equivalent gift of up to €125."
+        ],
+        "nl": [
+          "De ouder(s) van de pasgeborene staan ingeschreven in het bevolkingsregister van Libin.",
+          "Toegekend voor geboortes vanaf 1 januari 2023, als premie of gelijkwaardig geschenk van maximaal €125."
+        ],
+        "fr": [
+          "Le ou les parents du nouveau-né sont inscrits au registre de la population de la commune de Libin.",
+          "Octroyée pour les naissances à partir du 1er janvier 2023, sous forme de prime ou de cadeau équivalent de 125 € maximum."
+        ],
+        "de": [
+          "Der Elternteil oder die Eltern des Neugeborenen sind im Bevölkerungsregister von Libin eingetragen.",
+          "Gewährt für Geburten ab dem 1. Januar 2023, als Prämie oder gleichwertiges Geschenk von höchstens 125 €."
+        ]
+      },
+      "statuses": {
+        "intl-student": {
+          "verdict": "no",
+          "text": {
+            "en": "Not open to you: you must be in the population register, and a temporary study permit puts you in the foreigners' register.",
+            "nl": "Niet voor jou: je moet in het bevolkingsregister staan, en met een tijdelijke verblijfsvergunning voor studies sta je in het vreemdelingenregister.",
+            "fr": "Pas accessible : il faut être inscrit(e) au registre de la population, et un titre de séjour temporaire pour études vous inscrit au registre des étrangers.",
+            "de": "Nicht für Sie: Sie müssen im Bevölkerungsregister stehen, und eine vorübergehende Aufenthaltserlaubnis zum Studium führt ins Fremdenregister."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": 631,
+    "category": "family",
+    "situations": [
+      "children",
+      "pregnancy"
+    ],
+    "region": [
+      "Wallonia"
+    ],
+    "communes": [
+      "84035"
+    ],
+    "institution": "Commune de Libin",
+    "verified": "2 Dec 2026",
+    "status": "verified",
+    "source_url": "https://www.libin.be/prime-la-naissance-et-lacquisition-de-couches-lavables",
+    "content": {
+      "en": {
+        "title": "Prime pour l'achat de langes lavables (Washable Nappies Premium, Libin)",
+        "desc": "Libin refunds 50% of what you spend on washable nappies, up to €100 per child.",
+        "deadline": "Apply before the child turns 2.",
+        "amount": "50% of the purchase, up to €100 per child (several invoices can be added together)",
+        "requirements": [
+          {
+            "type": "doc",
+            "label": "The application form"
+          },
+          {
+            "type": "doc",
+            "label": "Copy of the purchase invoice(s)"
+          },
+          {
+            "type": "doc",
+            "label": "Proof of payment"
+          }
+        ],
+        "steps": [
+          "Download the form from the Libin website or ask the energy adviser (061 260 826, r.elmoumen@libin.be)",
+          "Fill it in and add the invoice(s) and proof of payment",
+          "Send it to the commune before the child turns 2"
+        ]
+      },
+      "nl": {
+        "title": "Prime pour l'achat de langes lavables (premie wasbare luiers, Libin)",
+        "desc": "Libin betaalt 50% terug van wat je uitgeeft aan wasbare luiers, met een maximum van €100 per kind.",
+        "deadline": "Aanvragen voor het kind 2 jaar wordt.",
+        "amount": "50% van de aankoop, maximaal €100 per kind (meerdere facturen mogen samen)",
+        "requirements": [
+          {
+            "type": "doc",
+            "label": "Het aanvraagformulier"
+          },
+          {
+            "type": "doc",
+            "label": "Kopie van de aankoopfactuur of -facturen"
+          },
+          {
+            "type": "doc",
+            "label": "Betalingsbewijs"
+          }
+        ],
+        "steps": [
+          "Download het formulier op de website van Libin of vraag het aan de energieadviseur (061 260 826, r.elmoumen@libin.be)",
+          "Vul het in en voeg de factuur of facturen en het betalingsbewijs toe",
+          "Bezorg het aan de gemeente voor het kind 2 jaar wordt"
+        ]
+      },
+      "fr": {
+        "title": "Prime pour l'achat de langes lavables (Libin)",
+        "desc": "Libin rembourse 50 % de vos achats de langes lavables, avec un maximum de 100 € par enfant.",
+        "deadline": "Demande à introduire avant que l'enfant atteigne 2 ans.",
+        "amount": "50 % de la facture, maximum 100 € par enfant (plusieurs factures cumulables)",
+        "requirements": [
+          {
+            "type": "doc",
+            "label": "Le formulaire de demande"
+          },
+          {
+            "type": "doc",
+            "label": "Copie de la ou des factures d'achat"
+          },
+          {
+            "type": "doc",
+            "label": "La preuve de paiement"
+          }
+        ],
+        "steps": [
+          "Téléchargez le formulaire sur le site de Libin ou demandez-le au conseiller en énergie (061 260 826, r.elmoumen@libin.be)",
+          "Complétez-le et joignez la ou les factures et la preuve de paiement",
+          "Renvoyez-le à l'administration communale avant les 2 ans de l'enfant"
+        ]
+      },
+      "de": {
+        "title": "Prime pour l'achat de langes lavables (Prämie für Stoffwindeln, Libin)",
+        "desc": "Libin erstattet 50 % Ihrer Ausgaben für Stoffwindeln, höchstens 100 € pro Kind.",
+        "deadline": "Antrag vor dem 2. Geburtstag des Kindes stellen.",
+        "amount": "50 % des Kaufs, höchstens 100 € pro Kind (mehrere Rechnungen können zusammengezählt werden)",
+        "requirements": [
+          {
+            "type": "doc",
+            "label": "Das Antragsformular"
+          },
+          {
+            "type": "doc",
+            "label": "Kopie der Kaufrechnung(en)"
+          },
+          {
+            "type": "doc",
+            "label": "Zahlungsnachweis"
+          }
+        ],
+        "steps": [
+          "Laden Sie das Formular von der Website von Libin herunter oder fragen Sie den Energieberater (061 260 826, r.elmoumen@libin.be)",
+          "Füllen Sie es aus und fügen Sie Rechnung(en) und Zahlungsnachweis bei",
+          "Senden Sie es vor dem 2. Geburtstag des Kindes an die Gemeinde"
+        ]
+      }
+    },
+    "eligibility": {
+      "checked": "2 Dec 2026",
+      "source_url": [
+        "https://www.libin.be/prime-la-naissance-et-lacquisition-de-couches-lavables"
+      ],
+      "conditions": {
+        "en": [
+          "The father, mother or legal guardian applies for a child registered in the population registers of Libin.",
+          "Apply before the child turns 2; once per child and per household."
+        ],
+        "nl": [
+          "De vader, moeder of wettelijke voogd vraagt aan voor een kind dat in de bevolkingsregisters van Libin is ingeschreven.",
+          "Aanvragen voor het kind 2 jaar wordt; eenmaal per kind en per gezin."
+        ],
+        "fr": [
+          "Le père, la mère ou le tuteur légal introduit la demande pour un enfant dûment inscrit aux registres de la population de Libin.",
+          "Demande avant que l'enfant atteigne 2 ans ; une seule fois par enfant et par ménage."
+        ],
+        "de": [
+          "Vater, Mutter oder gesetzlicher Vormund beantragen für ein Kind, das in den Bevölkerungsregistern von Libin eingetragen ist.",
+          "Antrag vor dem 2. Geburtstag des Kindes; einmal pro Kind und Haushalt."
+        ]
+      },
+      "statuses": {
+        "intl-student": {
+          "verdict": "no",
+          "text": {
+            "en": "Not open to you: you must be in the population register, and a temporary study permit puts you in the foreigners' register.",
+            "nl": "Niet voor jou: je moet in het bevolkingsregister staan, en met een tijdelijke verblijfsvergunning voor studies sta je in het vreemdelingenregister.",
+            "fr": "Pas accessible : il faut être inscrit(e) au registre de la population, et un titre de séjour temporaire pour études vous inscrit au registre des étrangers.",
+            "de": "Nicht für Sie: Sie müssen im Bevölkerungsregister stehen, und eine vorübergehende Aufenthaltserlaubnis zum Studium führt ins Fremdenregister."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": 632,
+    "category": "health",
+    "situations": [
+      "health-issue"
+    ],
+    "region": [
+      "Flanders"
+    ],
+    "communes": [
+      "23044"
+    ],
+    "institution": "OCMW Liedekerke",
+    "verified": "2 Dec 2026",
+    "status": "verified",
+    "source_url": "https://www.liedekerke.be/milieu-en-dierenwelzijn/afval/diftarpremie",
+    "content": {
+      "en": {
+        "title": "Diftarpremie (Incontinence Waste Premium, Liedekerke)",
+        "desc": "Liedekerke's OCMW pays a yearly premium towards incontinence material: €40 for people with severe care needs, €20 for others with the incontinence allowance or an untreatable illness causing a lot of waste.",
+        "deadline": "Apply by 31 December for the following calendar year; renew every year. Paid in January-February.",
+        "amount": "€40 a year (severe care needs) or €20 a year (not dependent, or untreatable illness); only the highest if several apply",
+        "requirements": [
+          {
+            "type": "doc",
+            "label": "The application form (paper at the town hall or web form)"
+          },
+          {
+            "type": "doc",
+            "label": "Health-fund certificate of the incontinence allowance (incontinentieforfait), or a doctor's certificate for an untreatable illness"
+          }
+        ],
+        "steps": [
+          "Get the paper form at the town hall reception or use the web form on liedekerke.be",
+          "Add the health-fund or doctor's certificate",
+          "Submit it by 31 December for the next year, and again every year"
+        ]
+      },
+      "nl": {
+        "title": "Diftarpremie (Liedekerke)",
+        "desc": "Het OCMW van Liedekerke geeft een jaarlijkse tegemoetkoming in de kosten voor incontinentiemateriaal: €40 voor zwaar zorgbehoevenden, €20 voor anderen met een incontinentieforfait of een onbehandelbare ziekte die veel afval geeft.",
+        "deadline": "Aanvragen uiterlijk 31 december voor het volgende kalenderjaar; elk jaar hernieuwen. Betaling in januari-februari.",
+        "amount": "€40 per jaar (zwaar zorgbehoevend) of €20 per jaar (niet afhankelijk, of onbehandelbare ziekte); bij samenloop alleen de hoogste",
+        "requirements": [
+          {
+            "type": "doc",
+            "label": "Het aanvraagformulier (op papier in het gemeentehuis of via het webformulier)"
+          },
+          {
+            "type": "doc",
+            "label": "Attest van het ziekenfonds over het incontinentieforfait, of een attest van de behandelende arts bij een onbehandelbare ziekte"
+          }
+        ],
+        "steps": [
+          "Haal het papieren formulier aan het onthaal van het gemeentehuis of gebruik het webformulier op liedekerke.be",
+          "Voeg het attest van het ziekenfonds of de arts toe",
+          "Dien het in uiterlijk 31 december voor het volgende jaar, en hernieuw elk jaar"
+        ]
+      },
+      "fr": {
+        "title": "Diftarpremie (prime pour déchets d'incontinence, Liedekerke)",
+        "desc": "Le CPAS (OCMW) de Liedekerke verse une intervention annuelle dans les frais de matériel d'incontinence : 40 € pour les personnes lourdement dépendantes, 20 € pour les autres bénéficiaires du forfait incontinence ou atteints d'une maladie incurable produisant beaucoup de déchets.",
+        "deadline": "Demande au plus tard le 31 décembre pour l'année civile suivante ; à renouveler chaque année. Paiement en janvier-février.",
+        "amount": "40 € par an (lourdement dépendant) ou 20 € par an (non dépendant, ou maladie incurable) ; en cas de cumul, seul le montant le plus élevé",
+        "requirements": [
+          {
+            "type": "doc",
+            "label": "Le formulaire de demande (papier à la maison communale ou formulaire en ligne)"
+          },
+          {
+            "type": "doc",
+            "label": "L'attestation de la mutualité pour le forfait incontinence, ou une attestation du médecin traitant en cas de maladie incurable"
+          }
+        ],
+        "steps": [
+          "Prenez le formulaire papier à l'accueil de la maison communale ou utilisez le formulaire en ligne sur liedekerke.be",
+          "Joignez l'attestation de la mutualité ou du médecin",
+          "Introduisez-le au plus tard le 31 décembre pour l'année suivante, et renouvelez chaque année"
+        ]
+      },
+      "de": {
+        "title": "Diftarpremie (Prämie für Inkontinenzabfall, Liedekerke)",
+        "desc": "Das ÖSHZ (OCMW) Liedekerke zahlt jährlich einen Zuschuss zu den Kosten für Inkontinenzmaterial: 40 € für schwer pflegebedürftige Personen, 20 € für andere mit Inkontinenzpauschale oder einer unheilbaren Krankheit mit viel Abfall.",
+        "deadline": "Antrag bis spätestens 31. Dezember für das folgende Kalenderjahr; jedes Jahr erneuern. Zahlung im Januar-Februar.",
+        "amount": "40 € pro Jahr (schwer pflegebedürftig) oder 20 € pro Jahr (nicht abhängig oder unheilbare Krankheit); bei Zusammentreffen nur der höchste Betrag",
+        "requirements": [
+          {
+            "type": "doc",
+            "label": "Das Antragsformular (auf Papier im Gemeindehaus oder als Webformular)"
+          },
+          {
+            "type": "doc",
+            "label": "Bescheinigung der Krankenkasse über die Inkontinenzpauschale oder ein Attest des behandelnden Arztes bei einer unheilbaren Krankheit"
+          }
+        ],
+        "steps": [
+          "Holen Sie das Papierformular am Empfang des Gemeindehauses oder nutzen Sie das Webformular auf liedekerke.be",
+          "Fügen Sie die Bescheinigung der Krankenkasse oder des Arztes bei",
+          "Reichen Sie es bis spätestens 31. Dezember für das nächste Jahr ein und erneuern Sie es jedes Jahr"
+        ]
+      }
+    },
+    "eligibility": {
+      "checked": "2 Dec 2026",
+      "source_url": [
+        "https://www.liedekerke.be/milieu-en-dierenwelzijn/afval/diftarpremie"
+      ],
+      "conditions": {
+        "en": [
+          "You live in Liedekerke and meet all conditions at the time of the application.",
+          "You have the incontinence allowance (incontinentieforfait) from your health fund, as a person with severe care needs or as a non-dependent person, or a doctor certifies an untreatable illness whose care produces abnormally much waste.",
+          "Apply by 31 December for the next calendar year and renew every year."
+        ],
+        "nl": [
+          "Je bent inwoner van Liedekerke en voldoet op het ogenblik van de aanvraag aan alle voorwaarden.",
+          "Je hebt via je ziekenfonds recht op het incontinentieforfait, als zwaar zorgbehoevende of als niet-afhankelijke persoon, of een arts attesteert een onbehandelbare ziekte waarvan de verzorging abnormaal veel afvalmateriaal oplevert.",
+          "Aanvragen uiterlijk 31 december voor het volgende kalenderjaar en elk jaar hernieuwen."
+        ],
+        "fr": [
+          "Vous habitez Liedekerke et remplissez toutes les conditions au moment de la demande.",
+          "Vous avez droit, via votre mutualité, au forfait incontinence, comme personne lourdement dépendante ou non dépendante, ou un médecin atteste une maladie incurable dont les soins produisent anormalement beaucoup de déchets.",
+          "Demande au plus tard le 31 décembre pour l'année civile suivante, à renouveler chaque année."
+        ],
+        "de": [
+          "Sie wohnen in Liedekerke und erfüllen zum Zeitpunkt des Antrags alle Bedingungen.",
+          "Sie haben über Ihre Krankenkasse Anspruch auf die Inkontinenzpauschale, als schwer pflegebedürftige oder nicht abhängige Person, oder ein Arzt bescheinigt eine unheilbare Krankheit, deren Pflege ungewöhnlich viel Abfall verursacht.",
+          "Antrag bis spätestens 31. Dezember für das folgende Kalenderjahr, jedes Jahr zu erneuern."
+        ]
+      }
+    }
+  },
+  {
+    "id": 633,
+    "category": "family",
+    "situations": [
+      "children",
+      "pregnancy"
+    ],
+    "region": [
+      "Wallonia"
+    ],
+    "communes": [
+      "84077"
+    ],
+    "institution": "Commune de Libramont-Chevigny",
+    "verified": "2 Dec 2026",
+    "status": "verified",
+    "source_url": "https://www.libramontchevigny.be/mon-administration-communale/service-communaux/primes-communales/prime-a-lutilisation-de-couches-lavables",
+    "content": {
+      "en": {
+        "title": "Prime à l'utilisation de couches lavables (Washable Nappies Premium, Libramont-Chevigny)",
+        "desc": "Libramont-Chevigny refunds 50% of what you spend on washable nappies, up to €100, paid in LibraChèques for local shops.",
+        "deadline": "Apply at the latest one month after the child turns 2.5; once per child.",
+        "amount": "50% of the purchase, up to €100, in LibraChèques (local shop vouchers)",
+        "requirements": [
+          {
+            "type": "doc",
+            "label": "The application form"
+          },
+          {
+            "type": "doc",
+            "label": "A household composition certificate"
+          },
+          {
+            "type": "doc",
+            "label": "Paid invoices or receipts for the nappies, in the parent's or guardian's name"
+          }
+        ],
+        "steps": [
+          "Download the application form from the Libramont-Chevigny website (Primes communales)",
+          "Fill it in and add the household composition and the receipts",
+          "Send it to the officer in charge (alexandre.pierret@libramont.be, 061 51 01 45) by post, e-mail or in person"
+        ]
+      },
+      "nl": {
+        "title": "Prime à l'utilisation de couches lavables (premie wasbare luiers, Libramont-Chevigny)",
+        "desc": "Libramont-Chevigny betaalt 50% terug van wat je uitgeeft aan wasbare luiers, met een maximum van €100, in LibraChèques voor lokale winkels.",
+        "deadline": "Aanvragen uiterlijk een maand nadat het kind 2,5 jaar wordt; eenmaal per kind.",
+        "amount": "50% van de aankoop, maximaal €100, in LibraChèques (bonnen voor lokale handelaars)",
+        "requirements": [
+          {
+            "type": "doc",
+            "label": "Het aanvraagformulier"
+          },
+          {
+            "type": "doc",
+            "label": "Een gezinssamenstelling"
+          },
+          {
+            "type": "doc",
+            "label": "Betaalde facturen of kassatickets van de luiers, op naam van de ouder of voogd"
+          }
+        ],
+        "steps": [
+          "Download het aanvraagformulier op de website van Libramont-Chevigny (Primes communales)",
+          "Vul het in en voeg de gezinssamenstelling en de aankoopbewijzen toe",
+          "Bezorg het aan de behandelende ambtenaar (alexandre.pierret@libramont.be, 061 51 01 45) per post, e-mail of persoonlijk"
+        ]
+      },
+      "fr": {
+        "title": "Prime à l'utilisation de couches lavables (Libramont-Chevigny)",
+        "desc": "Libramont-Chevigny rembourse 50 % de vos achats de couches lavables, avec un maximum de 100 €, en LibraChèques valables dans les commerces locaux.",
+        "deadline": "Demande au plus tard 1 mois après les 2,5 ans de l'enfant ; une seule fois par enfant.",
+        "amount": "50 % du montant d'achat, maximum 100 €, en LibraChèques (commerces locaux)",
+        "requirements": [
+          {
+            "type": "doc",
+            "label": "Le formulaire de demande"
+          },
+          {
+            "type": "doc",
+            "label": "Une composition de famille"
+          },
+          {
+            "type": "doc",
+            "label": "Les factures acquittées ou tickets de caisse des couches, au nom de la mère, du père ou du tuteur"
+          }
+        ],
+        "steps": [
+          "Téléchargez le formulaire sur le site de Libramont-Chevigny (Primes communales)",
+          "Complétez-le et joignez la composition de famille et les preuves d'achat",
+          "Faites-le parvenir à l'agent traitant (alexandre.pierret@libramont.be, 061 51 01 45) par courrier, courriel ou en main propre"
+        ]
+      },
+      "de": {
+        "title": "Prime à l'utilisation de couches lavables (Prämie für Stoffwindeln, Libramont-Chevigny)",
+        "desc": "Libramont-Chevigny erstattet 50 % Ihrer Ausgaben für Stoffwindeln, höchstens 100 €, in LibraChèques für örtliche Geschäfte.",
+        "deadline": "Antrag spätestens einen Monat nachdem das Kind 2,5 Jahre alt wird; einmal pro Kind.",
+        "amount": "50 % des Kaufs, höchstens 100 €, in LibraChèques (Gutscheine für örtliche Geschäfte)",
+        "requirements": [
+          {
+            "type": "doc",
+            "label": "Das Antragsformular"
+          },
+          {
+            "type": "doc",
+            "label": "Eine Haushaltszusammensetzung"
+          },
+          {
+            "type": "doc",
+            "label": "Bezahlte Rechnungen oder Kassenbons der Windeln, auf den Namen des Elternteils oder Vormunds"
+          }
+        ],
+        "steps": [
+          "Laden Sie das Antragsformular von der Website von Libramont-Chevigny herunter (Primes communales)",
+          "Füllen Sie es aus und fügen Sie die Haushaltszusammensetzung und die Kaufbelege bei",
+          "Senden Sie es an den zuständigen Beamten (alexandre.pierret@libramont.be, 061 51 01 45) per Post, E-Mail oder persönlich"
+        ]
+      }
+    },
+    "eligibility": {
+      "checked": "2 Dec 2026",
+      "source_url": [
+        "https://www.libramontchevigny.be/mon-administration-communale/service-communaux/primes-communales/prime-a-lutilisation-de-couches-lavables/prime-a-lutilisation-de-couches-lavables-1/delibe-prime-couches-lavable.pdf"
+      ],
+      "conditions": {
+        "en": [
+          "The applicant (mother, father or legal guardian) and the child are registered in the population register of Libramont-Chevigny on the date of the application.",
+          "For children from birth to 2.5 years; apply at the latest one month after the child turns 2.5, once per child, in one single application.",
+          "Purchases may date from at most six months before the child's registration and must be in the applicant's name; granted within the approved budget."
+        ],
+        "nl": [
+          "De aanvrager (moeder, vader of wettelijke voogd) en het kind staan op de datum van de aanvraag ingeschreven in het bevolkingsregister van Libramont-Chevigny.",
+          "Voor kinderen van de geboorte tot 2,5 jaar; aanvragen uiterlijk een maand nadat het kind 2,5 jaar wordt, eenmaal per kind, in één enkele aanvraag.",
+          "Aankopen mogen hoogstens zes maanden voor de inschrijving van het kind liggen en moeten op naam van de aanvrager staan; toegekend binnen het goedgekeurde budget."
+        ],
+        "fr": [
+          "Le demandeur (mère, père ou tuteur légal) et l'enfant sont inscrits au registre de la population de Libramont-Chevigny à la date d'introduction de la demande.",
+          "Pour les enfants de la naissance à 2,5 ans ; demande au plus tard 1 mois après les 2,5 ans de l'enfant, une seule fois par enfant, en une seule demande.",
+          "Les achats peuvent être antérieurs de six mois au maximum à l'inscription de l'enfant et doivent être libellés au nom du demandeur ; dans les limites des crédits budgétaires approuvés."
+        ],
+        "de": [
+          "Der Antragsteller (Mutter, Vater oder gesetzlicher Vormund) und das Kind sind am Tag des Antrags im Bevölkerungsregister von Libramont-Chevigny eingetragen.",
+          "Für Kinder von der Geburt bis 2,5 Jahre; Antrag spätestens einen Monat nachdem das Kind 2,5 Jahre alt wird, einmal pro Kind, in einem einzigen Antrag.",
+          "Käufe dürfen höchstens sechs Monate vor der Eintragung des Kindes liegen und müssen auf den Namen des Antragstellers lauten; im Rahmen der bewilligten Haushaltsmittel."
+        ]
+      },
+      "statuses": {
+        "intl-student": {
+          "verdict": "no",
+          "text": {
+            "en": "Not open to you: you must be in the population register, and a temporary study permit puts you in the foreigners' register.",
+            "nl": "Niet voor jou: je moet in het bevolkingsregister staan, en met een tijdelijke verblijfsvergunning voor studies sta je in het vreemdelingenregister.",
+            "fr": "Pas accessible : il faut être inscrit(e) au registre de la population, et un titre de séjour temporaire pour études vous inscrit au registre des étrangers.",
+            "de": "Nicht für Sie: Sie müssen im Bevölkerungsregister stehen, und eine vorübergehende Aufenthaltserlaubnis zum Studium führt ins Fremdenregister."
+          }
+        }
+      }
+    }
   }
 ]

@@ -2581,49 +2581,81 @@
       "name": "Les Bons Villers",
       "checked": "1 Dec 2026",
       "ids": []
-    }
-  ],
-  "queue": [
+    },
     {
       "nis": "71034",
-      "name": "Leopoldsburg / Bourg-Léopold"
+      "name": "Leopoldsburg / Bourg-Léopold",
+      "checked": "2 Dec 2026",
+      "ids": [
+        627
+      ]
     },
     {
       "nis": "51069",
-      "name": "Lessen / Lessines"
+      "name": "Lessen / Lessines",
+      "checked": "2 Dec 2026",
+      "ids": []
     },
     {
       "nis": "57094",
-      "name": "Leuze-en-Hainaut"
+      "name": "Leuze-en-Hainaut",
+      "checked": "2 Dec 2026",
+      "ids": []
     },
     {
       "nis": "36011",
-      "name": "Lichtervelde"
+      "name": "Lichtervelde",
+      "checked": "2 Dec 2026",
+      "ids": [
+        628,
+        629
+      ]
     },
     {
       "nis": "84035",
-      "name": "Libin"
+      "name": "Libin",
+      "checked": "2 Dec 2026",
+      "ids": [
+        630,
+        631
+      ]
     },
     {
       "nis": "23044",
-      "name": "Liedekerke"
+      "name": "Liedekerke",
+      "checked": "2 Dec 2026",
+      "ids": [
+        632
+      ]
     },
     {
       "nis": "84077",
-      "name": "Libramont-Chevigny"
+      "name": "Libramont-Chevigny",
+      "checked": "2 Dec 2026",
+      "ids": [
+        633
+      ]
     },
     {
       "nis": "63045",
-      "name": "Lierneux"
+      "name": "Lierneux",
+      "checked": "2 Dec 2026",
+      "ids": []
     },
     {
       "nis": "45063",
-      "name": "Lierde"
+      "name": "Lierde",
+      "checked": "2 Dec 2026",
+      "ids": []
     },
     {
       "nis": "64047",
-      "name": "Lijsem / Lincent"
-    },
+      "name": "Lijsem / Lincent",
+      "checked": "2 Dec 2026",
+      "ids": []
+    }
+  ],
+  "queue": [
     {
       "nis": "44085",
       "name": "Lievegem"
