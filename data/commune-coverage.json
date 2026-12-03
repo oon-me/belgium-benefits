@@ -2653,49 +2653,89 @@
       "name": "Lijsem / Lincent",
       "checked": "2 Dec 2026",
       "ids": []
-    }
-  ],
-  "queue": [
+    },
     {
       "nis": "44085",
-      "name": "Lievegem"
+      "name": "Lievegem",
+      "checked": "3 Dec 2026",
+      "ids": [
+        634,
+        635
+      ]
     },
     {
       "nis": "63046",
-      "name": "Limburg / Limbourg"
+      "name": "Limburg / Limbourg",
+      "checked": "3 Dec 2026",
+      "ids": []
     },
     {
       "nis": "13019",
-      "name": "Lille"
+      "name": "Lille",
+      "checked": "3 Dec 2026",
+      "ids": [
+        636
+      ]
     },
     {
       "nis": "56044",
-      "name": "Lobbes"
+      "name": "Lobbes",
+      "checked": "3 Dec 2026",
+      "ids": [
+        637
+      ]
     },
     {
       "nis": "23100",
-      "name": "Linkebeek"
+      "name": "Linkebeek",
+      "checked": "3 Dec 2026",
+      "ids": [
+        638
+      ]
     },
     {
       "nis": "63048",
-      "name": "Lontzen"
+      "name": "Lontzen",
+      "checked": "3 Dec 2026",
+      "ids": [
+        639
+      ]
     },
     {
       "nis": "11025",
-      "name": "Lint"
+      "name": "Lint",
+      "checked": "3 Dec 2026",
+      "ids": [
+        640
+      ]
     },
     {
       "nis": "24133",
-      "name": "Linter"
+      "name": "Linter",
+      "checked": "3 Dec 2026",
+      "ids": [
+        641
+      ]
     },
     {
       "nis": "63049",
-      "name": "Malmedy"
+      "name": "Malmedy",
+      "checked": "3 Dec 2026",
+      "ids": [
+        642
+      ]
     },
     {
       "nis": "32030",
-      "name": "Lo-Reninge"
-    },
+      "name": "Lo-Reninge",
+      "checked": "3 Dec 2026",
+      "ids": [
+        643,
+        644
+      ]
+    }
+  ],
+  "queue": [
     {
       "nis": "55086",
       "name": "Manage"

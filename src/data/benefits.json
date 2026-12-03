@@ -80247,5 +80247,1491 @@
         }
       }
     }
+  },
+  {
+    "id": 634,
+    "category": "health",
+    "situations": [
+      "health-issue"
+    ],
+    "region": [
+      "Flanders"
+    ],
+    "communes": [
+      "44085"
+    ],
+    "institution": "OCMW Lievegem",
+    "verified": "3 Dec 2026",
+    "status": "verified",
+    "source_url": "https://www.lievegem.be/product/thuiszorgpremie",
+    "content": {
+      "en": {
+        "title": "Thuiszorgpremie (Home Care Premium, Lievegem)",
+        "desc": "Lievegem's OCMW pays up to €200 a year to people aged 65 or over who need care and get help from carers or professional services to keep living at home.",
+        "deadline": "Apply again every year; you must be registered in Lievegem on 1 January of the year you apply.",
+        "amount": "Up to €200 a year",
+        "requirements": [
+          {
+            "type": "doc",
+            "label": "The application form"
+          },
+          {
+            "type": "doc",
+            "label": "A BelRAI Screener certificate showing the degree of care need"
+          },
+          {
+            "type": "doc",
+            "label": "A sworn statement listing the help you receive"
+          }
+        ],
+        "steps": [
+          "Apply digitally on lievegem.be or make an appointment with the OCMW social service",
+          "Add the BelRAI Screener certificate and the sworn statement",
+          "Hand everything in at the OCMW social service, and apply again every year"
+        ]
+      },
+      "nl": {
+        "title": "Thuiszorgpremie (Lievegem)",
+        "desc": "Het OCMW van Lievegem geeft tot €200 per jaar aan zorgbehoevende 65-plussers die hulp krijgen van mantelzorgers of professionele diensten om thuis te kunnen blijven wonen.",
+        "deadline": "Elk jaar opnieuw aanvragen; je moet op 1 januari van het jaar van de aanvraag in Lievegem ingeschreven zijn.",
+        "amount": "Tot €200 per jaar",
+        "requirements": [
+          {
+            "type": "doc",
+            "label": "Het aanvraagformulier"
+          },
+          {
+            "type": "doc",
+            "label": "Een attest BelRAI Screener dat de graad van zorgbehoevendheid aantoont"
+          },
+          {
+            "type": "doc",
+            "label": "Een verklaring op eer over de hulp die je krijgt"
+          }
+        ],
+        "steps": [
+          "Vraag digitaal aan op lievegem.be of maak een afspraak bij de sociale dienst van het OCMW",
+          "Voeg het attest BelRAI Screener en de verklaring op eer toe",
+          "Bezorg alles aan de sociale dienst van het OCMW en herhaal de aanvraag elk jaar"
+        ]
+      },
+      "fr": {
+        "title": "Thuiszorgpremie (prime de soins à domicile, Lievegem)",
+        "desc": "Le CPAS (OCMW) de Lievegem verse jusqu'à 200 € par an aux personnes de 65 ans ou plus qui ont besoin de soins et sont aidées par des aidants proches ou des services professionnels pour rester à domicile.",
+        "deadline": "Demande à renouveler chaque année ; vous devez être inscrit(e) à Lievegem au 1er janvier de l'année de la demande.",
+        "amount": "Jusqu'à 200 € par an",
+        "requirements": [
+          {
+            "type": "doc",
+            "label": "Le formulaire de demande"
+          },
+          {
+            "type": "doc",
+            "label": "Une attestation BelRAI Screener indiquant le degré de dépendance"
+          },
+          {
+            "type": "doc",
+            "label": "Une déclaration sur l'honneur indiquant l'aide reçue"
+          }
+        ],
+        "steps": [
+          "Faites la demande en ligne sur lievegem.be ou prenez rendez-vous au service social du CPAS",
+          "Joignez l'attestation BelRAI Screener et la déclaration sur l'honneur",
+          "Remettez le tout au service social du CPAS, et renouvelez la demande chaque année"
+        ]
+      },
+      "de": {
+        "title": "Thuiszorgpremie (Prämie für häusliche Pflege, Lievegem)",
+        "desc": "Das ÖSHZ (OCMW) Lievegem zahlt bis zu 200 € pro Jahr an pflegebedürftige Personen ab 65 Jahren, die von pflegenden Angehörigen oder professionellen Diensten unterstützt werden, um zu Hause wohnen zu bleiben.",
+        "deadline": "Jedes Jahr neu beantragen; Sie müssen am 1. Januar des Antragsjahres in Lievegem eingetragen sein.",
+        "amount": "Bis zu 200 € pro Jahr",
+        "requirements": [
+          {
+            "type": "doc",
+            "label": "Das Antragsformular"
+          },
+          {
+            "type": "doc",
+            "label": "Eine BelRAI-Screener-Bescheinigung über den Grad der Pflegebedürftigkeit"
+          },
+          {
+            "type": "doc",
+            "label": "Eine eidesstattliche Erklärung über die Hilfe, die Sie erhalten"
+          }
+        ],
+        "steps": [
+          "Beantragen Sie online auf lievegem.be oder vereinbaren Sie einen Termin beim Sozialdienst des ÖSHZ",
+          "Fügen Sie die BelRAI-Screener-Bescheinigung und die eidesstattliche Erklärung bei",
+          "Reichen Sie alles beim Sozialdienst des ÖSHZ ein und wiederholen Sie den Antrag jedes Jahr"
+        ]
+      }
+    },
+    "eligibility": {
+      "checked": "3 Dec 2026",
+      "source_url": [
+        "https://www.lievegem.be/product/thuiszorgpremie"
+      ],
+      "conditions": {
+        "en": [
+          "You are at least 65 in the year of the application and registered in Lievegem's population register on 1 January of that year.",
+          "You need care, shown by a BelRAI Screener with one of the score combinations on the page (for example 12/30 for the whole screener, or 4.5/12 for ADL and IADL together).",
+          "You live in a private home (not permanently in an institution; at home at least 5 nights a week), own no more than one built property, and get no other (carer) care premium unless it is granted for another household member."
+        ],
+        "nl": [
+          "Je bent minstens 65 jaar in het jaar van de aanvraag en staat op 1 januari van dat jaar ingeschreven in het bevolkingsregister van Lievegem.",
+          "Je bent zorgbehoevend volgens een BelRAI Screener met een van de scorecombinaties op de pagina (bijvoorbeeld 12/30 voor de hele screener, of 4,5/12 voor ADL en IADL samen).",
+          "Je bent privaat gehuisvest (niet permanent in een instelling; minstens 5 nachten per week thuis), bezit niet meer dan 1 bebouwde eigendom en ontvangt geen andere (mantel)zorgpremie, tenzij die voor een ander gezinslid wordt toegekend."
+        ],
+        "fr": [
+          "Vous avez au moins 65 ans l'année de la demande et êtes inscrit(e) au registre de la population de Lievegem au 1er janvier de cette année.",
+          "Vous avez besoin de soins, selon un BelRAI Screener avec l'une des combinaisons de scores de la page (par exemple 12/30 pour l'ensemble du screener, ou 4,5/12 pour ADL et IADL ensemble).",
+          "Vous vivez dans un logement privé (pas en permanence en institution ; au moins 5 nuits par semaine à domicile), ne possédez pas plus d'un bien bâti et ne recevez pas d'autre prime de soins (d'aidant proche), sauf si elle est accordée pour un autre membre du ménage."
+        ],
+        "de": [
+          "Sie sind im Antragsjahr mindestens 65 Jahre alt und am 1. Januar dieses Jahres im Bevölkerungsregister von Lievegem eingetragen.",
+          "Sie sind pflegebedürftig laut einem BelRAI Screener mit einer der Punktekombinationen auf der Seite (zum Beispiel 12/30 für den gesamten Screener oder 4,5/12 für ADL und IADL zusammen).",
+          "Sie wohnen privat (nicht dauerhaft in einer Einrichtung; mindestens 5 Nächte pro Woche zu Hause), besitzen höchstens ein bebautes Grundstück und erhalten keine andere (Pflege-)Prämie, außer sie wird für ein anderes Haushaltsmitglied gewährt."
+        ]
+      },
+      "statuses": {
+        "intl-student": {
+          "verdict": "no",
+          "text": {
+            "en": "Not open to you: you must be in the population register, and a temporary study permit puts you in the foreigners' register.",
+            "nl": "Niet voor jou: je moet in het bevolkingsregister staan, en met een tijdelijke verblijfsvergunning voor studies sta je in het vreemdelingenregister.",
+            "fr": "Pas accessible : il faut être inscrit(e) au registre de la population, et un titre de séjour temporaire pour études vous inscrit au registre des étrangers.",
+            "de": "Nicht für Sie: Sie müssen im Bevölkerungsregister stehen, und eine vorübergehende Aufenthaltserlaubnis zum Studium führt ins Fremdenregister."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": 635,
+    "category": "health",
+    "situations": [
+      "health-issue"
+    ],
+    "region": [
+      "Flanders"
+    ],
+    "communes": [
+      "44085"
+    ],
+    "institution": "OCMW Lievegem",
+    "verified": "3 Dec 2026",
+    "status": "verified",
+    "source_url": "https://www.lievegem.be/product/gratis-huisvuilzakken-om-medische-redenen",
+    "content": {
+      "en": {
+        "title": "Huisvuilzakken om medische redenen (Free Waste Bags for Medical Reasons, Lievegem)",
+        "desc": "Lievegem's OCMW gives 30 free 60-litre waste bags a year to residents who get medical care at home: the incontinence allowance for severe care needs, home dialysis, a stoma or tube feeding.",
+        "deadline": "Apply every year.",
+        "amount": "30 free 60-litre waste bags a year",
+        "requirements": [
+          {
+            "type": "doc",
+            "label": "The application form"
+          },
+          {
+            "type": "doc",
+            "label": "Proof: the health-fund letter or certificate for the incontinence allowance, a doctor's statement on the form for home dialysis, or a purchase receipt for stoma or tube-feeding material from this year"
+          }
+        ],
+        "steps": [
+          "Fill in the application form or come to one of the welfare team's sessions",
+          "Add the health-fund certificate, the doctor's statement or the purchase receipt",
+          "Collect the bags at the OCMW / social house sessions in the sub-municipalities"
+        ]
+      },
+      "nl": {
+        "title": "Huisvuilzakken om medische redenen (Lievegem)",
+        "desc": "Het OCMW van Lievegem geeft elk jaar 30 gratis huisvuilzakken van 60 liter aan inwoners die thuis medische verzorging krijgen: incontinentieforfait voor zwaar zorgbehoevenden, thuisdialyse, een stoma of sondevoeding.",
+        "deadline": "Elk jaar aanvragen.",
+        "amount": "30 gratis huisvuilzakken van 60 liter per jaar",
+        "requirements": [
+          {
+            "type": "doc",
+            "label": "Het aanvraagformulier"
+          },
+          {
+            "type": "doc",
+            "label": "Bewijs: de kennisgevingsbrief of het attest van het ziekenfonds over het incontinentieforfait, een verklaring van de arts op het formulier bij thuisdialyse, of een aankoopbewijs van dit jaar voor stoma- of sondevoedingsmateriaal"
+          }
+        ],
+        "steps": [
+          "Vul het aanvraagformulier in of kom langs op een van de zitdagmomenten van team welzijn",
+          "Voeg het attest van het ziekenfonds, de verklaring van de arts of het aankoopbewijs toe",
+          "Haal de zakken af op de zitdagen van het OCMW / sociaal huis in de deelgemeenten"
+        ]
+      },
+      "fr": {
+        "title": "Huisvuilzakken om medische redenen (sacs poubelle gratuits pour raisons médicales, Lievegem)",
+        "desc": "Le CPAS (OCMW) de Lievegem donne chaque année 30 sacs poubelle gratuits de 60 litres aux habitants qui reçoivent des soins médicaux à domicile : forfait incontinence pour personnes lourdement dépendantes, dialyse à domicile, stomie ou alimentation par sonde.",
+        "deadline": "Demande à faire chaque année.",
+        "amount": "30 sacs poubelle gratuits de 60 litres par an",
+        "requirements": [
+          {
+            "type": "doc",
+            "label": "Le formulaire de demande"
+          },
+          {
+            "type": "doc",
+            "label": "Preuve : la lettre ou l'attestation de la mutualité pour le forfait incontinence, une déclaration du médecin sur le formulaire pour la dialyse à domicile, ou une preuve d'achat de matériel de stomie ou d'alimentation par sonde de l'année en cours"
+          }
+        ],
+        "steps": [
+          "Complétez le formulaire de demande ou venez à l'une des permanences de l'équipe bien-être",
+          "Joignez l'attestation de la mutualité, la déclaration du médecin ou la preuve d'achat",
+          "Retirez les sacs lors des permanences du CPAS / de la maison sociale dans les sections de la commune"
+        ]
+      },
+      "de": {
+        "title": "Huisvuilzakken om medische redenen (kostenlose Müllsäcke aus medizinischen Gründen, Lievegem)",
+        "desc": "Das ÖSHZ (OCMW) Lievegem gibt jedes Jahr 30 kostenlose 60-Liter-Müllsäcke an Einwohner, die zu Hause medizinisch versorgt werden: Inkontinenzpauschale für schwer Pflegebedürftige, Heimdialyse, ein Stoma oder Sondenernährung.",
+        "deadline": "Jedes Jahr beantragen.",
+        "amount": "30 kostenlose 60-Liter-Müllsäcke pro Jahr",
+        "requirements": [
+          {
+            "type": "doc",
+            "label": "Das Antragsformular"
+          },
+          {
+            "type": "doc",
+            "label": "Nachweis: Schreiben oder Bescheinigung der Krankenkasse über die Inkontinenzpauschale, eine Erklärung des Arztes auf dem Formular bei Heimdialyse oder ein Kaufbeleg für Stoma- oder Sondenmaterial aus dem laufenden Jahr"
+          }
+        ],
+        "steps": [
+          "Füllen Sie das Antragsformular aus oder kommen Sie zu einer Sprechstunde des Teams Wohlbefinden",
+          "Fügen Sie die Bescheinigung der Krankenkasse, die Erklärung des Arztes oder den Kaufbeleg bei",
+          "Holen Sie die Säcke bei den Sprechstunden des ÖSHZ / Sozialhauses in den Ortsteilen ab"
+        ]
+      }
+    },
+    "eligibility": {
+      "checked": "3 Dec 2026",
+      "source_url": [
+        "https://www.lievegem.be/product/gratis-huisvuilzakken-om-medische-redenen",
+        "https://www.lievegem.be/sites/default/files/2026-02/Reglement%20huisvuilzakken%20om%20medische%20redenen.pdf"
+      ],
+      "conditions": {
+        "en": [
+          "You are registered in Lievegem on 1 January of the year of the application.",
+          "You have the incontinence allowance for people with severe care needs, get home (peritoneal) dialysis, or have a stoma or tube feeding. Income is not taken into account.",
+          "You live in a private home: not permanently (day and night) in an institution, and at home at least 5 nights a week."
+        ],
+        "nl": [
+          "Je bent op 1 januari van het jaar van de aanvraag ingeschreven in de gemeente Lievegem.",
+          "Je hebt recht op het incontinentieforfait voor zwaar zorgbehoevenden, krijgt thuisdialyse (peritoneale dialyse), of hebt een stoma of sondevoeding. Het inkomen wordt niet in rekening genomen.",
+          "Je bent privaat gehuisvest: niet permanent (dag en nacht) in een instelling, en minstens 5 nachten per week thuis."
+        ],
+        "fr": [
+          "Vous êtes inscrit(e) dans la commune de Lievegem au 1er janvier de l'année de la demande.",
+          "Vous avez droit au forfait incontinence pour personnes lourdement dépendantes, êtes dialysé(e) à domicile (dialyse péritonéale), ou avez une stomie ou une alimentation par sonde. Les revenus ne sont pas pris en compte.",
+          "Vous vivez dans un logement privé : pas en permanence (jour et nuit) en institution, et au moins 5 nuits par semaine à domicile."
+        ],
+        "de": [
+          "Sie sind am 1. Januar des Antragsjahres in der Gemeinde Lievegem eingetragen.",
+          "Sie haben Anspruch auf die Inkontinenzpauschale für schwer Pflegebedürftige, erhalten Heimdialyse (Peritonealdialyse) oder haben ein Stoma oder Sondenernährung. Das Einkommen wird nicht berücksichtigt.",
+          "Sie wohnen privat: nicht dauerhaft (Tag und Nacht) in einer Einrichtung und mindestens 5 Nächte pro Woche zu Hause."
+        ]
+      }
+    }
+  },
+  {
+    "id": 636,
+    "category": "health",
+    "situations": [
+      "health-issue"
+    ],
+    "region": [
+      "Flanders"
+    ],
+    "communes": [
+      "13019"
+    ],
+    "institution": "Gemeente Lille",
+    "verified": "3 Dec 2026",
+    "status": "verified",
+    "source_url": "https://www.lille.be/kan-ik-een-tegemoetkoming-krijgen-voor-diftar-2026",
+    "content": {
+      "en": {
+        "title": "DIFTAR-toelage om medische redenen (Waste Allowance for Medical Reasons, Lille)",
+        "desc": "Lille credits up to €40 a year to the DIFTAR waste account of households where someone has incontinence or another medical condition (home dialysis, a stoma, …) that produces extra waste.",
+        "deadline": "Hand in the certificate once if a doctor or the health fund states the condition is irreversible; otherwise every year.",
+        "amount": "€40 a year per person, never more than the household's own cost for its weighed residual waste",
+        "requirements": [
+          {
+            "type": "doc",
+            "label": "A certificate from your health fund or doctor (or the VAPH decision paying for incontinence material)"
+          }
+        ],
+        "steps": [
+          "Get the certificate from your health fund or doctor",
+          "Hand it in at the town hall reception",
+          "The allowance is credited to the DIFTAR account of the household's reference person; check it in Mijn Diftar"
+        ]
+      },
+      "nl": {
+        "title": "DIFTAR-toelage om medische redenen (Lille)",
+        "desc": "Lille stort tot €40 per jaar op de DIFTAR-rekening van gezinnen waarvan iemand door incontinentie of een andere medische reden (thuisdialyse, stoma, …) meer afval produceert.",
+        "deadline": "Het attest volstaat één keer als een arts of het ziekenfonds verklaart dat de aandoening onomkeerbaar is; anders elk jaar.",
+        "amount": "€40 per jaar per persoon, nooit meer dan wat het gezin zelf betaalt voor zijn gewogen restafval",
+        "requirements": [
+          {
+            "type": "doc",
+            "label": "Een attest van het ziekenfonds of de arts (of de beslissing van het VAPH over incontinentiemateriaal)"
+          }
+        ],
+        "steps": [
+          "Vraag het attest aan je ziekenfonds of arts",
+          "Geef het af aan het onthaal van het gemeentehuis",
+          "De toelage wordt verrekend op de DIFTAR-rekening van de referentiepersoon van het gezin; je kunt dit nakijken in Mijn Diftar"
+        ]
+      },
+      "fr": {
+        "title": "DIFTAR-toelage om medische redenen (allocation déchets pour raisons médicales, Lille)",
+        "desc": "Lille verse jusqu'à 40 € par an sur le compte DIFTAR des ménages dont un membre produit plus de déchets à cause d'une incontinence ou d'une autre raison médicale (dialyse à domicile, stomie, …).",
+        "deadline": "L'attestation suffit une fois si un médecin ou la mutualité déclare l'affection irréversible ; sinon chaque année.",
+        "amount": "40 € par an et par personne, jamais plus que ce que le ménage paie lui-même pour ses déchets résiduels pesés",
+        "requirements": [
+          {
+            "type": "doc",
+            "label": "Une attestation de la mutualité ou du médecin (ou la décision du VAPH pour le matériel d'incontinence)"
+          }
+        ],
+        "steps": [
+          "Demandez l'attestation à votre mutualité ou à votre médecin",
+          "Remettez-la à l'accueil de la maison communale",
+          "L'allocation est versée sur le compte DIFTAR de la personne de référence du ménage ; vous pouvez le vérifier dans Mijn Diftar"
+        ]
+      },
+      "de": {
+        "title": "DIFTAR-toelage om medische redenen (Abfallzuschuss aus medizinischen Gründen, Lille)",
+        "desc": "Lille schreibt bis zu 40 € pro Jahr dem DIFTAR-Abfallkonto von Haushalten gut, in denen jemand wegen Inkontinenz oder aus einem anderen medizinischen Grund (Heimdialyse, Stoma, …) mehr Abfall produziert.",
+        "deadline": "Die Bescheinigung genügt einmal, wenn ein Arzt oder die Krankenkasse die Erkrankung als unumkehrbar bestätigt; sonst jedes Jahr.",
+        "amount": "40 € pro Jahr und Person, nie mehr als die Kosten des Haushalts für seinen gewogenen Restmüll",
+        "requirements": [
+          {
+            "type": "doc",
+            "label": "Eine Bescheinigung der Krankenkasse oder des Arztes (oder die Entscheidung des VAPH über Inkontinenzmaterial)"
+          }
+        ],
+        "steps": [
+          "Lassen Sie sich die Bescheinigung von Ihrer Krankenkasse oder Ihrem Arzt ausstellen",
+          "Geben Sie sie am Empfang des Gemeindehauses ab",
+          "Der Zuschuss wird dem DIFTAR-Konto der Referenzperson des Haushalts gutgeschrieben; Sie können dies in Mijn Diftar prüfen"
+        ]
+      }
+    },
+    "eligibility": {
+      "checked": "3 Dec 2026",
+      "source_url": [
+        "https://www.lille.be/kan-ik-een-tegemoetkoming-krijgen-voor-diftar-2026",
+        "https://www.lille.be/file/download/dac02f59-03b4-4b81-8620-6f8578e2b580/T3SJCzRl5c4dbnlkcmhk22PY9LpfSYJixAgb8NyU3d.pdf"
+      ],
+      "conditions": {
+        "en": [
+          "The person is registered in Lille, and the population records show the household lives in Lille in the year of the allowance.",
+          "The person has incontinence (score 3 or 4 for incontinence on the dependency scale, certified by the health fund or a doctor, or VAPH support for incontinence material) or another medical reason causing extra waste (such as home kidney dialysis or a stoma), certified by the health fund or a doctor.",
+          "The allowance is never more than 100% of the per-kilogram charge the household paid that year for its weighed residual waste."
+        ],
+        "nl": [
+          "De persoon is ingeschreven in de gemeente, en uit de bevolkingsgegevens blijkt dat het gezin in het toelagejaar in Lille woont.",
+          "De persoon lijdt aan incontinentie (score 3 of 4 voor incontinentie op het afhankelijkheidsrooster, met attest van ziekenfonds of arts, of een tegemoetkoming van het VAPH voor incontinentiemateriaal) of heeft een andere medische reden die extra afval veroorzaakt (zoals nierdialyse thuis of een stoma), met attest van ziekenfonds of arts.",
+          "De toelage bedraagt nooit meer dan 100% van de contantbelasting per kilogram die het gezin dat jaar betaalde voor zijn gewogen restafval."
+        ],
+        "fr": [
+          "La personne est inscrite dans la commune, et les données de population montrent que le ménage habite Lille pendant l'année de l'allocation.",
+          "La personne souffre d'incontinence (score 3 ou 4 pour l'incontinence sur l'échelle de dépendance, attesté par la mutualité ou un médecin, ou intervention du VAPH pour le matériel d'incontinence) ou a une autre raison médicale qui cause des déchets supplémentaires (comme une dialyse rénale à domicile ou une stomie), attestée par la mutualité ou un médecin.",
+          "L'allocation ne dépasse jamais 100 % de la taxe au kilo payée cette année-là par le ménage pour ses déchets résiduels pesés."
+        ],
+        "de": [
+          "Die Person ist in der Gemeinde eingetragen, und laut Bevölkerungsdaten wohnt der Haushalt im Zuschussjahr in Lille.",
+          "Die Person leidet an Inkontinenz (Punktzahl 3 oder 4 für Inkontinenz auf der Abhängigkeitsskala, bescheinigt von Krankenkasse oder Arzt, oder Unterstützung des VAPH für Inkontinenzmaterial) oder hat einen anderen medizinischen Grund mit zusätzlichem Abfall (etwa Heimdialyse oder ein Stoma), bescheinigt von Krankenkasse oder Arzt.",
+          "Der Zuschuss beträgt nie mehr als 100 % der Gebühr pro Kilogramm, die der Haushalt in jenem Jahr für seinen gewogenen Restmüll bezahlt hat."
+        ]
+      }
+    }
+  },
+  {
+    "id": 637,
+    "category": "family",
+    "situations": [
+      "pregnancy",
+      "children"
+    ],
+    "region": [
+      "Wallonia"
+    ],
+    "communes": [
+      "56044"
+    ],
+    "institution": "Commune de Lobbes",
+    "verified": "3 Dec 2026",
+    "status": "verified",
+    "source_url": "https://www.lobbes.be/vie-communale/services-communaux/etat-civil/demarches/naissance",
+    "content": {
+      "en": {
+        "title": "Prime de naissance et d'adoption (Birth and Adoption Premium, Lobbes)",
+        "desc": "Lobbes gives €50 to new parents living in the commune, at a birth or at the adoption of a child under 6.",
+        "deadline": "Within 6 months of the birth, or within 6 months of the transcription of the adoption deed.",
+        "amount": "€50",
+        "requirements": [
+          {
+            "type": "doc",
+            "label": "The birth premium form (from the civil status service or lobbes.be)"
+          }
+        ],
+        "steps": [
+          "Get the form from the civil status service (rue du Pont 1, 6540 Lobbes, 071 59 77 34, etatcivil@lobbes.be) or on lobbes.be",
+          "Fill it in",
+          "Return it within 6 months of the birth or of the transcription of the adoption deed"
+        ]
+      },
+      "nl": {
+        "title": "Prime de naissance et d'adoption (geboorte- en adoptiepremie, Lobbes)",
+        "desc": "Lobbes geeft €50 aan nieuwe ouders die in de gemeente wonen, bij een geboorte of bij de adoptie van een kind jonger dan 6 jaar.",
+        "deadline": "Binnen 6 maanden na de geboorte, of binnen 6 maanden na de overschrijving van de adoptieakte.",
+        "amount": "€50",
+        "requirements": [
+          {
+            "type": "doc",
+            "label": "Het formulier voor de geboortepremie (bij de dienst burgerlijke stand of op lobbes.be)"
+          }
+        ],
+        "steps": [
+          "Vraag het formulier bij de dienst burgerlijke stand (rue du Pont 1, 6540 Lobbes, 071 59 77 34, etatcivil@lobbes.be) of download het op lobbes.be",
+          "Vul het in",
+          "Bezorg het terug binnen 6 maanden na de geboorte of na de overschrijving van de adoptieakte"
+        ]
+      },
+      "fr": {
+        "title": "Prime de naissance et d'adoption (Lobbes)",
+        "desc": "Lobbes octroie 50 € aux nouveaux parents résidant dans la commune, lors d'une naissance ou de l'adoption d'un enfant de moins de 6 ans.",
+        "deadline": "Dans les 6 mois de la naissance, ou dans les 6 mois de la transcription de l'acte d'adoption.",
+        "amount": "50 €",
+        "requirements": [
+          {
+            "type": "doc",
+            "label": "Le formulaire de prime de naissance (au service de l'État civil ou sur lobbes.be)"
+          }
+        ],
+        "steps": [
+          "Demandez le formulaire au service de l'État civil (rue du Pont 1, 6540 Lobbes, 071 59 77 34, etatcivil@lobbes.be) ou téléchargez-le sur lobbes.be",
+          "Complétez-le",
+          "Renvoyez-le dans les 6 mois de la naissance ou de la transcription de l'acte d'adoption"
+        ]
+      },
+      "de": {
+        "title": "Prime de naissance et d'adoption (Geburts- und Adoptionsprämie, Lobbes)",
+        "desc": "Lobbes gewährt 50 € an neue Eltern, die in der Gemeinde wohnen, bei einer Geburt oder bei der Adoption eines Kindes unter 6 Jahren.",
+        "deadline": "Innerhalb von 6 Monaten nach der Geburt oder nach der Umschreibung der Adoptionsurkunde.",
+        "amount": "50 €",
+        "requirements": [
+          {
+            "type": "doc",
+            "label": "Das Formular für die Geburtsprämie (beim Standesamt oder auf lobbes.be)"
+          }
+        ],
+        "steps": [
+          "Holen Sie das Formular beim Standesamt (rue du Pont 1, 6540 Lobbes, 071 59 77 34, etatcivil@lobbes.be) oder laden Sie es auf lobbes.be herunter",
+          "Füllen Sie es aus",
+          "Senden Sie es innerhalb von 6 Monaten nach der Geburt oder nach der Umschreibung der Adoptionsurkunde zurück"
+        ]
+      }
+    },
+    "eligibility": {
+      "checked": "3 Dec 2026",
+      "source_url": [
+        "https://www.lobbes.be/vie-communale/services-communaux/etat-civil/demarches/naissance"
+      ],
+      "conditions": {
+        "en": [
+          "You live in Lobbes and are in the population register or the foreigners' register (for an adoption: at the time of the application).",
+          "Birth: apply within 6 months of the birth.",
+          "Adoption: the child is under 6 when joining your household, you have not already had the commune's birth premium for this child, and you apply within 6 months of the transcription of the adoption deed."
+        ],
+        "nl": [
+          "Je woont in Lobbes en staat in het bevolkingsregister of het vreemdelingenregister (bij adoptie: op het moment van de aanvraag).",
+          "Geboorte: aanvragen binnen 6 maanden na de geboorte.",
+          "Adoptie: het kind is jonger dan 6 jaar wanneer het in je gezin komt, je kreeg voor dit kind nog geen gemeentelijke geboortepremie, en je vraagt aan binnen 6 maanden na de overschrijving van de adoptieakte."
+        ],
+        "fr": [
+          "Vous résidez à Lobbes et êtes inscrit(e) aux registres de la population ou des étrangers (pour une adoption : au moment de la demande).",
+          "Naissance : demande dans les 6 mois de la naissance.",
+          "Adoption : l'enfant a moins de 6 ans quand il entre dans votre ménage, vous n'avez pas déjà touché la prime de naissance communale pour cet enfant, et vous faites la demande dans les 6 mois de la transcription de l'acte d'adoption."
+        ],
+        "de": [
+          "Sie wohnen in Lobbes und sind im Bevölkerungs- oder Fremdenregister eingetragen (bei einer Adoption: zum Zeitpunkt des Antrags).",
+          "Geburt: Antrag innerhalb von 6 Monaten nach der Geburt.",
+          "Adoption: Das Kind ist jünger als 6 Jahre, wenn es in Ihren Haushalt kommt, Sie haben für dieses Kind noch keine Geburtsprämie der Gemeinde erhalten, und Sie stellen den Antrag innerhalb von 6 Monaten nach der Umschreibung der Adoptionsurkunde."
+        ]
+      }
+    }
+  },
+  {
+    "id": 638,
+    "category": "health",
+    "situations": [
+      "health-issue"
+    ],
+    "region": [
+      "Flanders"
+    ],
+    "communes": [
+      "23100"
+    ],
+    "institution": "OCMW Linkebeek",
+    "verified": "3 Dec 2026",
+    "status": "verified",
+    "source_url": "https://www.linkebeek.be/nl/product/117/premie-voor-mantelzorg",
+    "amount_source_url": "https://www.linkebeek.be/download.ashx?id=4519",
+    "content": {
+      "en": {
+        "title": "Mantelzorgpremie (Carer Premium, Linkebeek)",
+        "desc": "Linkebeek's OCMW pays €50 a quarter to a family member, friend, acquaintance or neighbour who gives long-term unpaid care at home to a Linkebeek resident in need of care.",
+        "deadline": "Paid from the quarter after the application; report any change within one month.",
+        "amount": "€50 a quarter (€200 a year)",
+        "requirements": [
+          {
+            "type": "doc",
+            "label": "The application form, signed by the carer and the person cared for"
+          },
+          {
+            "type": "doc",
+            "label": "A care-need certificate valid for more than 6 months (FOD Social Security, health fund or Flemish care insurance)"
+          },
+          {
+            "type": "doc",
+            "label": "A sworn statement that you do at least 3 different care tasks every day"
+          }
+        ],
+        "steps": [
+          "Ask the OCMW Linkebeek (Beukenstraat 23) for the application form",
+          "Hand it in with the care-need certificate and the sworn statement, signed by you and the person you care for",
+          "The OCMW council decides within two months; the premium is paid every quarter to your bank account"
+        ]
+      },
+      "nl": {
+        "title": "Mantelzorgpremie (Linkebeek)",
+        "desc": "Het OCMW van Linkebeek betaalt €50 per kwartaal aan een familielid, vriend, kennis of buur die langdurig en onbetaald thuiszorg geeft aan een zorgbehoevende inwoner van Linkebeek.",
+        "deadline": "Betaald vanaf het kwartaal na de aanvraag; meld elke wijziging binnen één maand.",
+        "amount": "€50 per kwartaal (€200 per jaar)",
+        "requirements": [
+          {
+            "type": "doc",
+            "label": "Het aanvraagformulier, ondertekend door de mantelzorger en de zorgbehoevende"
+          },
+          {
+            "type": "doc",
+            "label": "Een attest van zorgbehoevendheid dat langer dan 6 maanden geldig is (FOD Sociale Zekerheid, ziekenfonds of Vlaamse zorgverzekering)"
+          },
+          {
+            "type": "doc",
+            "label": "Een verklaring op eer dat je dagelijks minstens 3 verschillende zorgtaken uitvoert"
+          }
+        ],
+        "steps": [
+          "Vraag het aanvraagformulier bij het OCMW Linkebeek (Beukenstraat 23)",
+          "Dien het in met het attest en de verklaring op eer, ondertekend door jou en de zorgbehoevende",
+          "De OCMW-raad beslist binnen twee maanden; de premie wordt elk kwartaal op je rekening gestort"
+        ]
+      },
+      "fr": {
+        "title": "Mantelzorgpremie (prime pour aidant proche, Linkebeek)",
+        "desc": "Le CPAS (OCMW) de Linkebeek verse 50 € par trimestre à un membre de la famille, un ami, une connaissance ou un voisin qui apporte durablement et bénévolement des soins à domicile à un habitant de Linkebeek dépendant.",
+        "deadline": "Versée à partir du trimestre suivant la demande ; signalez tout changement dans le mois.",
+        "amount": "50 € par trimestre (200 € par an)",
+        "requirements": [
+          {
+            "type": "doc",
+            "label": "Le formulaire de demande, signé par l'aidant proche et la personne aidée"
+          },
+          {
+            "type": "doc",
+            "label": "Une attestation de dépendance valable plus de 6 mois (SPF Sécurité sociale, mutualité ou assurance soins flamande)"
+          },
+          {
+            "type": "doc",
+            "label": "Une déclaration sur l'honneur que vous effectuez chaque jour au moins 3 tâches de soins différentes"
+          }
+        ],
+        "steps": [
+          "Demandez le formulaire au CPAS de Linkebeek (Beukenstraat 23)",
+          "Introduisez-le avec l'attestation et la déclaration sur l'honneur, signés par vous et la personne aidée",
+          "Le conseil du CPAS décide dans les deux mois ; la prime est versée chaque trimestre sur votre compte"
+        ]
+      },
+      "de": {
+        "title": "Mantelzorgpremie (Prämie für pflegende Angehörige, Linkebeek)",
+        "desc": "Das ÖSHZ (OCMW) Linkebeek zahlt 50 € pro Quartal an ein Familienmitglied, einen Freund, Bekannten oder Nachbarn, der einen pflegebedürftigen Einwohner von Linkebeek langfristig und unbezahlt zu Hause pflegt.",
+        "deadline": "Gezahlt ab dem Quartal nach dem Antrag; jede Änderung innerhalb eines Monats melden.",
+        "amount": "50 € pro Quartal (200 € pro Jahr)",
+        "requirements": [
+          {
+            "type": "doc",
+            "label": "Das Antragsformular, unterschrieben von der pflegenden und der gepflegten Person"
+          },
+          {
+            "type": "doc",
+            "label": "Eine Bescheinigung der Pflegebedürftigkeit, die länger als 6 Monate gültig ist (FÖD Soziale Sicherheit, Krankenkasse oder flämische Pflegeversicherung)"
+          },
+          {
+            "type": "doc",
+            "label": "Eine eidesstattliche Erklärung, dass Sie täglich mindestens 3 verschiedene Pflegeaufgaben übernehmen"
+          }
+        ],
+        "steps": [
+          "Fragen Sie beim ÖSHZ Linkebeek (Beukenstraat 23) nach dem Antragsformular",
+          "Reichen Sie es mit der Bescheinigung und der eidesstattlichen Erklärung ein, unterschrieben von Ihnen und der gepflegten Person",
+          "Der ÖSHZ-Rat entscheidet innerhalb von zwei Monaten; die Prämie wird vierteljährlich auf Ihr Konto überwiesen"
+        ]
+      }
+    },
+    "eligibility": {
+      "checked": "3 Dec 2026",
+      "source_url": [
+        "https://www.linkebeek.be/nl/product/117/premie-voor-mantelzorg",
+        "https://www.linkebeek.be/download.ashx?id=4519"
+      ],
+      "conditions": {
+        "en": [
+          "The person cared for lives in Linkebeek, at home (on their own or with others), and needs help from a third person.",
+          "The care need is shown by a certificate valid for more than 6 months: 12 points or more for loss of self-reliance (FOD Social Security), forfait B on the Katz scale (health fund), or support from the Flemish care insurance.",
+          "The carer does at least 3 different care tasks every day; a carer living outside Linkebeek adds a certificate that their own commune pays no carer premium. One premium per carer and per person cared for."
+        ],
+        "nl": [
+          "De zorgbehoevende is inwoner van Linkebeek, woont thuis (zelfstandig of inwonend) en heeft hulp van een derde nodig.",
+          "De zorgbehoevendheid blijkt uit een attest dat langer dan 6 maanden geldig is: 12 punten of meer verlies van zelfredzaamheid (FOD Sociale Zekerheid), forfait B op de schaal van Katz (ziekenfonds) of een tegemoetkoming van de Vlaamse zorgverzekering.",
+          "De mantelzorger voert dagelijks minstens 3 verschillende zorgtaken uit; een mantelzorger die niet in Linkebeek woont, voegt een attest toe dat zijn gemeente geen mantelzorgpremie toekent. Eén premie per mantelzorger en per zorgbehoevende."
+        ],
+        "fr": [
+          "La personne aidée habite Linkebeek, vit à domicile (seule ou avec d'autres) et a besoin de l'aide d'un tiers.",
+          "La dépendance est prouvée par une attestation valable plus de 6 mois : 12 points ou plus de perte d'autonomie (SPF Sécurité sociale), forfait B sur l'échelle de Katz (mutualité) ou une intervention de l'assurance soins flamande.",
+          "L'aidant proche effectue chaque jour au moins 3 tâches de soins différentes ; un aidant qui n'habite pas Linkebeek joint une attestation que sa commune n'accorde pas de prime pour aidant proche. Une prime par aidant et par personne aidée."
+        ],
+        "de": [
+          "Die gepflegte Person wohnt in Linkebeek, lebt zu Hause (allein oder bei anderen) und braucht die Hilfe eines Dritten.",
+          "Die Pflegebedürftigkeit wird durch eine Bescheinigung nachgewiesen, die länger als 6 Monate gültig ist: 12 Punkte oder mehr Verlust der Selbständigkeit (FÖD Soziale Sicherheit), Pauschale B auf der Katz-Skala (Krankenkasse) oder eine Leistung der flämischen Pflegeversicherung.",
+          "Die pflegende Person übernimmt täglich mindestens 3 verschiedene Pflegeaufgaben; wer nicht in Linkebeek wohnt, fügt eine Bescheinigung bei, dass die eigene Gemeinde keine solche Prämie gewährt. Eine Prämie pro pflegender und pro gepflegter Person."
+        ]
+      }
+    }
+  },
+  {
+    "id": 639,
+    "category": "family",
+    "situations": [
+      "pregnancy",
+      "children"
+    ],
+    "region": [
+      "Wallonia"
+    ],
+    "communes": [
+      "63048"
+    ],
+    "institution": "Gemeinde Lontzen",
+    "verified": "3 Dec 2026",
+    "status": "verified",
+    "source_url": "https://lontzen.be/dienste/finanzdienst/pramien/",
+    "content": {
+      "en": {
+        "title": "Geburtsprämie (Birth Premium, Lontzen)",
+        "desc": "Lontzen gives €222 for every child whose mother lives in Lontzen on the day of the birth and for the three months after.",
+        "deadline": "Give your bank account number when you register the child; paid 3 months after the birth at the earliest.",
+        "amount": "€222 per child",
+        "requirements": [
+          {
+            "type": "doc",
+            "label": "Your bank account number"
+          }
+        ],
+        "steps": [
+          "Register the child's birth at the civil status office",
+          "Give your bank account number when you are asked for it",
+          "The premium is paid no earlier than 3 months after the birth"
+        ]
+      },
+      "nl": {
+        "title": "Geburtsprämie (geboortepremie, Lontzen)",
+        "desc": "Lontzen geeft €222 voor elk kind van wie de moeder op de dag van de geboorte en de drie maanden daarna in Lontzen woont.",
+        "deadline": "Geef je rekeningnummer bij de inschrijving van het kind; betaling ten vroegste 3 maanden na de geboorte.",
+        "amount": "€222 per kind",
+        "requirements": [
+          {
+            "type": "doc",
+            "label": "Je bankrekeningnummer"
+          }
+        ],
+        "steps": [
+          "Doe de aangifte van de geboorte bij de burgerlijke stand",
+          "Geef je rekeningnummer wanneer het je gevraagd wordt",
+          "De premie wordt ten vroegste 3 maanden na de geboorte betaald"
+        ]
+      },
+      "fr": {
+        "title": "Geburtsprämie (prime de naissance, Lontzen)",
+        "desc": "Lontzen octroie 222 € pour chaque enfant dont la mère réside à Lontzen le jour de la naissance et pendant les trois mois qui suivent.",
+        "deadline": "Communiquez votre numéro de compte lors de l'inscription de l'enfant ; paiement au plus tôt 3 mois après la naissance.",
+        "amount": "222 € par enfant",
+        "requirements": [
+          {
+            "type": "doc",
+            "label": "Votre numéro de compte bancaire"
+          }
+        ],
+        "steps": [
+          "Déclarez la naissance de l'enfant à l'état civil",
+          "Communiquez votre numéro de compte lorsqu'il vous est demandé",
+          "La prime est payée au plus tôt 3 mois après la naissance"
+        ]
+      },
+      "de": {
+        "title": "Geburtsprämie (Lontzen)",
+        "desc": "Lontzen gewährt 222 € für jedes Kind, dessen Mutter am Tag der Geburt und in den drei Monaten danach in Lontzen wohnt.",
+        "deadline": "Geben Sie Ihre Kontonummer bei der Anmeldung des Kindes an; Auszahlung frühestens 3 Monate nach der Geburt.",
+        "amount": "222 € pro Kind",
+        "requirements": [
+          {
+            "type": "doc",
+            "label": "Ihre Kontonummer"
+          }
+        ],
+        "steps": [
+          "Melden Sie die Geburt des Kindes beim Standesamt an",
+          "Geben Sie Ihre Kontonummer an, wenn Sie danach gefragt werden",
+          "Die Prämie wird frühestens 3 Monate nach der Geburt ausgezahlt"
+        ]
+      }
+    },
+    "eligibility": {
+      "checked": "3 Dec 2026",
+      "source_url": [
+        "https://lontzen.be/dienste/finanzdienst/pramien/",
+        "https://lontzen.be/fr/services/finances/primes/"
+      ],
+      "conditions": {
+        "en": [
+          "The child's mother actually has her residence in Lontzen on the day of the birth.",
+          "She still lives in Lontzen during the three months after the birth."
+        ],
+        "nl": [
+          "De moeder van het kind woont op de dag van de geboorte werkelijk in de gemeente Lontzen.",
+          "Ze woont de drie maanden na de geboorte nog altijd in Lontzen."
+        ],
+        "fr": [
+          "La mère de l'enfant réside effectivement sur le territoire de la commune de Lontzen le jour de la naissance.",
+          "Elle y réside encore pendant les trois mois qui suivent la naissance."
+        ],
+        "de": [
+          "Die Mutter des Kindes hat am Tag der Geburt tatsächlich ihren Wohnsitz auf dem Gebiet der Gemeinde Lontzen.",
+          "Sie ist noch drei Monate nach der Geburt in der Gemeinde Lontzen ansässig."
+        ]
+      }
+    }
+  },
+  {
+    "id": 640,
+    "category": "health",
+    "situations": [
+      "health-issue",
+      "low-income"
+    ],
+    "region": [
+      "Flanders"
+    ],
+    "communes": [
+      "11025"
+    ],
+    "institution": "OCMW Lint",
+    "verified": "3 Dec 2026",
+    "status": "verified",
+    "source_url": "https://www.lint.be/thuiszorgtoelage-zorgnood",
+    "content": {
+      "en": {
+        "title": "Thuiszorgtoelage voor personen met een zorgnood (Home Care Allowance, Lint)",
+        "desc": "Lint pays €365 a year (€1 a day) to residents living at home who get the Flemish care budget for older people with a care need, or the care budget for people with severe care needs together with increased reimbursement.",
+        "deadline": "Renew every year before 1 April; first applications are possible all year and are paid pro rata. No retroactive payment.",
+        "amount": "€365 a year (pro rata for a first application during the year)",
+        "requirements": [
+          {
+            "type": "doc",
+            "label": "A written or digital application"
+          },
+          {
+            "type": "doc",
+            "label": "A copy of the proof of your Flemish care budget"
+          },
+          {
+            "type": "doc",
+            "label": "A health-fund sticker"
+          },
+          {
+            "type": "doc",
+            "label": "A certificate of main residence"
+          }
+        ],
+        "steps": [
+          "Apply in writing or digitally to the care desk coordinator (zorgloket) of Lint, 03 460 18 70",
+          "Add the proof of the care budget, a health-fund sticker and a certificate of main residence",
+          "Renew before 1 April each year; the allowance is paid in April to the account of the person with the care need"
+        ]
+      },
+      "nl": {
+        "title": "Thuiszorgtoelage voor personen met een zorgnood (Lint)",
+        "desc": "Lint betaalt €365 per jaar (€1 per dag) aan inwoners die thuis wonen en recht hebben op het Vlaamse zorgbudget voor ouderen met een zorgnood, of op het zorgbudget voor zwaar zorgbehoevenden samen met een verhoogde tegemoetkoming.",
+        "deadline": "Verlengen elk jaar vóór 1 april; nieuwe aanvragen kunnen het hele jaar en worden pro rata toegekend. Geen terugwerkende kracht.",
+        "amount": "€365 per jaar (pro rata bij een eerste aanvraag in de loop van het jaar)",
+        "requirements": [
+          {
+            "type": "doc",
+            "label": "Een schriftelijke of digitale aanvraag"
+          },
+          {
+            "type": "doc",
+            "label": "Een kopie van het bewijs van het recht op het Vlaams zorgbudget"
+          },
+          {
+            "type": "doc",
+            "label": "Een klevertje van het ziekenfonds"
+          },
+          {
+            "type": "doc",
+            "label": "Een attest van hoofdverblijfplaats"
+          }
+        ],
+        "steps": [
+          "Vraag schriftelijk of digitaal aan bij de coördinator zorgloket van Lint, 03 460 18 70",
+          "Voeg het bewijs van het zorgbudget, een klevertje van het ziekenfonds en een attest van hoofdverblijfplaats toe",
+          "Verleng elk jaar vóór 1 april; de toelage wordt in april gestort op de rekening van de persoon met een zorgnood"
+        ]
+      },
+      "fr": {
+        "title": "Thuiszorgtoelage voor personen met een zorgnood (allocation de soins à domicile, Lint)",
+        "desc": "Lint verse 365 € par an (1 € par jour) aux habitants qui vivent à domicile et ont droit au budget de soins flamand pour personnes âgées en besoin de soins, ou au budget de soins pour personnes lourdement dépendantes avec intervention majorée.",
+        "deadline": "À renouveler chaque année avant le 1er avril ; une première demande est possible toute l'année et est accordée au prorata. Pas d'effet rétroactif.",
+        "amount": "365 € par an (au prorata pour une première demande en cours d'année)",
+        "requirements": [
+          {
+            "type": "doc",
+            "label": "Une demande écrite ou en ligne"
+          },
+          {
+            "type": "doc",
+            "label": "Une copie de la preuve du droit au budget de soins flamand"
+          },
+          {
+            "type": "doc",
+            "label": "Une vignette de la mutualité"
+          },
+          {
+            "type": "doc",
+            "label": "Un certificat de résidence principale"
+          }
+        ],
+        "steps": [
+          "Faites la demande par écrit ou en ligne auprès de la coordinatrice du guichet des soins (zorgloket) de Lint, 03 460 18 70",
+          "Joignez la preuve du budget de soins, une vignette de la mutualité et un certificat de résidence principale",
+          "Renouvelez avant le 1er avril chaque année ; l'allocation est versée en avril sur le compte de la personne qui a besoin de soins"
+        ]
+      },
+      "de": {
+        "title": "Thuiszorgtoelage voor personen met een zorgnood (Zulage für häusliche Pflege, Lint)",
+        "desc": "Lint zahlt 365 € pro Jahr (1 € pro Tag) an Einwohner, die zu Hause wohnen und Anspruch auf das flämische Pflegebudget für ältere Menschen mit Pflegebedarf oder auf das Pflegebudget für schwer Pflegebedürftige zusammen mit erhöhter Kostenerstattung haben.",
+        "deadline": "Jedes Jahr vor dem 1. April verlängern; Erstanträge sind das ganze Jahr möglich und werden anteilig gewährt. Keine Rückwirkung.",
+        "amount": "365 € pro Jahr (anteilig bei einem Erstantrag im Laufe des Jahres)",
+        "requirements": [
+          {
+            "type": "doc",
+            "label": "Ein schriftlicher oder digitaler Antrag"
+          },
+          {
+            "type": "doc",
+            "label": "Eine Kopie des Nachweises über das flämische Pflegebudget"
+          },
+          {
+            "type": "doc",
+            "label": "Ein Aufkleber der Krankenkasse"
+          },
+          {
+            "type": "doc",
+            "label": "Eine Bescheinigung des Hauptwohnsitzes"
+          }
+        ],
+        "steps": [
+          "Beantragen Sie schriftlich oder online bei der Koordinatorin des Pflegeschalters (zorgloket) von Lint, 03 460 18 70",
+          "Fügen Sie den Nachweis des Pflegebudgets, einen Krankenkassen-Aufkleber und eine Bescheinigung des Hauptwohnsitzes bei",
+          "Verlängern Sie jedes Jahr vor dem 1. April; die Zulage wird im April auf das Konto der pflegebedürftigen Person überwiesen"
+        ]
+      }
+    },
+    "eligibility": {
+      "checked": "3 Dec 2026",
+      "source_url": [
+        "https://www.lint.be/thuiszorgtoelage-zorgnood",
+        "https://www.lint.be/file/download/e690f5c7-c9e9-4101-b5e5-56472e909cc0/YEZ4YTqav1l7TKkoTN5YZeYd2Bb5WZHc53JOgsPiKlw3d.pdf"
+      ],
+      "conditions": {
+        "en": [
+          "You live in Lint and are not admitted to a residential setting (such as a care home).",
+          "You have the Flemish care budget for older people with a care need, or the Flemish care budget for people with severe care needs combined with increased reimbursement (verhoogde tegemoetkoming) from your health fund.",
+          "Apply every year (renewals before 1 April); the allowance is not paid if you die or move to another commune between the application and the payment."
+        ],
+        "nl": [
+          "Je woont in de gemeente Lint en bent niet opgenomen in een residentiële setting (zoals een woonzorgcentrum).",
+          "Je hebt recht op een Vlaams zorgbudget voor ouderen met een zorgnood, of op een Vlaams zorgbudget voor zwaar zorgbehoevenden in combinatie met een verhoogde tegemoetkoming in de ziekteverzekering.",
+          "De toelage wordt jaarlijks aangevraagd (verlengingen vóór 1 april); bij overlijden of verhuizing naar een andere gemeente tussen aanvraag en uitbetaling wordt ze niet uitbetaald."
+        ],
+        "fr": [
+          "Vous habitez Lint et n'êtes pas admis(e) dans une structure résidentielle (comme une maison de repos).",
+          "Vous avez droit au budget de soins flamand pour personnes âgées en besoin de soins, ou au budget de soins flamand pour personnes lourdement dépendantes combiné à une intervention majorée de l'assurance maladie.",
+          "L'allocation se demande chaque année (renouvellement avant le 1er avril) ; elle n'est pas versée en cas de décès ou de déménagement vers une autre commune entre la demande et le paiement."
+        ],
+        "de": [
+          "Sie wohnen in Lint und sind nicht in einer stationären Einrichtung (etwa einem Pflegeheim) aufgenommen.",
+          "Sie haben Anspruch auf das flämische Pflegebudget für ältere Menschen mit Pflegebedarf oder auf das flämische Pflegebudget für schwer Pflegebedürftige in Verbindung mit einer erhöhten Kostenerstattung der Krankenversicherung.",
+          "Die Zulage wird jährlich beantragt (Verlängerung vor dem 1. April); bei Tod oder Umzug in eine andere Gemeinde zwischen Antrag und Auszahlung wird sie nicht ausgezahlt."
+        ]
+      }
+    }
+  },
+  {
+    "id": 641,
+    "category": "health",
+    "situations": [
+      "health-issue"
+    ],
+    "region": [
+      "Flanders"
+    ],
+    "communes": [
+      "24133"
+    ],
+    "institution": "OCMW Linter",
+    "verified": "3 Dec 2026",
+    "status": "verified",
+    "source_url": "https://www.linter.be/mantelzorg-toelage",
+    "amount_source_url": "https://www.linter.be/sites/default/files/public/RMW%202024%2004%2029%20Reglement%20toekenning%20mantelzorgpremie.pdf",
+    "content": {
+      "en": {
+        "title": "Mantelzorgpremie (Carer Premium, Linter)",
+        "desc": "Linter's OCMW pays €100 a year to the carer of a Linter resident who gets the Flemish care budget for people with severe care needs.",
+        "deadline": "First application in any month; renew every year with proof of the care budget no older than three months.",
+        "amount": "€100 a year per person cared for",
+        "requirements": [
+          {
+            "type": "doc",
+            "label": "The application form"
+          },
+          {
+            "type": "doc",
+            "label": "Recent proof (no older than three months) that the person cared for gets the care budget for people with severe care needs"
+          }
+        ],
+        "steps": [
+          "Get the application form from the OCMW social service",
+          "Hand it in with the recent proof of the care budget",
+          "Renew every year with new proof; the premium is paid to the carer's bank account"
+        ]
+      },
+      "nl": {
+        "title": "Mantelzorgpremie (Linter)",
+        "desc": "Het OCMW van Linter betaalt €100 per jaar aan de mantelzorger van een inwoner van Linter die het Vlaamse zorgbudget voor zwaar zorgbehoevenden ontvangt.",
+        "deadline": "Eerste aanvraag elke maand van het jaar; elk jaar vernieuwen met een bewijs van het zorgbudget van maximaal drie maanden oud.",
+        "amount": "€100 per jaar per zorgbehoevende",
+        "requirements": [
+          {
+            "type": "doc",
+            "label": "Het aanvraagformulier"
+          },
+          {
+            "type": "doc",
+            "label": "Een recent bewijs (niet ouder dan drie maanden) dat de zorgbehoevende het zorgbudget voor zwaar zorgbehoevenden krijgt"
+          }
+        ],
+        "steps": [
+          "Vraag het aanvraagformulier bij de sociale dienst van het OCMW",
+          "Dien het in met het recente bewijs van het zorgbudget",
+          "Vernieuw elk jaar met een nieuw bewijs; de premie wordt op de rekening van de mantelzorger gestort"
+        ]
+      },
+      "fr": {
+        "title": "Mantelzorgpremie (prime pour aidant proche, Linter)",
+        "desc": "Le CPAS (OCMW) de Linter verse 100 € par an à l'aidant proche d'un habitant de Linter qui reçoit le budget de soins flamand pour personnes lourdement dépendantes.",
+        "deadline": "Première demande à tout moment de l'année ; à renouveler chaque année avec une preuve du budget de soins de moins de trois mois.",
+        "amount": "100 € par an et par personne aidée",
+        "requirements": [
+          {
+            "type": "doc",
+            "label": "Le formulaire de demande"
+          },
+          {
+            "type": "doc",
+            "label": "Une preuve récente (moins de trois mois) que la personne aidée reçoit le budget de soins pour personnes lourdement dépendantes"
+          }
+        ],
+        "steps": [
+          "Demandez le formulaire au service social du CPAS",
+          "Introduisez-le avec la preuve récente du budget de soins",
+          "Renouvelez chaque année avec une nouvelle preuve ; la prime est versée sur le compte de l'aidant proche"
+        ]
+      },
+      "de": {
+        "title": "Mantelzorgpremie (Prämie für pflegende Angehörige, Linter)",
+        "desc": "Das ÖSHZ (OCMW) Linter zahlt 100 € pro Jahr an die pflegende Person eines Einwohners von Linter, der das flämische Pflegebudget für schwer Pflegebedürftige erhält.",
+        "deadline": "Erstantrag in jedem Monat möglich; jedes Jahr mit einem höchstens drei Monate alten Nachweis des Pflegebudgets erneuern.",
+        "amount": "100 € pro Jahr und gepflegter Person",
+        "requirements": [
+          {
+            "type": "doc",
+            "label": "Das Antragsformular"
+          },
+          {
+            "type": "doc",
+            "label": "Ein aktueller Nachweis (höchstens drei Monate alt), dass die gepflegte Person das Pflegebudget für schwer Pflegebedürftige erhält"
+          }
+        ],
+        "steps": [
+          "Holen Sie das Antragsformular beim Sozialdienst des ÖSHZ",
+          "Reichen Sie es mit dem aktuellen Nachweis des Pflegebudgets ein",
+          "Erneuern Sie jedes Jahr mit einem neuen Nachweis; die Prämie wird auf das Konto der pflegenden Person überwiesen"
+        ]
+      }
+    },
+    "eligibility": {
+      "checked": "3 Dec 2026",
+      "source_url": [
+        "https://www.linter.be/mantelzorg-toelage",
+        "https://www.linter.be/sites/default/files/public/RMW%202024%2004%2029%20Reglement%20toekenning%20mantelzorgpremie.pdf"
+      ],
+      "conditions": {
+        "en": [
+          "The person cared for has been in Linter's population register or foreigners' register for at least one month, actually lives there, and lives at home (not in a collective residence).",
+          "The person cared for receives the Flemish care budget for people with severe care needs (zorgbudget voor zwaar zorgbehoevenden).",
+          "The carer, wherever they live, actually gives care every day; one premium per person cared for, to one carer, per year."
+        ],
+        "nl": [
+          "De zorgbehoevende staat minstens één maand ingeschreven in het bevolkingsregister of het vreemdelingenregister van Linter, woont er effectief en woont thuis (niet in een collectieve woonvorm).",
+          "De zorgbehoevende ontvangt het Vlaamse zorgbudget voor zwaar zorgbehoevenden.",
+          "De mantelzorger, ongeacht zijn woonplaats, houdt zich daadwerkelijk en dagelijks met de zorg bezig; één premie per zorgbehoevende, aan één mantelzorger, per jaar."
+        ],
+        "fr": [
+          "La personne aidée est inscrite depuis au moins un mois au registre de la population ou des étrangers de Linter, y habite effectivement et vit à domicile (pas dans une résidence collective).",
+          "La personne aidée reçoit le budget de soins flamand pour personnes lourdement dépendantes (zorgbudget voor zwaar zorgbehoevenden).",
+          "L'aidant proche, quel que soit son domicile, s'occupe effectivement des soins chaque jour ; une prime par personne aidée, à un seul aidant, par an."
+        ],
+        "de": [
+          "Die gepflegte Person ist seit mindestens einem Monat im Bevölkerungs- oder Fremdenregister von Linter eingetragen, wohnt tatsächlich dort und lebt zu Hause (nicht in einer Gemeinschaftswohnform).",
+          "Die gepflegte Person erhält das flämische Pflegebudget für schwer Pflegebedürftige (zorgbudget voor zwaar zorgbehoevenden).",
+          "Die pflegende Person, unabhängig von ihrem Wohnort, kümmert sich tatsächlich täglich um die Pflege; eine Prämie pro gepflegter Person, an eine pflegende Person, pro Jahr."
+        ]
+      }
+    }
+  },
+  {
+    "id": 642,
+    "category": "other",
+    "situations": [],
+    "region": [
+      "Wallonia"
+    ],
+    "communes": [
+      "63049"
+    ],
+    "institution": "Ville de Malmedy",
+    "verified": "3 Dec 2026",
+    "status": "verified",
+    "source_url": "https://www.malmedy.be/vivre-a-malmedy/mobilite/prime-communale-et-regionale-a-lacquisition-dun-velo-pour-les-particuliers/prime-communale-et-regionale-a-lacquisition-dun-velo-pour-les-particuliers",
+    "content": {
+      "en": {
+        "title": "Prime communale à l'acquisition d'un vélo (Bike Premium, Malmedy)",
+        "desc": "Malmedy refunds 15% to 30% of the price of a new or second-hand bike, e-bike or e-bike conversion kit, depending on household income.",
+        "deadline": "Within 6 months of the invoice date; one premium per person every 5 years.",
+        "amount": "15% to 30% of the price incl. VAT, up to €150 (bike), €300 (e-bike) or €250 (kit) for the lowest incomes; halved for second-hand; max 2 per household (3 for large families)",
+        "requirements": [
+          {
+            "type": "doc",
+            "label": "The application form, dated and signed"
+          },
+          {
+            "type": "doc",
+            "label": "The invoice in your name (or, for a private sale, a sales contract)"
+          },
+          {
+            "type": "doc",
+            "label": "A photo of the bike, e-bike or installed kit"
+          },
+          {
+            "type": "doc",
+            "label": "Last year's tax assessment notice (avertissement-extrait de rôle)"
+          }
+        ],
+        "steps": [
+          "Buy the bike, e-bike or conversion kit (motor up to 250 W, assistance up to 25 km/h)",
+          "Within 6 months of the invoice, send the form with the invoice, a photo and last year's tax assessment notice to the commune of Malmedy",
+          "The College decides and tells you by letter; the premium is then paid"
+        ]
+      },
+      "nl": {
+        "title": "Prime communale à l'acquisition d'un vélo (fietspremie, Malmedy)",
+        "desc": "Malmedy betaalt 15% tot 30% terug van de prijs van een nieuwe of tweedehandse fiets, elektrische fiets of ombouwkit, afhankelijk van het gezinsinkomen.",
+        "deadline": "Binnen 6 maanden na de factuurdatum; één premie per persoon per 5 jaar.",
+        "amount": "15% tot 30% van de prijs incl. btw, tot €150 (fiets), €300 (elektrische fiets) of €250 (kit) voor de laagste inkomens; gehalveerd voor tweedehands; max. 2 per gezin (3 voor grote gezinnen)",
+        "requirements": [
+          {
+            "type": "doc",
+            "label": "Het aanvraagformulier, gedateerd en ondertekend"
+          },
+          {
+            "type": "doc",
+            "label": "De factuur op jouw naam (of bij verkoop tussen particulieren een verkoopcontract)"
+          },
+          {
+            "type": "doc",
+            "label": "Een foto van de fiets, elektrische fiets of geïnstalleerde kit"
+          },
+          {
+            "type": "doc",
+            "label": "Het aanslagbiljet van vorig jaar"
+          }
+        ],
+        "steps": [
+          "Koop de fiets, elektrische fiets of ombouwkit (motor tot 250 W, ondersteuning tot 25 km/u)",
+          "Stuur binnen 6 maanden na de factuur het formulier met de factuur, een foto en het aanslagbiljet van vorig jaar naar de gemeente Malmedy",
+          "Het college beslist en laat het je per brief weten; daarna wordt de premie betaald"
+        ]
+      },
+      "fr": {
+        "title": "Prime communale à l'acquisition d'un vélo (Malmedy)",
+        "desc": "Malmedy rembourse de 15 % à 30 % du prix d'un vélo classique, d'un vélo à assistance électrique ou d'un kit d'adaptation, neuf ou d'occasion, selon les revenus du ménage.",
+        "deadline": "Dans les 6 mois de la date de facture ; une prime par personne tous les 5 ans.",
+        "amount": "15 % à 30 % du prix TVAC, jusqu'à 150 € (vélo), 300 € (vélo électrique) ou 250 € (kit) pour les revenus les plus bas ; divisé par 2 pour l'occasion ; 2 primes max. par ménage (3 pour une famille nombreuse)",
+        "requirements": [
+          {
+            "type": "doc",
+            "label": "Le formulaire de demande daté et signé"
+          },
+          {
+            "type": "doc",
+            "label": "La facture à votre nom (ou, pour une vente entre particuliers, un contrat de vente)"
+          },
+          {
+            "type": "doc",
+            "label": "Une photo du vélo, du vélo électrique ou du kit installé"
+          },
+          {
+            "type": "doc",
+            "label": "L'avertissement-extrait de rôle de l'année précédente"
+          }
+        ],
+        "steps": [
+          "Achetez le vélo, le vélo électrique ou le kit (moteur jusqu'à 250 W, assistance jusqu'à 25 km/h)",
+          "Dans les 6 mois de la facture, envoyez le formulaire avec la facture, une photo et l'avertissement-extrait de rôle de l'année précédente à l'administration communale de Malmedy",
+          "Le Collège statue et vous informe par lettre ; la prime est ensuite versée"
+        ]
+      },
+      "de": {
+        "title": "Prime communale à l'acquisition d'un vélo (Fahrradprämie, Malmedy)",
+        "desc": "Malmedy erstattet 15 % bis 30 % des Preises eines neuen oder gebrauchten Fahrrads, E-Bikes oder Umrüstsatzes, je nach Haushaltseinkommen.",
+        "deadline": "Innerhalb von 6 Monaten nach dem Rechnungsdatum; eine Prämie pro Person alle 5 Jahre.",
+        "amount": "15 % bis 30 % des Preises inkl. MwSt., bis zu 150 € (Fahrrad), 300 € (E-Bike) oder 250 € (Umrüstsatz) für die niedrigsten Einkommen; für Gebrauchtes halbiert; höchstens 2 pro Haushalt (3 bei kinderreichen Familien)",
+        "requirements": [
+          {
+            "type": "doc",
+            "label": "Das datierte und unterschriebene Antragsformular"
+          },
+          {
+            "type": "doc",
+            "label": "Die Rechnung auf Ihren Namen (oder bei einem Privatverkauf ein Kaufvertrag)"
+          },
+          {
+            "type": "doc",
+            "label": "Ein Foto des Fahrrads, E-Bikes oder eingebauten Umrüstsatzes"
+          },
+          {
+            "type": "doc",
+            "label": "Der Steuerbescheid des Vorjahres"
+          }
+        ],
+        "steps": [
+          "Kaufen Sie das Fahrrad, E-Bike oder den Umrüstsatz (Motor bis 250 W, Unterstützung bis 25 km/h)",
+          "Schicken Sie innerhalb von 6 Monaten nach der Rechnung das Formular mit Rechnung, Foto und Steuerbescheid des Vorjahres an die Gemeindeverwaltung Malmedy",
+          "Das Gemeindekollegium entscheidet und teilt es Ihnen per Brief mit; danach wird die Prämie ausgezahlt"
+        ]
+      }
+    },
+    "eligibility": {
+      "checked": "3 Dec 2026",
+      "source_url": [
+        "https://www.malmedy.be/vivre-a-malmedy/mobilite/prime-communale-et-regionale-a-lacquisition-dun-velo-pour-les-particuliers/prime-communale-et-regionale-a-lacquisition-dun-velo-pour-les-particuliers",
+        "https://www.malmedy.be/cpas-1/prime_velo_reglement.pdf"
+      ],
+      "conditions": {
+        "en": [
+          "You are an adult and have been in Malmedy's population register, foreigners' register or waiting register for at least 6 months when you apply.",
+          "Your household's taxable income on last year's tax assessment notice is at most €97,700 (categories R1 to R4); the percentage and the cap depend on the category.",
+          "Apply within 6 months of the invoice; you had no such premium in the previous 5 years; at most 2 premiums per household (3 with 3 or more children); paid within the yearly budget, in order of complete applications."
+        ],
+        "nl": [
+          "Je bent meerderjarig en staat bij de aanvraag minstens 6 maanden in het bevolkings-, vreemdelingen- of wachtregister van Malmedy.",
+          "Het belastbaar inkomen van je gezin op het aanslagbiljet van vorig jaar is maximaal €97.700 (categorieën R1 tot R4); het percentage en het plafond hangen af van de categorie.",
+          "Aanvragen binnen 6 maanden na de factuur; geen premie in de voorbije 5 jaar; maximaal 2 premies per gezin (3 met 3 of meer kinderen); toegekend binnen het jaarbudget, in volgorde van volledige aanvragen."
+        ],
+        "fr": [
+          "Vous êtes majeur(e) et inscrit(e) depuis au moins 6 mois aux registres de la population, des étrangers ou d'attente de Malmedy au moment de la demande.",
+          "Les revenus imposables de votre ménage sur l'avertissement-extrait de rôle de l'année précédente ne dépassent pas 97.700 € (catégories R1 à R4) ; le pourcentage et le plafond dépendent de la catégorie.",
+          "Demande dans les 6 mois de la facture ; pas de prime dans les 5 années précédentes ; 2 primes maximum par ménage (3 avec 3 enfants ou plus) ; dans les limites du budget annuel, par ordre d'introduction des dossiers complets."
+        ],
+        "de": [
+          "Sie sind volljährig und bei Antragstellung seit mindestens 6 Monaten im Bevölkerungs-, Fremden- oder Warteregister von Malmedy eingetragen.",
+          "Das steuerpflichtige Einkommen Ihres Haushalts laut Steuerbescheid des Vorjahres beträgt höchstens 97.700 € (Kategorien R1 bis R4); Prozentsatz und Höchstbetrag hängen von der Kategorie ab.",
+          "Antrag innerhalb von 6 Monaten nach der Rechnung; keine solche Prämie in den letzten 5 Jahren; höchstens 2 Prämien pro Haushalt (3 bei 3 oder mehr Kindern); im Rahmen des Jahresbudgets, nach Eingang der vollständigen Anträge."
+        ]
+      }
+    }
+  },
+  {
+    "id": 643,
+    "category": "health",
+    "situations": [
+      "health-issue"
+    ],
+    "region": [
+      "Flanders"
+    ],
+    "communes": [
+      "32030"
+    ],
+    "institution": "OCMW Lo-Reninge",
+    "verified": "3 Dec 2026",
+    "status": "verified",
+    "source_url": "https://www.lo-reninge.be/subsidievoormantelzorg",
+    "content": {
+      "en": {
+        "title": "Subsidie voor mantelzorg (Carer Allowance, Lo-Reninge)",
+        "desc": "Lo-Reninge's social service pays €20 a month to residents aged 60 or over who need care and are looked after at home by a carer.",
+        "deadline": "Paid at the end of every quarter.",
+        "amount": "€20 a month (paid every quarter)",
+        "requirements": [
+          {
+            "type": "doc",
+            "label": "A certificate of the Flemish care insurance (zorgverzekering)"
+          },
+          {
+            "type": "doc",
+            "label": "An overview of the care tasks the carer takes on"
+          }
+        ],
+        "steps": [
+          "Apply through the digital desk on lo-reninge.be or at the social service (Markt 11, 058 28 80 20)",
+          "Add the care insurance certificate and show which care tasks the carer does",
+          "The allowance is paid to the person cared for at the end of every quarter"
+        ]
+      },
+      "nl": {
+        "title": "Subsidie voor mantelzorg (Lo-Reninge)",
+        "desc": "De sociale dienst van Lo-Reninge betaalt €20 per maand aan zorgbehoevende inwoners van 60 jaar of ouder die thuis door een mantelzorger worden verzorgd.",
+        "deadline": "Uitbetaald op het einde van elk kwartaal.",
+        "amount": "€20 per maand (per kwartaal uitbetaald)",
+        "requirements": [
+          {
+            "type": "doc",
+            "label": "Een attest van de zorgverzekering"
+          },
+          {
+            "type": "doc",
+            "label": "Een overzicht van de zorgtaken die de mantelzorger opneemt"
+          }
+        ],
+        "steps": [
+          "Vraag aan via het digitaal loket op lo-reninge.be of bij de sociale dienst (Markt 11, 058 28 80 20)",
+          "Voeg het attest van de zorgverzekering toe en toon welke zorgtaken de mantelzorger doet",
+          "De subsidie wordt op het einde van elk kwartaal aan de zorgbehoevende betaald"
+        ]
+      },
+      "fr": {
+        "title": "Subsidie voor mantelzorg (allocation aidant proche, Lo-Reninge)",
+        "desc": "Le service social de Lo-Reninge verse 20 € par mois aux habitants de 60 ans ou plus qui ont besoin de soins et sont soignés à domicile par un aidant proche.",
+        "deadline": "Versée à la fin de chaque trimestre.",
+        "amount": "20 € par mois (versés chaque trimestre)",
+        "requirements": [
+          {
+            "type": "doc",
+            "label": "Une attestation de l'assurance soins flamande (zorgverzekering)"
+          },
+          {
+            "type": "doc",
+            "label": "Un aperçu des tâches de soins assumées par l'aidant proche"
+          }
+        ],
+        "steps": [
+          "Faites la demande via le guichet en ligne sur lo-reninge.be ou au service social (Markt 11, 058 28 80 20)",
+          "Joignez l'attestation de l'assurance soins et indiquez les tâches de soins de l'aidant proche",
+          "L'allocation est versée à la personne aidée à la fin de chaque trimestre"
+        ]
+      },
+      "de": {
+        "title": "Subsidie voor mantelzorg (Zuschuss für pflegende Angehörige, Lo-Reninge)",
+        "desc": "Der Sozialdienst von Lo-Reninge zahlt 20 € pro Monat an pflegebedürftige Einwohner ab 60 Jahren, die zu Hause von einer pflegenden Person versorgt werden.",
+        "deadline": "Auszahlung am Ende jedes Quartals.",
+        "amount": "20 € pro Monat (vierteljährlich ausgezahlt)",
+        "requirements": [
+          {
+            "type": "doc",
+            "label": "Eine Bescheinigung der flämischen Pflegeversicherung (zorgverzekering)"
+          },
+          {
+            "type": "doc",
+            "label": "Eine Übersicht der Pflegeaufgaben, die die pflegende Person übernimmt"
+          }
+        ],
+        "steps": [
+          "Beantragen Sie über den Online-Schalter auf lo-reninge.be oder beim Sozialdienst (Markt 11, 058 28 80 20)",
+          "Fügen Sie die Bescheinigung der Pflegeversicherung bei und zeigen Sie, welche Pflegeaufgaben die pflegende Person übernimmt",
+          "Der Zuschuss wird am Ende jedes Quartals an die gepflegte Person gezahlt"
+        ]
+      }
+    },
+    "eligibility": {
+      "checked": "3 Dec 2026",
+      "source_url": [
+        "https://www.lo-reninge.be/subsidievoormantelzorg"
+      ],
+      "conditions": {
+        "en": [
+          "The person cared for is at least 60, is domiciled and lives in Lo-Reninge, and does not live in a residential setting.",
+          "They have a certificate of the Flemish care insurance (they receive its support) and need lasting help from a third person with basic household tasks.",
+          "The carer is a family member, neighbour or acquaintance living in Lo-Reninge or a neighbouring commune."
+        ],
+        "nl": [
+          "De zorgbehoevende is minstens 60 jaar, is gedomicilieerd en woont in Lo-Reninge, en verblijft niet in een residentiële setting.",
+          "De zorgbehoevende heeft een attest van de zorgverzekering (ontvangt een tegemoetkoming) en heeft blijvend hulp van een derde nodig bij de elementaire huishoudelijke taken.",
+          "De mantelzorger is een familielid, buur of kennis en woont in Lo-Reninge of in een aanpalende gemeente."
+        ],
+        "fr": [
+          "La personne aidée a au moins 60 ans, est domiciliée et habite à Lo-Reninge, et ne vit pas en structure résidentielle.",
+          "Elle dispose d'une attestation de l'assurance soins flamande (elle en reçoit une intervention) et a durablement besoin de l'aide d'un tiers pour les tâches ménagères de base.",
+          "L'aidant proche est un membre de la famille, un voisin ou une connaissance et habite Lo-Reninge ou une commune voisine."
+        ],
+        "de": [
+          "Die gepflegte Person ist mindestens 60 Jahre alt, hat ihren Wohnsitz und wohnt in Lo-Reninge und lebt nicht in einer stationären Einrichtung.",
+          "Sie hat eine Bescheinigung der flämischen Pflegeversicherung (erhält deren Leistung) und braucht dauerhaft die Hilfe eines Dritten bei grundlegenden Haushaltsaufgaben.",
+          "Die pflegende Person ist ein Familienmitglied, Nachbar oder Bekannter und wohnt in Lo-Reninge oder einer angrenzenden Gemeinde."
+        ]
+      }
+    }
+  },
+  {
+    "id": 644,
+    "category": "health",
+    "situations": [
+      "health-issue"
+    ],
+    "region": [
+      "Flanders"
+    ],
+    "communes": [
+      "32030"
+    ],
+    "institution": "OCMW Lo-Reninge",
+    "verified": "3 Dec 2026",
+    "status": "verified",
+    "source_url": "https://www.lo-reninge.be/subsidie-voor-incontinentie-stoma-en-nierdialysepatienten",
+    "content": {
+      "en": {
+        "title": "Subsidie voor incontinentie-, stoma- en nierdialysepatiënten (Incontinence, Stoma and Dialysis Allowance, Lo-Reninge)",
+        "desc": "Lo-Reninge's social service pays €100 a year to people with chronic incontinence, a stoma or home dialysis, to lower the waste costs these conditions cause.",
+        "deadline": "Yearly allowance.",
+        "amount": "€100 a year",
+        "requirements": [
+          {
+            "type": "doc",
+            "label": "A doctor's certificate stating chronic incontinence, home dialysis or a stoma"
+          }
+        ],
+        "steps": [
+          "Apply through the digital desk on lo-reninge.be or at the social service (Markt 11, 058 28 80 20)",
+          "Add the doctor's certificate",
+          "The social service pays the yearly allowance"
+        ]
+      },
+      "nl": {
+        "title": "Subsidie voor incontinentie-, stoma- en nierdialysepatiënten (Lo-Reninge)",
+        "desc": "De sociale dienst van Lo-Reninge betaalt €100 per jaar aan personen met chronische incontinentie, stomazorg of peritoneale dialyse thuis, om de afvalkosten van deze aandoeningen te drukken.",
+        "deadline": "Jaarlijkse subsidie.",
+        "amount": "€100 per jaar",
+        "requirements": [
+          {
+            "type": "doc",
+            "label": "Een doktersattest dat chronische incontinentie, thuisdialyse of een stoma vermeldt"
+          }
+        ],
+        "steps": [
+          "Vraag aan via het digitaal loket op lo-reninge.be of bij de sociale dienst (Markt 11, 058 28 80 20)",
+          "Voeg het doktersattest toe",
+          "De sociale dienst betaalt de jaarlijkse subsidie uit"
+        ]
+      },
+      "fr": {
+        "title": "Subsidie voor incontinentie-, stoma- en nierdialysepatiënten (allocation incontinence, stomie et dialyse, Lo-Reninge)",
+        "desc": "Le service social de Lo-Reninge verse 100 € par an aux personnes souffrant d'incontinence chronique, ayant une stomie ou une dialyse péritonéale à domicile, pour réduire les frais de déchets de ces affections.",
+        "deadline": "Allocation annuelle.",
+        "amount": "100 € par an",
+        "requirements": [
+          {
+            "type": "doc",
+            "label": "Une attestation médicale mentionnant l'incontinence chronique, la dialyse à domicile ou la stomie"
+          }
+        ],
+        "steps": [
+          "Faites la demande via le guichet en ligne sur lo-reninge.be ou au service social (Markt 11, 058 28 80 20)",
+          "Joignez l'attestation médicale",
+          "Le service social verse l'allocation annuelle"
+        ]
+      },
+      "de": {
+        "title": "Subsidie voor incontinentie-, stoma- en nierdialysepatiënten (Zuschuss bei Inkontinenz, Stoma und Dialyse, Lo-Reninge)",
+        "desc": "Der Sozialdienst von Lo-Reninge zahlt 100 € pro Jahr an Menschen mit chronischer Inkontinenz, einem Stoma oder Peritonealdialyse zu Hause, um die Abfallkosten dieser Erkrankungen zu senken.",
+        "deadline": "Jährlicher Zuschuss.",
+        "amount": "100 € pro Jahr",
+        "requirements": [
+          {
+            "type": "doc",
+            "label": "Ein ärztliches Attest über chronische Inkontinenz, Heimdialyse oder ein Stoma"
+          }
+        ],
+        "steps": [
+          "Beantragen Sie über den Online-Schalter auf lo-reninge.be oder beim Sozialdienst (Markt 11, 058 28 80 20)",
+          "Fügen Sie das ärztliche Attest bei",
+          "Der Sozialdienst zahlt den jährlichen Zuschuss aus"
+        ]
+      }
+    },
+    "eligibility": {
+      "checked": "3 Dec 2026",
+      "source_url": [
+        "https://www.lo-reninge.be/subsidie-voor-incontinentie-stoma-en-nierdialysepatienten"
+      ],
+      "conditions": {
+        "en": [
+          "You are domiciled in Lo-Reninge and are not admitted to a rest home or nursing home.",
+          "A doctor certifies chronic incontinence (from age 6), a stoma or dialysis at home (no age limit for stoma and dialysis)."
+        ],
+        "nl": [
+          "Je bent gedomicilieerd in Lo-Reninge en bent niet opgenomen in een rusthuis of verzorgingstehuis.",
+          "Een doktersattest vermeldt chronische incontinentie (vanaf 6 jaar), een stoma of dialyse thuis (geen leeftijdsvoorwaarde voor stoma en dialyse)."
+        ],
+        "fr": [
+          "Vous êtes domicilié(e) à Lo-Reninge et n'êtes pas admis(e) en maison de repos ou de soins.",
+          "Une attestation médicale mentionne une incontinence chronique (à partir de 6 ans), une stomie ou une dialyse à domicile (pas de condition d'âge pour la stomie et la dialyse)."
+        ],
+        "de": [
+          "Sie haben Ihren Wohnsitz in Lo-Reninge und sind nicht in einem Alten- oder Pflegeheim aufgenommen.",
+          "Ein ärztliches Attest bestätigt chronische Inkontinenz (ab 6 Jahren), ein Stoma oder Dialyse zu Hause (keine Altersgrenze bei Stoma und Dialyse)."
+        ]
+      }
+    }
   }
 ]
