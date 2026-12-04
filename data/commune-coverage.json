@@ -2733,49 +2733,88 @@
         643,
         644
       ]
-    }
-  ],
-  "queue": [
+    },
     {
       "nis": "55086",
-      "name": "Manage"
+      "name": "Manage",
+      "checked": "4 Dec 2026",
+      "ids": [
+        647
+      ]
     },
     {
       "nis": "44087",
-      "name": "Lochristi"
+      "name": "Lochristi",
+      "checked": "4 Dec 2026",
+      "ids": [
+        645,
+        646
+      ]
     },
     {
       "nis": "83055",
-      "name": "Manhay"
+      "name": "Manhay",
+      "checked": "4 Dec 2026",
+      "ids": []
     },
     {
       "nis": "83034",
-      "name": "Marche-en-Famenne"
+      "name": "Marche-en-Famenne",
+      "checked": "4 Dec 2026",
+      "ids": [
+        648,
+        649
+      ]
     },
     {
       "nis": "61039",
-      "name": "Marchin"
+      "name": "Marchin",
+      "checked": "4 Dec 2026",
+      "ids": [
+        650
+      ]
     },
     {
       "nis": "23045",
-      "name": "Londerzeel"
+      "name": "Londerzeel",
+      "checked": "4 Dec 2026",
+      "ids": []
     },
     {
       "nis": "81013",
-      "name": "Martelange"
+      "name": "Martelange",
+      "checked": "4 Dec 2026",
+      "ids": [
+        651
+      ]
     },
     {
       "nis": "24066",
-      "name": "Lubbeek"
+      "name": "Lubbeek",
+      "checked": "4 Dec 2026",
+      "ids": [
+        652
+      ]
     },
     {
       "nis": "85024",
-      "name": "Meix-devant-Virton"
+      "name": "Meix-devant-Virton",
+      "checked": "4 Dec 2026",
+      "ids": [
+        653
+      ]
     },
     {
       "nis": "71037",
-      "name": "Lummen"
-    },
+      "name": "Lummen",
+      "checked": "4 Dec 2026",
+      "ids": [
+        654,
+        655
+      ]
+    }
+  ],
+  "queue": [
     {
       "nis": "56049",
       "name": "Merbes-le-Château"

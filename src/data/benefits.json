@@ -81733,5 +81733,1431 @@
         ]
       }
     }
+  },
+  {
+    "id": 645,
+    "category": "health",
+    "situations": [
+      "health-issue"
+    ],
+    "region": [
+      "Flanders"
+    ],
+    "communes": [
+      "44087"
+    ],
+    "institution": "OCMW Lochristi",
+    "verified": "4 Dec 2026",
+    "status": "verified",
+    "source_url": "https://www.lochristi.be/product/176/mantelzorgpremie-waarderingsvergoeding-verzorgers-personen-met-een-beperking",
+    "content": {
+      "en": {
+        "title": "Mantelzorgpremie (Carer Premium, Lochristi)",
+        "desc": "Lochristi pays a yearly allowance of €150 or €200 to the carer of a Lochristi resident with a care or support need who still lives at home.",
+        "deadline": "Apply every year; for 2026 the deadline was 15 November 2026.",
+        "amount": "€150 or €200 a year, depending on the certificate",
+        "requirements": [
+          {
+            "type": "doc",
+            "label": "The completed application form, signed by the carer and the person cared for"
+          },
+          {
+            "type": "doc",
+            "label": "A certificate that shows the care need (for example a disability, care budget, BelRAI or Katz certificate)"
+          }
+        ],
+        "steps": [
+          "Contact the social service (Bosdreef 5A, 09 355 93 09, intake@lochristi.be)",
+          "Hand in the signed form with the certificate",
+          "The allowance is paid to the carer or to the person cared for"
+        ]
+      },
+      "nl": {
+        "title": "Mantelzorgpremie (Lochristi)",
+        "desc": "Lochristi betaalt een jaarlijkse waarderingsvergoeding van €150 of €200 aan de verzorger van een inwoner met een zorg- en ondersteuningsvraag die nog thuis woont.",
+        "deadline": "Elk jaar aanvragen; voor 2026 kon dat tot en met 15 november 2026.",
+        "amount": "€150 of €200 per jaar, afhankelijk van het attest",
+        "requirements": [
+          {
+            "type": "doc",
+            "label": "Het ingevulde aanvraagformulier, ondertekend door de verzorger en de zorgvrager"
+          },
+          {
+            "type": "doc",
+            "label": "Een attest dat de zorgnood aantoont (bijvoorbeeld een attest handicap, zorgbudget, BelRAI of Katz)"
+          }
+        ],
+        "steps": [
+          "Neem contact op met de sociale dienst (Bosdreef 5A, 09 355 93 09, intake@lochristi.be)",
+          "Bezorg het ondertekende formulier met het attest",
+          "De vergoeding wordt betaald aan de verzorger of aan de zorgvrager"
+        ]
+      },
+      "fr": {
+        "title": "Mantelzorgpremie (prime aidant proche, Lochristi)",
+        "desc": "Lochristi verse une indemnité annuelle de 150 € ou 200 € à l'aidant d'un habitant ayant un besoin de soins ou de soutien qui vit encore à domicile.",
+        "deadline": "À demander chaque année ; pour 2026, jusqu'au 15 novembre 2026.",
+        "amount": "150 € ou 200 € par an, selon l'attestation",
+        "requirements": [
+          {
+            "type": "doc",
+            "label": "Le formulaire de demande complété, signé par l'aidant et la personne aidée"
+          },
+          {
+            "type": "doc",
+            "label": "Une attestation du besoin de soins (par exemple handicap, budget de soins, BelRAI ou Katz)"
+          }
+        ],
+        "steps": [
+          "Contactez le service social (Bosdreef 5A, 09 355 93 09, intake@lochristi.be)",
+          "Remettez le formulaire signé avec l'attestation",
+          "L'indemnité est versée à l'aidant ou à la personne aidée"
+        ]
+      },
+      "de": {
+        "title": "Mantelzorgpremie (Prämie für pflegende Angehörige, Lochristi)",
+        "desc": "Lochristi zahlt eine jährliche Anerkennung von 150 € oder 200 € an die Pflegeperson eines Einwohners mit Pflege- oder Unterstützungsbedarf, der noch zu Hause wohnt.",
+        "deadline": "Jedes Jahr neu beantragen; für 2026 bis zum 15. November 2026.",
+        "amount": "150 € oder 200 € pro Jahr, je nach Bescheinigung",
+        "requirements": [
+          {
+            "type": "doc",
+            "label": "Das ausgefüllte Antragsformular, unterschrieben von der Pflegeperson und der gepflegten Person"
+          },
+          {
+            "type": "doc",
+            "label": "Eine Bescheinigung des Pflegebedarfs (zum Beispiel Behinderung, Pflegebudget, BelRAI oder Katz)"
+          }
+        ],
+        "steps": [
+          "Wenden Sie sich an den Sozialdienst (Bosdreef 5A, 09 355 93 09, intake@lochristi.be)",
+          "Reichen Sie das unterschriebene Formular mit der Bescheinigung ein",
+          "Die Prämie wird an die Pflegeperson oder an die gepflegte Person gezahlt"
+        ]
+      }
+    },
+    "eligibility": {
+      "checked": "4 Dec 2026",
+      "source_url": [
+        "https://www.lochristi.be/product/176/mantelzorgpremie-waarderingsvergoeding-verzorgers-personen-met-een-beperking"
+      ],
+      "conditions": {
+        "en": [
+          "The person with a care or support need is in Lochristi's population register on 1 May of the year of the application and does not live in a care home or other collective housing with household help.",
+          "€150 needs a certificate of a disability of at least 66%, earning capacity reduced to a third or less, or reduced self-reliance of at least 9 points; €200 needs a disability of at least 80%, the care budget for people with severe care needs or for older people, a BelRAI screener of at least 13/30, a Katz B score, or at least 15 on the medical-social scale.",
+          "The carer can be family, a neighbour or a friend; at most one carer per person cared for, and both sign the form."
+        ],
+        "nl": [
+          "De persoon met een zorg- en ondersteuningsvraag staat op 1 mei van het jaar van aanvraag in het bevolkingsregister van Lochristi en woont niet in een woonzorgcentrum of andere collectieve woonvorm met huishoudelijke hulp.",
+          "€150 vraagt een attest van een handicap van minstens 66%, een vermindering van het verdienvermogen tot een derde of minder, of een beperking van de zelfredzaamheid van minstens 9 punten; €200 vraagt een handicap van minstens 80%, een zorgbudget zwaar zorgbehoevenden of ouderen met een zorgnood, een BelRAI-screener van minstens 13/30, een Katz B-score of minstens 15 op de medisch-sociale schaal.",
+          "De verzorger kan familie, een buur of een vriend zijn; max. één verzorger per zorgvrager, en beiden ondertekenen het formulier."
+        ],
+        "fr": [
+          "La personne ayant un besoin de soins ou de soutien est inscrite au registre de la population de Lochristi au 1er mai de l'année de la demande et ne vit pas en maison de repos ou autre logement collectif avec aide ménagère.",
+          "150 € : attestation d'un handicap d'au moins 66 %, d'une capacité de gain réduite à un tiers ou moins, ou d'une perte d'autonomie d'au moins 9 points ; 200 € : handicap d'au moins 80 %, budget de soins pour personnes lourdement dépendantes ou pour personnes âgées, screener BelRAI d'au moins 13/30, score Katz B ou au moins 15 sur l'échelle médico-sociale.",
+          "L'aidant peut être un membre de la famille, un voisin ou un ami ; un seul aidant par personne aidée, et tous deux signent le formulaire."
+        ],
+        "de": [
+          "Die Person mit Pflege- oder Unterstützungsbedarf steht am 1. Mai des Antragsjahres im Bevölkerungsregister von Lochristi und lebt nicht in einem Pflegeheim oder einer anderen Gemeinschaftswohnform mit Haushaltshilfe.",
+          "150 € erfordern eine Bescheinigung über eine Behinderung von mindestens 66 %, eine auf ein Drittel oder weniger verringerte Erwerbsfähigkeit oder eine eingeschränkte Selbstständigkeit von mindestens 9 Punkten; 200 € erfordern eine Behinderung von mindestens 80 %, das Pflegebudget für schwer Pflegebedürftige oder für Senioren, einen BelRAI-Screener von mindestens 13/30, einen Katz-B-Wert oder mindestens 15 auf der medizinisch-sozialen Skala.",
+          "Die Pflegeperson kann Familie, Nachbar oder Freund sein; höchstens eine Pflegeperson pro gepflegter Person, und beide unterschreiben das Formular."
+        ]
+      },
+      "statuses": {
+        "intl-student": {
+          "verdict": "no",
+          "text": {
+            "en": "Not open to you: you must be in the population register, and a temporary study permit puts you in the foreigners' register.",
+            "nl": "Niet voor jou: je moet in het bevolkingsregister staan, en met een tijdelijke verblijfsvergunning voor studies sta je in het vreemdelingenregister.",
+            "fr": "Pas accessible : il faut être inscrit(e) au registre de la population, et un titre de séjour temporaire pour études vous inscrit au registre des étrangers.",
+            "de": "Nicht für Sie: Sie müssen im Bevölkerungsregister stehen, und eine vorübergehende Aufenthaltserlaubnis zum Studium führt ins Fremdenregister."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": 646,
+    "category": "family",
+    "situations": [
+      "children",
+      "pregnancy"
+    ],
+    "region": [
+      "Flanders"
+    ],
+    "communes": [
+      "44087"
+    ],
+    "institution": "Gemeente Lochristi",
+    "verified": "4 Dec 2026",
+    "status": "verified",
+    "source_url": "https://www.lochristi.be/product/64/herbruikbare-luiers-subsidie",
+    "amount_source_url": "https://www.lochristi.be/download.ashx?id=23823",
+    "content": {
+      "en": {
+        "title": "Subsidie herbruikbare luiers (Reusable Nappies Subsidy, Lochristi)",
+        "desc": "Lochristi pays half of the price of a set of reusable nappies, bought or rented, up to €125, once per child.",
+        "deadline": "Before the child's third birthday.",
+        "amount": "Half the invoice, up to €125",
+        "requirements": [
+          {
+            "type": "doc",
+            "label": "The invoice for the reusable nappies"
+          }
+        ],
+        "steps": [
+          "Fill in the online form 'Herbruikbare luiers' on lochristi.be",
+          "Attach the invoice",
+          "Questions: environment service (milieu@lochristi.be, 09 326 88 00)"
+        ]
+      },
+      "nl": {
+        "title": "Subsidie herbruikbare luiers (Lochristi)",
+        "desc": "Lochristi betaalt de helft van de prijs van een pakket herbruikbare luiers, gekocht of gehuurd, met een maximum van €125, eenmaal per kind.",
+        "deadline": "Vóór de derde verjaardag van het kind.",
+        "amount": "De helft van de factuur, max. €125",
+        "requirements": [
+          {
+            "type": "doc",
+            "label": "De factuur van de herbruikbare luiers"
+          }
+        ],
+        "steps": [
+          "Vul het online formulier 'Herbruikbare luiers' in op lochristi.be",
+          "Voeg de factuur toe",
+          "Vragen: milieudienst (milieu@lochristi.be, 09 326 88 00)"
+        ]
+      },
+      "fr": {
+        "title": "Subsidie herbruikbare luiers (subside langes réutilisables, Lochristi)",
+        "desc": "Lochristi rembourse la moitié du prix d'un lot de langes réutilisables, achetés ou loués, jusqu'à 125 €, une fois par enfant.",
+        "deadline": "Avant le troisième anniversaire de l'enfant.",
+        "amount": "La moitié de la facture, max. 125 €",
+        "requirements": [
+          {
+            "type": "doc",
+            "label": "La facture des langes réutilisables"
+          }
+        ],
+        "steps": [
+          "Remplissez le formulaire en ligne « Herbruikbare luiers » sur lochristi.be",
+          "Joignez la facture",
+          "Questions : service environnement (milieu@lochristi.be, 09 326 88 00)"
+        ]
+      },
+      "de": {
+        "title": "Subsidie herbruikbare luiers (Zuschuss für Mehrwegwindeln, Lochristi)",
+        "desc": "Lochristi erstattet die Hälfte des Preises eines Pakets Mehrwegwindeln, gekauft oder gemietet, bis zu 125 €, einmal pro Kind.",
+        "deadline": "Vor dem dritten Geburtstag des Kindes.",
+        "amount": "Die Hälfte der Rechnung, höchstens 125 €",
+        "requirements": [
+          {
+            "type": "doc",
+            "label": "Die Rechnung für die Mehrwegwindeln"
+          }
+        ],
+        "steps": [
+          "Füllen Sie das Online-Formular „Herbruikbare luiers“ auf lochristi.be aus",
+          "Fügen Sie die Rechnung bei",
+          "Fragen: Umweltdienst (milieu@lochristi.be, 09 326 88 00)"
+        ]
+      }
+    },
+    "eligibility": {
+      "checked": "4 Dec 2026",
+      "source_url": [
+        "https://www.lochristi.be/product/64/herbruikbare-luiers-subsidie",
+        "https://www.lochristi.be/download.ashx?id=23823"
+      ],
+      "conditions": {
+        "en": [
+          "Families and single people registered in Lochristi's population register (childcare providers in Lochristi can also apply).",
+          "Once per child, for buying or renting a set of shaped reusable nappies with accessories; apply before the child's third birthday.",
+          "Paid while the yearly budget lasts."
+        ],
+        "nl": [
+          "Gezinnen en alleenstaanden ingeschreven in het bevolkingsregister van Lochristi (ook kinderopvanginitiatieven in Lochristi kunnen aanvragen).",
+          "Eenmaal per kind, voor de aankoop of huur van een pakket voorgevormde herbruikbare luiers met benodigdheden; aanvragen vóór de derde verjaardag van het kind.",
+          "Uitbetaald zolang het jaarlijkse budget niet is uitgeput."
+        ],
+        "fr": [
+          "Familles et personnes isolées inscrites au registre de la population de Lochristi (les milieux d'accueil de Lochristi peuvent aussi demander).",
+          "Une fois par enfant, pour l'achat ou la location d'un lot de langes réutilisables préformés avec accessoires ; demande avant le troisième anniversaire de l'enfant.",
+          "Payé dans la limite du budget annuel."
+        ],
+        "de": [
+          "Familien und Alleinstehende, die im Bevölkerungsregister von Lochristi eingetragen sind (auch Kinderbetreuungseinrichtungen in Lochristi können beantragen).",
+          "Einmal pro Kind, für Kauf oder Miete eines Pakets vorgeformter Mehrwegwindeln mit Zubehör; Antrag vor dem dritten Geburtstag des Kindes.",
+          "Ausgezahlt, solange das Jahresbudget reicht."
+        ]
+      },
+      "statuses": {
+        "intl-student": {
+          "verdict": "no",
+          "text": {
+            "en": "Not open to you: you must be in the population register, and a temporary study permit puts you in the foreigners' register.",
+            "nl": "Niet voor jou: je moet in het bevolkingsregister staan, en met een tijdelijke verblijfsvergunning voor studies sta je in het vreemdelingenregister.",
+            "fr": "Pas accessible : il faut être inscrit(e) au registre de la population, et un titre de séjour temporaire pour études vous inscrit au registre des étrangers.",
+            "de": "Nicht für Sie: Sie müssen im Bevölkerungsregister stehen, und eine vorübergehende Aufenthaltserlaubnis zum Studium führt ins Fremdenregister."
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": 647,
+    "category": "other",
+    "situations": [],
+    "region": [
+      "Wallonia"
+    ],
+    "communes": [
+      "55086"
+    ],
+    "institution": "Commune de Manage",
+    "verified": "4 Dec 2026",
+    "status": "verified",
+    "source_url": "https://www.manage-commune.be/ma-commune/administration/environnement/demarches/prime-compost",
+    "amount_source_url": "https://www.manage-commune.be/ma-commune/administration/environnement/demarches/prime-compost/formulaires-reglement-a-telecharger/reglement-prime-a-lachat-dun-composteur-a-usage-menager.pdf",
+    "content": {
+      "en": {
+        "title": "Prime compost (Compost Bin Premium, Manage)",
+        "desc": "Manage gives €25 to a household that buys a compost bin for its own household waste, once per household.",
+        "deadline": "No deadline on the page; the commune pays or refuses within two months of the acknowledgement of receipt.",
+        "amount": "€25",
+        "requirements": [
+          {
+            "type": "doc",
+            "label": "The application form (free from the commune or on manage-commune.be)"
+          },
+          {
+            "type": "doc",
+            "label": "A copy of the purchase invoice"
+          },
+          {
+            "type": "doc",
+            "label": "The declaration of claim (déclaration de créance)"
+          }
+        ],
+        "steps": [
+          "Get the form from the environment service (Place Albert 1er 1, 064 51 82 80, environnement@manage-commune.be) or on manage-commune.be",
+          "Hand in the form, the invoice and the declaration of claim at the town hall",
+          "You get an acknowledgement of receipt; payment follows within two months"
+        ]
+      },
+      "nl": {
+        "title": "Prime compost (compostbakpremie, Manage)",
+        "desc": "Manage geeft €25 aan een gezin dat een compostbak koopt voor het eigen huishoudelijk afval, eenmaal per gezin.",
+        "deadline": "Geen termijn op de pagina; de gemeente betaalt of weigert binnen twee maanden na het ontvangstbewijs.",
+        "amount": "€25",
+        "requirements": [
+          {
+            "type": "doc",
+            "label": "Het aanvraagformulier (gratis bij de gemeente of op manage-commune.be)"
+          },
+          {
+            "type": "doc",
+            "label": "Een kopie van de aankoopfactuur"
+          },
+          {
+            "type": "doc",
+            "label": "De schuldvordering (déclaration de créance)"
+          }
+        ],
+        "steps": [
+          "Vraag het formulier bij de milieudienst (Place Albert 1er 1, 064 51 82 80, environnement@manage-commune.be) of op manage-commune.be",
+          "Bezorg formulier, factuur en schuldvordering in het gemeentehuis",
+          "Je krijgt een ontvangstbewijs; de betaling volgt binnen twee maanden"
+        ]
+      },
+      "fr": {
+        "title": "Prime compost (Manage)",
+        "desc": "Manage octroie 25 € au ménage qui achète un composteur pour ses propres déchets ménagers, une seule fois par ménage.",
+        "deadline": "Pas de délai sur la page ; la commune paie ou refuse dans les deux mois de l'accusé de réception.",
+        "amount": "25 €",
+        "requirements": [
+          {
+            "type": "doc",
+            "label": "Le formulaire de demande (gratuit à la commune ou sur manage-commune.be)"
+          },
+          {
+            "type": "doc",
+            "label": "Une copie de la facture d'achat"
+          },
+          {
+            "type": "doc",
+            "label": "La déclaration de créance"
+          }
+        ],
+        "steps": [
+          "Demandez le formulaire au service Environnement (Place Albert 1er 1, 064 51 82 80, environnement@manage-commune.be) ou sur manage-commune.be",
+          "Remettez le formulaire, la facture et la déclaration de créance à l'administration",
+          "Vous recevez un accusé de réception ; le paiement suit dans les deux mois"
+        ]
+      },
+      "de": {
+        "title": "Prime compost (Komposterprämie, Manage)",
+        "desc": "Manage gewährt 25 € einem Haushalt, der einen Komposter für den eigenen Haushaltsabfall kauft, einmal pro Haushalt.",
+        "deadline": "Keine Frist auf der Seite; die Gemeinde zahlt oder lehnt innerhalb von zwei Monaten nach der Empfangsbestätigung ab.",
+        "amount": "25 €",
+        "requirements": [
+          {
+            "type": "doc",
+            "label": "Das Antragsformular (kostenlos bei der Gemeinde oder auf manage-commune.be)"
+          },
+          {
+            "type": "doc",
+            "label": "Eine Kopie der Kaufrechnung"
+          },
+          {
+            "type": "doc",
+            "label": "Die Forderungserklärung (déclaration de créance)"
+          }
+        ],
+        "steps": [
+          "Holen Sie das Formular beim Umweltdienst (Place Albert 1er 1, 064 51 82 80, environnement@manage-commune.be) oder auf manage-commune.be",
+          "Reichen Sie Formular, Rechnung und Forderungserklärung bei der Gemeindeverwaltung ein",
+          "Sie erhalten eine Empfangsbestätigung; die Zahlung folgt innerhalb von zwei Monaten"
+        ]
+      }
+    },
+    "eligibility": {
+      "checked": "4 Dec 2026",
+      "source_url": [
+        "https://www.manage-commune.be/ma-commune/administration/environnement/demarches/prime-compost",
+        "https://www.manage-commune.be/ma-commune/administration/environnement/demarches/prime-compost/formulaires-reglement-a-telecharger/reglement-prime-a-lachat-dun-composteur-a-usage-menager.pdf"
+      ],
+      "conditions": {
+        "en": [
+          "You are a private person domiciled in Manage (companies and organisations are excluded) and you paid for a compost bin for your household.",
+          "The bin holds at least 200 litres and is meant only for household organic waste.",
+          "One premium per household."
+        ],
+        "nl": [
+          "Je bent een natuurlijke persoon met domicilie in Manage (rechtspersonen zijn uitgesloten) en je kocht een compostbak voor je gezin.",
+          "De compostbak heeft een inhoud van minstens 200 liter en is alleen bedoeld voor organisch huishoudelijk afval.",
+          "Eén premie per gezin."
+        ],
+        "fr": [
+          "Vous êtes une personne physique domiciliée à Manage (les personnes morales sont exclues) et avez acheté contre paiement un composteur à usage de votre ménage.",
+          "Le composteur a une capacité d'au moins 200 litres et est destiné uniquement aux déchets humides des ménages.",
+          "Une seule prime par ménage."
+        ],
+        "de": [
+          "Sie sind eine natürliche Person mit Wohnsitz in Manage (juristische Personen sind ausgeschlossen) und haben einen Komposter für Ihren Haushalt gekauft.",
+          "Der Komposter fasst mindestens 200 Liter und ist nur für organische Haushaltsabfälle bestimmt.",
+          "Eine Prämie pro Haushalt."
+        ]
+      }
+    }
+  },
+  {
+    "id": 648,
+    "category": "family",
+    "situations": [
+      "pregnancy",
+      "children"
+    ],
+    "region": [
+      "Wallonia"
+    ],
+    "communes": [
+      "83034"
+    ],
+    "institution": "Ville de Marche-en-Famenne",
+    "verified": "4 Dec 2026",
+    "status": "verified",
+    "source_url": "https://www.marche.be/administration/primes-subsides-et-ristournes-communales/allocation-de-naissance-170/",
+    "amount_source_url": "https://www.marche.be/administration/files/2026/01/Allocation-de-naissance.pdf",
+    "content": {
+      "en": {
+        "title": "Allocation de naissance (Birth Allowance, Marche-en-Famenne)",
+        "desc": "Marche-en-Famenne gives €100 at the birth or adoption of a third child and every child after that.",
+        "deadline": "No deadline on the page.",
+        "amount": "€100",
+        "requirements": [
+          {
+            "type": "doc",
+            "label": "Your bank account number, given with the application"
+          }
+        ],
+        "steps": [
+          "Contact the population service (population@marche.be, 084 32 70 00)",
+          "Apply and give the account number the allowance should be paid to"
+        ]
+      },
+      "nl": {
+        "title": "Allocation de naissance (geboortetoelage, Marche-en-Famenne)",
+        "desc": "Marche-en-Famenne geeft €100 bij de geboorte of adoptie van een derde kind en elk volgend kind.",
+        "deadline": "Geen termijn op de pagina.",
+        "amount": "€100",
+        "requirements": [
+          {
+            "type": "doc",
+            "label": "Je rekeningnummer, op te geven bij de aanvraag"
+          }
+        ],
+        "steps": [
+          "Neem contact op met de dienst bevolking (population@marche.be, 084 32 70 00)",
+          "Vraag de toelage aan en geef het rekeningnummer op waarop ze gestort moet worden"
+        ]
+      },
+      "fr": {
+        "title": "Allocation de naissance (Marche-en-Famenne)",
+        "desc": "Marche-en-Famenne octroie 100 € à la naissance ou à l'adoption du 3e enfant et des suivants.",
+        "deadline": "Pas de délai sur la page.",
+        "amount": "100 €",
+        "requirements": [
+          {
+            "type": "doc",
+            "label": "Votre numéro de compte, à indiquer lors de la demande"
+          }
+        ],
+        "steps": [
+          "Contactez le service Population (population@marche.be, 084 32 70 00)",
+          "Faites la demande en indiquant le numéro de compte sur lequel l'allocation doit être versée"
+        ]
+      },
+      "de": {
+        "title": "Allocation de naissance (Geburtszulage, Marche-en-Famenne)",
+        "desc": "Marche-en-Famenne gewährt 100 € bei der Geburt oder Adoption des dritten Kindes und jedes weiteren Kindes.",
+        "deadline": "Keine Frist auf der Seite.",
+        "amount": "100 €",
+        "requirements": [
+          {
+            "type": "doc",
+            "label": "Ihre Kontonummer, bei der Antragstellung anzugeben"
+          }
+        ],
+        "steps": [
+          "Wenden Sie sich an den Bevölkerungsdienst (population@marche.be, 084 32 70 00)",
+          "Stellen Sie den Antrag und geben Sie die Kontonummer für die Zahlung an"
+        ]
+      }
+    },
+    "eligibility": {
+      "checked": "4 Dec 2026",
+      "source_url": [
+        "https://www.marche.be/administration/primes-subsides-et-ristournes-communales/allocation-de-naissance-170/",
+        "https://www.marche.be/administration/files/2026/01/Allocation-de-naissance.pdf"
+      ],
+      "conditions": {
+        "en": [
+          "For the birth or adoption of the third child and each later child.",
+          "Paid to the mother, who must be in Marche-en-Famenne's population register or foreigners' register on the date of birth; if the mother has died, to the person who has custody of the child."
+        ],
+        "nl": [
+          "Voor de geboorte of adoptie van het derde kind en elk volgend kind.",
+          "Betaald aan de moeder, die op de geboortedatum in het bevolkingsregister of het vreemdelingenregister van Marche-en-Famenne moet staan; als de moeder overleden is, aan wie het kind onder zijn hoede heeft."
+        ],
+        "fr": [
+          "Pour la naissance ou l'adoption du 3e enfant et des suivants.",
+          "Versée à la mère, qui doit être inscrite aux registres de la population ou des étrangers de Marche-en-Famenne à la date de la naissance ; en cas de décès de la mère, à la personne qui a la garde de l'enfant."
+        ],
+        "de": [
+          "Für die Geburt oder Adoption des dritten Kindes und jedes weiteren Kindes.",
+          "Gezahlt an die Mutter, die am Tag der Geburt im Bevölkerungs- oder Fremdenregister von Marche-en-Famenne eingetragen sein muss; ist die Mutter verstorben, an die Person, die das Kind in Obhut hat."
+        ]
+      }
+    }
+  },
+  {
+    "id": 649,
+    "category": "family",
+    "situations": [
+      "children",
+      "pregnancy"
+    ],
+    "region": [
+      "Wallonia"
+    ],
+    "communes": [
+      "83034"
+    ],
+    "institution": "Ville de Marche-en-Famenne",
+    "verified": "4 Dec 2026",
+    "status": "verified",
+    "source_url": "https://www.marche.be/administration/primes-subsides-et-ristournes-communales/prime-communale-a-lachat-de-langes-lavables-et-reutilisables-172/",
+    "amount_source_url": "https://www.marche.be/administration/files/2012/07/2-ENFANCE-R%C3%A8glement-Couches-lavables05_2012.pdf",
+    "content": {
+      "en": {
+        "title": "Prime langes lavables (Washable Nappies Premium, Marche-en-Famenne)",
+        "desc": "Marche-en-Famenne pays half of what you spent on washable, reusable nappies, up to €75, once per child.",
+        "deadline": "Before the child turns 3.",
+        "amount": "Half the invoice, up to €75",
+        "requirements": [
+          {
+            "type": "doc",
+            "label": "A copy of the purchase invoice(s)"
+          },
+          {
+            "type": "doc",
+            "label": "A copy of the household composition"
+          }
+        ],
+        "steps": [
+          "Apply through the e-guichet (marche.guichet-citoyen.be, tab 'Environnement')",
+          "Attach the invoices and the household composition",
+          "Questions: environment service (environnement@marche.be)"
+        ]
+      },
+      "nl": {
+        "title": "Prime langes lavables (premie wasbare luiers, Marche-en-Famenne)",
+        "desc": "Marche-en-Famenne betaalt de helft van wat je uitgaf aan wasbare, herbruikbare luiers, met een maximum van €75, eenmaal per kind.",
+        "deadline": "Voordat het kind 3 jaar wordt.",
+        "amount": "De helft van de factuur, max. €75",
+        "requirements": [
+          {
+            "type": "doc",
+            "label": "Een kopie van de aankoopfactuur of -facturen"
+          },
+          {
+            "type": "doc",
+            "label": "Een kopie van de gezinssamenstelling"
+          }
+        ],
+        "steps": [
+          "Vraag aan via het e-loket (marche.guichet-citoyen.be, tabblad 'Environnement')",
+          "Voeg de facturen en de gezinssamenstelling toe",
+          "Vragen: milieudienst (environnement@marche.be)"
+        ]
+      },
+      "fr": {
+        "title": "Prime langes lavables et réutilisables (Marche-en-Famenne)",
+        "desc": "Marche-en-Famenne rembourse la moitié de vos achats de langes lavables et réutilisables, jusqu'à 75 €, une seule fois par enfant.",
+        "deadline": "Avant que l'enfant n'atteigne l'âge de 3 ans.",
+        "amount": "La moitié de la facture, max. 75 €",
+        "requirements": [
+          {
+            "type": "doc",
+            "label": "Une copie de la ou des facture(s) d'achat"
+          },
+          {
+            "type": "doc",
+            "label": "Une copie de la composition de ménage"
+          }
+        ],
+        "steps": [
+          "Faites la demande via le guichet électronique (marche.guichet-citoyen.be, onglet « Environnement »)",
+          "Joignez les factures et la composition de ménage",
+          "Questions : service Environnement (environnement@marche.be)"
+        ]
+      },
+      "de": {
+        "title": "Prime langes lavables (Prämie für Stoffwindeln, Marche-en-Famenne)",
+        "desc": "Marche-en-Famenne erstattet die Hälfte Ihrer Ausgaben für waschbare Mehrwegwindeln, bis zu 75 €, einmal pro Kind.",
+        "deadline": "Bevor das Kind 3 Jahre alt wird.",
+        "amount": "Die Hälfte der Rechnung, höchstens 75 €",
+        "requirements": [
+          {
+            "type": "doc",
+            "label": "Eine Kopie der Kaufrechnung(en)"
+          },
+          {
+            "type": "doc",
+            "label": "Eine Kopie der Haushaltszusammensetzung"
+          }
+        ],
+        "steps": [
+          "Beantragen Sie über den Online-Schalter (marche.guichet-citoyen.be, Reiter „Environnement“)",
+          "Fügen Sie die Rechnungen und die Haushaltszusammensetzung bei",
+          "Fragen: Umweltdienst (environnement@marche.be)"
+        ]
+      }
+    },
+    "eligibility": {
+      "checked": "4 Dec 2026",
+      "source_url": [
+        "https://www.marche.be/administration/primes-subsides-et-ristournes-communales/prime-communale-a-lachat-de-langes-lavables-et-reutilisables-172/",
+        "https://www.marche.be/administration/files/2012/07/2-ENFANCE-R%C3%A8glement-Couches-lavables05_2012.pdf"
+      ],
+      "conditions": {
+        "en": [
+          "The father, mother or legal guardian applies; the applicant and the child are both registered in Marche-en-Famenne's population registers.",
+          "Once per child and per household; several invoices can be added up, but none may be older than the child's registration in Marche.",
+          "Apply before the child turns 3; paid within the yearly budget."
+        ],
+        "nl": [
+          "De vader, moeder of wettelijke voogd vraagt aan; aanvrager en kind staan beiden ingeschreven in de bevolkingsregisters van Marche-en-Famenne.",
+          "Eenmaal per kind en per gezin; meerdere facturen mogen samengeteld worden, maar geen enkele mag ouder zijn dan de inschrijving van het kind in Marche.",
+          "Aanvragen voordat het kind 3 jaar wordt; uitbetaald binnen het jaarlijkse budget."
+        ],
+        "fr": [
+          "La demande est faite par le père, la mère ou le tuteur légal ; le demandeur et l'enfant sont inscrits aux registres de la population de Marche-en-Famenne.",
+          "Une fois par enfant et par ménage ; plusieurs factures peuvent être cumulées, mais aucune ne peut être antérieure à l'inscription de l'enfant à Marche.",
+          "Demande avant que l'enfant n'atteigne 3 ans ; payée dans les limites des crédits budgétaires."
+        ],
+        "de": [
+          "Vater, Mutter oder Vormund stellen den Antrag; Antragsteller und Kind sind in den Bevölkerungsregistern von Marche-en-Famenne eingetragen.",
+          "Einmal pro Kind und Haushalt; mehrere Rechnungen können zusammengerechnet werden, aber keine darf älter sein als die Eintragung des Kindes in Marche.",
+          "Antrag, bevor das Kind 3 Jahre alt wird; Zahlung im Rahmen des Jahresbudgets."
+        ]
+      }
+    }
+  },
+  {
+    "id": 650,
+    "category": "family",
+    "situations": [
+      "pregnancy",
+      "children"
+    ],
+    "region": [
+      "Wallonia"
+    ],
+    "communes": [
+      "61039"
+    ],
+    "institution": "Commune de Marchin",
+    "verified": "4 Dec 2026",
+    "status": "verified",
+    "source_url": "https://marchin.be/une-nouvelle-demarche-en-ligne-pour-la-prime-de-naissance-a-marchin",
+    "amount_source_url": "https://marchin.be/wp-content/uploads/2026/01/20251222_deliberation-prime-naissance.pdf",
+    "request_url": "https://marchin.be/prime-de-naissance",
+    "content": {
+      "en": {
+        "title": "Prime de naissance ou d'adoption (Birth or Adoption Premium, Marchin)",
+        "desc": "Marchin gives €40 to new parents at the birth or adoption of a child.",
+        "deadline": "Within 6 months of the birth or adoption.",
+        "amount": "€40",
+        "requirements": [
+          {
+            "type": "doc",
+            "label": "Your details and your child's details in the online form"
+          }
+        ],
+        "steps": [
+          "Fill in the online form at marchin.be/prime-de-naissance",
+          "You get an acknowledgement by e-mail",
+          "The €40 is paid to the applying parent's account after checking; questions: population service (population@marchin.be, 085 270 410)"
+        ]
+      },
+      "nl": {
+        "title": "Prime de naissance ou d'adoption (geboorte- of adoptiepremie, Marchin)",
+        "desc": "Marchin geeft €40 aan nieuwe ouders bij de geboorte of adoptie van een kind.",
+        "deadline": "Binnen 6 maanden na de geboorte of adoptie.",
+        "amount": "€40",
+        "requirements": [
+          {
+            "type": "doc",
+            "label": "Je gegevens en die van je kind in het online formulier"
+          }
+        ],
+        "steps": [
+          "Vul het online formulier in op marchin.be/prime-de-naissance",
+          "Je krijgt een ontvangstbevestiging per e-mail",
+          "De €40 wordt na controle gestort op de rekening van de aanvragende ouder; vragen: dienst bevolking (population@marchin.be, 085 270 410)"
+        ]
+      },
+      "fr": {
+        "title": "Prime de naissance ou d'adoption (Marchin)",
+        "desc": "Marchin octroie 40 € aux jeunes parents lors de la naissance ou de l'adoption d'un enfant.",
+        "deadline": "Dans les 6 mois de la naissance ou de l'adoption.",
+        "amount": "40 €",
+        "requirements": [
+          {
+            "type": "doc",
+            "label": "Vos coordonnées et celles de votre enfant dans le formulaire en ligne"
+          }
+        ],
+        "steps": [
+          "Complétez le formulaire en ligne sur marchin.be/prime-de-naissance",
+          "Vous recevez un accusé de réception par e-mail",
+          "Les 40 € sont versés sur le compte du parent demandeur après vérification ; questions : service Population (population@marchin.be, 085 270 410)"
+        ]
+      },
+      "de": {
+        "title": "Prime de naissance ou d'adoption (Geburts- oder Adoptionsprämie, Marchin)",
+        "desc": "Marchin gewährt neuen Eltern 40 € bei der Geburt oder Adoption eines Kindes.",
+        "deadline": "Innerhalb von 6 Monaten nach der Geburt oder Adoption.",
+        "amount": "40 €",
+        "requirements": [
+          {
+            "type": "doc",
+            "label": "Ihre Angaben und die Ihres Kindes im Online-Formular"
+          }
+        ],
+        "steps": [
+          "Füllen Sie das Online-Formular auf marchin.be/prime-de-naissance aus",
+          "Sie erhalten eine Empfangsbestätigung per E-Mail",
+          "Die 40 € werden nach Prüfung auf das Konto des antragstellenden Elternteils gezahlt; Fragen: Bevölkerungsdienst (population@marchin.be, 085 270 410)"
+        ]
+      }
+    },
+    "eligibility": {
+      "checked": "4 Dec 2026",
+      "source_url": [
+        "https://marchin.be/une-nouvelle-demarche-en-ligne-pour-la-prime-de-naissance-a-marchin",
+        "https://marchin.be/wp-content/uploads/2026/01/20251222_deliberation-prime-naissance.pdf"
+      ],
+      "conditions": {
+        "en": [
+          "Paid to the mother, or otherwise the person who has charge of the child, domiciled in Marchin on the date of the birth or adoption and registered in the population register or the foreigners' register.",
+          "Apply with the online form within 6 months of the birth or adoption; later applications are refused."
+        ],
+        "nl": [
+          "Betaald aan de moeder, of anders aan wie het kind ten laste heeft, met domicilie in Marchin op de datum van geboorte of adoptie en ingeschreven in het bevolkingsregister of het vreemdelingenregister.",
+          "Aanvragen met het online formulier binnen 6 maanden na de geboorte of adoptie; latere aanvragen worden geweigerd."
+        ],
+        "fr": [
+          "Versée à la maman, ou à défaut à la personne ayant la charge de l'enfant, domiciliée à Marchin à la date de la naissance ou de l'adoption et inscrite au registre de la population ou au registre des étrangers.",
+          "Demande via le formulaire en ligne dans les six mois de la naissance ou de l'adoption ; au-delà, la demande n'est plus prise en compte."
+        ],
+        "de": [
+          "Gezahlt an die Mutter, oder sonst an die Person, die für das Kind sorgt, mit Wohnsitz in Marchin am Tag der Geburt oder Adoption und eingetragen im Bevölkerungs- oder Fremdenregister.",
+          "Antrag über das Online-Formular innerhalb von 6 Monaten nach der Geburt oder Adoption; spätere Anträge werden nicht berücksichtigt."
+        ]
+      }
+    }
+  },
+  {
+    "id": 651,
+    "category": "other",
+    "situations": [],
+    "region": [
+      "Wallonia"
+    ],
+    "communes": [
+      "81013"
+    ],
+    "institution": "Commune de Martelange",
+    "verified": "4 Dec 2026",
+    "status": "verified",
+    "source_url": "https://www.martelange.be/vivre-a-martelange/culture",
+    "amount_source_url": "https://www.martelange.be/vivre-a-martelange/culture/formulaire-cheque-culture/formulaire-prime-culture-3.pdf",
+    "content": {
+      "en": {
+        "title": "Chèque culture / prime culture (Culture Voucher, Martelange)",
+        "desc": "Martelange refunds up to €10 a year per resident for cultural activities of the joint Martelange–Fauvillers programme.",
+        "deadline": "By 31 December of the year of the activity.",
+        "amount": "Up to €10 per person per year",
+        "requirements": [
+          {
+            "type": "doc",
+            "label": "The prime culture form, completed and signed"
+          },
+          {
+            "type": "doc",
+            "label": "Proof of payment for the cultural activity"
+          }
+        ],
+        "steps": [
+          "Download the prime culture form on martelange.be (Culture page)",
+          "Fill it in and sign it (a parent signs for a minor)",
+          "Send it with the proof of payment to the commune (Chemin du Moulin 1, 6630 Martelange) by 31 December"
+        ]
+      },
+      "nl": {
+        "title": "Chèque culture / prime culture (cultuurcheque, Martelange)",
+        "desc": "Martelange betaalt per inwoner tot €10 per jaar terug voor culturele activiteiten van het gezamenlijke programma Martelange–Fauvillers.",
+        "deadline": "Tegen 31 december van het jaar van de activiteit.",
+        "amount": "Tot €10 per persoon per jaar",
+        "requirements": [
+          {
+            "type": "doc",
+            "label": "Het formulier prime culture, ingevuld en ondertekend"
+          },
+          {
+            "type": "doc",
+            "label": "Een betalingsbewijs van de culturele activiteit"
+          }
+        ],
+        "steps": [
+          "Download het formulier prime culture op martelange.be (pagina Culture)",
+          "Vul het in en onderteken het (een ouder tekent voor een minderjarige)",
+          "Stuur het met het betalingsbewijs naar de gemeente (Chemin du Moulin 1, 6630 Martelange) tegen 31 december"
+        ]
+      },
+      "fr": {
+        "title": "Chèque culture / prime culture (Martelange)",
+        "desc": "Martelange rembourse jusqu'à 10 € par an et par habitant pour les activités culturelles du programme commun Martelange–Fauvillers.",
+        "deadline": "Au plus tard le 31 décembre de l'année de l'activité.",
+        "amount": "Jusqu'à 10 € par personne et par an",
+        "requirements": [
+          {
+            "type": "doc",
+            "label": "Le formulaire de prime culture complété et signé"
+          },
+          {
+            "type": "doc",
+            "label": "La preuve de paiement de l'activité culturelle"
+          }
+        ],
+        "steps": [
+          "Téléchargez le formulaire de prime culture sur martelange.be (page Culture)",
+          "Complétez-le et signez-le (un parent signe pour un mineur)",
+          "Renvoyez-le avec la preuve de paiement à l'administration communale (Chemin du Moulin 1, 6630 Martelange) au plus tard le 31 décembre"
+        ]
+      },
+      "de": {
+        "title": "Chèque culture / prime culture (Kulturscheck, Martelange)",
+        "desc": "Martelange erstattet jedem Einwohner bis zu 10 € pro Jahr für Kulturveranstaltungen des gemeinsamen Programms Martelange–Fauvillers.",
+        "deadline": "Bis zum 31. Dezember des Jahres der Veranstaltung.",
+        "amount": "Bis zu 10 € pro Person und Jahr",
+        "requirements": [
+          {
+            "type": "doc",
+            "label": "Das ausgefüllte und unterschriebene Formular prime culture"
+          },
+          {
+            "type": "doc",
+            "label": "Der Zahlungsnachweis für die Kulturveranstaltung"
+          }
+        ],
+        "steps": [
+          "Laden Sie das Formular prime culture auf martelange.be (Seite Culture) herunter",
+          "Füllen Sie es aus und unterschreiben Sie es (ein Elternteil unterschreibt für Minderjährige)",
+          "Senden Sie es mit dem Zahlungsnachweis bis zum 31. Dezember an die Gemeinde (Chemin du Moulin 1, 6630 Martelange)"
+        ]
+      }
+    },
+    "eligibility": {
+      "checked": "4 Dec 2026",
+      "source_url": [
+        "https://www.martelange.be/vivre-a-martelange/culture",
+        "https://www.martelange.be/vivre-a-martelange/culture/formulaire-cheque-culture/formulaire-prime-culture-3.pdf"
+      ],
+      "conditions": {
+        "en": [
+          "You are domiciled in Martelange when you take part in the activity.",
+          "The activity is organised by the commune in the joint cultural programme with Fauvillers (at the Ferme Simon or elsewhere).",
+          "At most €10 per person per calendar year; apply by 31 December with proof of payment."
+        ],
+        "nl": [
+          "Je hebt je domicilie in Martelange op het moment dat je aan de activiteit deelneemt.",
+          "De activiteit wordt door de gemeente georganiseerd binnen het gezamenlijke cultuurprogramma met Fauvillers (in de Ferme Simon of elders).",
+          "Max. €10 per persoon per kalenderjaar; aanvragen tegen 31 december met betalingsbewijs."
+        ],
+        "fr": [
+          "Être domicilié(e) à Martelange au moment de la participation à l'activité.",
+          "L'activité est organisée par la Commune dans le cadre du programme culturel commun avec Fauvillers (à la maison rurale Ferme Simon ou ailleurs).",
+          "Maximum 10 € par personne et par année civile ; demande au plus tard le 31 décembre avec la preuve de paiement."
+        ],
+        "de": [
+          "Sie haben zum Zeitpunkt der Teilnahme Ihren Wohnsitz in Martelange.",
+          "Die Veranstaltung wird von der Gemeinde im gemeinsamen Kulturprogramm mit Fauvillers organisiert (im Ferme Simon oder anderswo).",
+          "Höchstens 10 € pro Person und Kalenderjahr; Antrag bis 31. Dezember mit Zahlungsnachweis."
+        ]
+      }
+    }
+  },
+  {
+    "id": 652,
+    "category": "family",
+    "situations": [
+      "pregnancy",
+      "children"
+    ],
+    "region": [
+      "Flanders"
+    ],
+    "communes": [
+      "24066"
+    ],
+    "institution": "Gemeente Lubbeek",
+    "verified": "4 Dec 2026",
+    "status": "verified",
+    "source_url": "https://www.lubbeek.be/gemeentelijke-geboortepremie---adoptiepremie",
+    "content": {
+      "en": {
+        "title": "Gemeentelijke geboortepremie (Birth Premium, Lubbeek)",
+        "desc": "Lubbeek gives €50 at the birth of a child whose mother lives in the commune.",
+        "deadline": "No deadline on the page.",
+        "amount": "€50",
+        "requirements": [
+          {
+            "type": "doc",
+            "label": "The document you receive after the birth, with your bank account number filled in"
+          }
+        ],
+        "steps": [
+          "After the birth you receive a document from the commune",
+          "Fill in your bank account number",
+          "Return it to the civil affairs service (Gellenberg 16, 3210 Lubbeek, 016 47 97 00, burgerzaken@lubbeek.be); the €50 is then paid"
+        ]
+      },
+      "nl": {
+        "title": "Gemeentelijke geboortepremie (Lubbeek)",
+        "desc": "Lubbeek geeft €50 bij de geboorte van een kind waarvan de mama in de gemeente is ingeschreven.",
+        "deadline": "Geen termijn op de pagina.",
+        "amount": "€50",
+        "requirements": [
+          {
+            "type": "doc",
+            "label": "Het document dat je na de geboorte ontvangt, met je rekeningnummer ingevuld"
+          }
+        ],
+        "steps": [
+          "Na de geboorte ontvang je een document van de gemeente",
+          "Vul je rekeningnummer in",
+          "Bezorg het aan de dienst burgerzaken (Gellenberg 16, 3210 Lubbeek, 016 47 97 00, burgerzaken@lubbeek.be); daarna wordt de €50 gestort"
+        ]
+      },
+      "fr": {
+        "title": "Gemeentelijke geboortepremie (prime de naissance, Lubbeek)",
+        "desc": "Lubbeek octroie 50 € à la naissance d'un enfant dont la mère est inscrite dans la commune.",
+        "deadline": "Pas de délai sur la page.",
+        "amount": "50 €",
+        "requirements": [
+          {
+            "type": "doc",
+            "label": "Le document reçu après la naissance, complété avec votre numéro de compte"
+          }
+        ],
+        "steps": [
+          "Après la naissance, vous recevez un document de la commune",
+          "Indiquez-y votre numéro de compte",
+          "Renvoyez-le au service Burgerzaken (Gellenberg 16, 3210 Lubbeek, 016 47 97 00, burgerzaken@lubbeek.be) ; les 50 € sont ensuite versés"
+        ]
+      },
+      "de": {
+        "title": "Gemeentelijke geboortepremie (Geburtsprämie, Lubbeek)",
+        "desc": "Lubbeek gewährt 50 € bei der Geburt eines Kindes, dessen Mutter in der Gemeinde eingetragen ist.",
+        "deadline": "Keine Frist auf der Seite.",
+        "amount": "50 €",
+        "requirements": [
+          {
+            "type": "doc",
+            "label": "Das Dokument, das Sie nach der Geburt erhalten, mit Ihrer Kontonummer"
+          }
+        ],
+        "steps": [
+          "Nach der Geburt erhalten Sie ein Dokument der Gemeinde",
+          "Tragen Sie Ihre Kontonummer ein",
+          "Senden Sie es an den Bürgerdienst (Gellenberg 16, 3210 Lubbeek, 016 47 97 00, burgerzaken@lubbeek.be); danach werden die 50 € gezahlt"
+        ]
+      }
+    },
+    "eligibility": {
+      "checked": "4 Dec 2026",
+      "source_url": [
+        "https://www.lubbeek.be/gemeentelijke-geboortepremie---adoptiepremie"
+      ],
+      "conditions": {
+        "en": [
+          "The mother is registered in Lubbeek on the day of the birth."
+        ],
+        "nl": [
+          "De mama moet ingeschreven zijn in Lubbeek op de dag van de geboorte."
+        ],
+        "fr": [
+          "La mère est inscrite dans la commune de Lubbeek le jour de la naissance."
+        ],
+        "de": [
+          "Die Mutter ist am Tag der Geburt in Lubbeek eingetragen."
+        ]
+      }
+    }
+  },
+  {
+    "id": 653,
+    "category": "family",
+    "situations": [
+      "pregnancy",
+      "children"
+    ],
+    "region": [
+      "Wallonia"
+    ],
+    "communes": [
+      "85024"
+    ],
+    "institution": "Commune de Meix-devant-Virton",
+    "verified": "4 Dec 2026",
+    "status": "verified",
+    "source_url": "https://www.meix-devant-virton.be/ma-commune/services-communaux/etat-civil-population/naissance-adoption/prime-naissance-adoption",
+    "content": {
+      "en": {
+        "title": "Prime de naissance & d'adoption (Birth and Adoption Premium, Meix-devant-Virton)",
+        "desc": "Meix-devant-Virton gives €100 per child for the first and second child, and €300 per child from the third child, at a birth or adoption.",
+        "deadline": "No deadline on the page.",
+        "amount": "€100 (1st and 2nd child) or €300 (3rd child and later)",
+        "requirements": [
+          {
+            "type": "doc",
+            "label": "The premium form the commune sends you"
+          }
+        ],
+        "steps": [
+          "Birth: you receive a letter with the premium form; adoption: you get the form when the child is registered at your address",
+          "Fill in the form",
+          "Return it to the population service (rue de Gérouville 5, 063 57 80 51, population@meix-devant-virton.be)"
+        ]
+      },
+      "nl": {
+        "title": "Prime de naissance & d'adoption (geboorte- en adoptiepremie, Meix-devant-Virton)",
+        "desc": "Meix-devant-Virton geeft €100 per kind voor het eerste en tweede kind, en €300 per kind vanaf het derde kind, bij een geboorte of adoptie.",
+        "deadline": "Geen termijn op de pagina.",
+        "amount": "€100 (1e en 2e kind) of €300 (vanaf het 3e kind)",
+        "requirements": [
+          {
+            "type": "doc",
+            "label": "Het premieformulier dat de gemeente je stuurt"
+          }
+        ],
+        "steps": [
+          "Geboorte: je krijgt een brief met het premieformulier; adoptie: je krijgt het formulier bij de inschrijving van het kind op je adres",
+          "Vul het formulier in",
+          "Bezorg het aan de dienst bevolking (rue de Gérouville 5, 063 57 80 51, population@meix-devant-virton.be)"
+        ]
+      },
+      "fr": {
+        "title": "Prime de naissance & d'adoption (Meix-devant-Virton)",
+        "desc": "Meix-devant-Virton octroie 100 € par enfant pour le premier et le deuxième enfant, et 300 € par enfant à partir du troisième, lors d'une naissance ou d'une adoption.",
+        "deadline": "Pas de délai sur la page.",
+        "amount": "100 € (1er et 2e enfant) ou 300 € (à partir du 3e enfant)",
+        "requirements": [
+          {
+            "type": "doc",
+            "label": "Le formulaire de prime envoyé par la commune"
+          }
+        ],
+        "steps": [
+          "Naissance : vous recevez un courrier avec le formulaire ; adoption : vous recevez le formulaire lors de l'inscription de l'enfant à votre adresse",
+          "Complétez le formulaire",
+          "Renvoyez-le au service Population (rue de Gérouville 5, 063 57 80 51, population@meix-devant-virton.be)"
+        ]
+      },
+      "de": {
+        "title": "Prime de naissance & d'adoption (Geburts- und Adoptionsprämie, Meix-devant-Virton)",
+        "desc": "Meix-devant-Virton gewährt 100 € pro Kind für das erste und zweite Kind und 300 € pro Kind ab dem dritten Kind, bei einer Geburt oder Adoption.",
+        "deadline": "Keine Frist auf der Seite.",
+        "amount": "100 € (1. und 2. Kind) oder 300 € (ab dem 3. Kind)",
+        "requirements": [
+          {
+            "type": "doc",
+            "label": "Das Prämienformular, das die Gemeinde Ihnen schickt"
+          }
+        ],
+        "steps": [
+          "Geburt: Sie erhalten einen Brief mit dem Formular; Adoption: Sie erhalten das Formular bei der Eintragung des Kindes an Ihrer Adresse",
+          "Füllen Sie das Formular aus",
+          "Senden Sie es an den Bevölkerungsdienst (rue de Gérouville 5, 063 57 80 51, population@meix-devant-virton.be)"
+        ]
+      }
+    },
+    "eligibility": {
+      "checked": "4 Dec 2026",
+      "source_url": [
+        "https://www.meix-devant-virton.be/ma-commune/services-communaux/etat-civil-population/naissance-adoption/prime-naissance-adoption"
+      ],
+      "conditions": {
+        "en": [
+          "Birth: the mother is domiciled in Meix-devant-Virton at the time of the birth.",
+          "Adoption: the adopting parents are domiciled in Meix-devant-Virton when the child is registered at their address."
+        ],
+        "nl": [
+          "Geboorte: de moeder heeft haar domicilie in Meix-devant-Virton op het moment van de geboorte.",
+          "Adoptie: de adoptieouders hebben hun domicilie in Meix-devant-Virton op het moment dat het kind op hun adres wordt ingeschreven."
+        ],
+        "fr": [
+          "Naissance : la mère est domiciliée dans la commune au moment de la naissance.",
+          "Adoption : les parents adoptants sont domiciliés dans la commune au moment de l'inscription de l'enfant à leur adresse."
+        ],
+        "de": [
+          "Geburt: Die Mutter hat zum Zeitpunkt der Geburt ihren Wohnsitz in Meix-devant-Virton.",
+          "Adoption: Die Adoptiveltern haben ihren Wohnsitz in Meix-devant-Virton, wenn das Kind an ihrer Adresse eingetragen wird."
+        ]
+      }
+    }
+  },
+  {
+    "id": 654,
+    "category": "health",
+    "situations": [
+      "health-issue"
+    ],
+    "region": [
+      "Flanders"
+    ],
+    "communes": [
+      "71037"
+    ],
+    "institution": "Gemeente Lummen",
+    "verified": "4 Dec 2026",
+    "status": "verified",
+    "source_url": "https://www.lummen.be/leven-en-welzijn/ouder-worden/premies-en-voordelen/mantelzorgtoelage",
+    "amount_source_url": "https://www.lummen.be/sites/default/files/public/Lummen/Thuiszorgdienst/REGLEMENT_mantelzorgtoelage_01032023.pdf",
+    "content": {
+      "en": {
+        "title": "Mantelzorgtoelage (Carer Allowance, Lummen)",
+        "desc": "Lummen pays the carer of a resident aged 65 or over who needs care between €15 and €65 a month, depending on how much care is needed.",
+        "deadline": "Starts the month after you apply; paid every six months while the conditions are met.",
+        "amount": "€15, €30, €50 or €65 a month, depending on the care-need score",
+        "requirements": [
+          {
+            "type": "doc",
+            "label": "An extract from the population or foreigners' register"
+          },
+          {
+            "type": "doc",
+            "label": "A certificate from the FPS Social Security with a self-reliance score of at least 9 points"
+          },
+          {
+            "type": "doc",
+            "label": "A certificate of increased reimbursement (verhoogde tegemoetkoming)"
+          }
+        ],
+        "steps": [
+          "Apply at the OCMW home care service (Gemeenteplein 13, 013 390 530, thuiszorgdienst@lummen.be)",
+          "Bring the certificates or allow the service to look them up",
+          "The service carries out a social inquiry; you sign a sworn statement every year"
+        ]
+      },
+      "nl": {
+        "title": "Mantelzorgtoelage (Lummen)",
+        "desc": "Lummen betaalt de mantelzorger van een zorgbehoevende inwoner van 65 jaar of ouder €15 tot €65 per maand, afhankelijk van de zorgbehoevendheid.",
+        "deadline": "Gaat in de maand na de aanvraag in; halfjaarlijks uitbetaald zolang aan de voorwaarden is voldaan.",
+        "amount": "€15, €30, €50 of €65 per maand, volgens de mindervaliditeitsscore",
+        "requirements": [
+          {
+            "type": "doc",
+            "label": "Een uittreksel uit het bevolkingsregister of vreemdelingenregister"
+          },
+          {
+            "type": "doc",
+            "label": "Een attest van de FOD Sociale Zekerheid met een mindervaliditeitsscore van minstens 9 punten"
+          },
+          {
+            "type": "doc",
+            "label": "Een attest verhoogde tegemoetkoming"
+          }
+        ],
+        "steps": [
+          "Vraag aan bij de thuiszorgdienst van het OCMW (Gemeenteplein 13, 013 390 530, thuiszorgdienst@lummen.be)",
+          "Breng de attesten mee of geef toestemming om ze op te vragen",
+          "De dienst voert een sociaal onderzoek; je ondertekent jaarlijks een verklaring op eer"
+        ]
+      },
+      "fr": {
+        "title": "Mantelzorgtoelage (allocation aidant proche, Lummen)",
+        "desc": "Lummen verse à l'aidant proche d'un habitant de 65 ans ou plus ayant besoin de soins de 15 € à 65 € par mois, selon le degré de dépendance.",
+        "deadline": "Commence le mois qui suit la demande ; versée tous les six mois tant que les conditions sont remplies.",
+        "amount": "15 €, 30 €, 50 € ou 65 € par mois, selon le score d'autonomie",
+        "requirements": [
+          {
+            "type": "doc",
+            "label": "Un extrait du registre de la population ou des étrangers"
+          },
+          {
+            "type": "doc",
+            "label": "Une attestation du SPF Sécurité sociale avec un score d'autonomie d'au moins 9 points"
+          },
+          {
+            "type": "doc",
+            "label": "Une attestation d'intervention majorée (BIM)"
+          }
+        ],
+        "steps": [
+          "Faites la demande au service de soins à domicile du CPAS (Gemeenteplein 13, 013 390 530, thuiszorgdienst@lummen.be)",
+          "Apportez les attestations ou autorisez le service à les consulter",
+          "Le service mène une enquête sociale ; vous signez chaque année une déclaration sur l'honneur"
+        ]
+      },
+      "de": {
+        "title": "Mantelzorgtoelage (Zulage für pflegende Angehörige, Lummen)",
+        "desc": "Lummen zahlt der pflegenden Person eines pflegebedürftigen Einwohners ab 65 Jahren 15 € bis 65 € pro Monat, je nach Pflegebedürftigkeit.",
+        "deadline": "Beginnt im Monat nach dem Antrag; halbjährlich gezahlt, solange die Bedingungen erfüllt sind.",
+        "amount": "15 €, 30 €, 50 € oder 65 € pro Monat, je nach Selbstständigkeitswert",
+        "requirements": [
+          {
+            "type": "doc",
+            "label": "Ein Auszug aus dem Bevölkerungs- oder Fremdenregister"
+          },
+          {
+            "type": "doc",
+            "label": "Eine Bescheinigung des FÖD Soziale Sicherheit mit einem Selbstständigkeitswert von mindestens 9 Punkten"
+          },
+          {
+            "type": "doc",
+            "label": "Eine Bescheinigung über die erhöhte Kostenerstattung (verhoogde tegemoetkoming)"
+          }
+        ],
+        "steps": [
+          "Beantragen Sie beim häuslichen Pflegedienst des ÖSHZ (Gemeenteplein 13, 013 390 530, thuiszorgdienst@lummen.be)",
+          "Bringen Sie die Bescheinigungen mit oder erlauben Sie dem Dienst, sie abzurufen",
+          "Der Dienst führt eine Sozialuntersuchung durch; Sie unterschreiben jährlich eine ehrenwörtliche Erklärung"
+        ]
+      }
+    },
+    "eligibility": {
+      "checked": "4 Dec 2026",
+      "source_url": [
+        "https://www.lummen.be/leven-en-welzijn/ouder-worden/premies-en-voordelen/mantelzorgtoelage",
+        "https://www.lummen.be/sites/default/files/public/Lummen/Thuiszorgdienst/REGLEMENT_mantelzorgtoelage_01032023.pdf"
+      ],
+      "conditions": {
+        "en": [
+          "The person cared for has been in Lummen's population register or foreigners' register for at least one month before the application, actually lives there and is not in a care institution.",
+          "The person cared for is at least 65, has a self-reliance (disability) score of at least 9 points from the FPS Social Security, and has increased reimbursement (verhoogde tegemoetkoming) when applying.",
+          "The carer actually provides the care, is related up to the fourth degree (not needed if they have lived together for at least a month), and does not need care themselves."
+        ],
+        "nl": [
+          "De zorgbehoevende staat minstens één maand vóór de aanvraag ingeschreven in het bevolkingsregister of het vreemdelingenregister van Lummen, verblijft er effectief en is niet opgenomen in een zorginstelling.",
+          "De zorgbehoevende is minstens 65 jaar, heeft een mindervaliditeitsscore van minstens 9 punten (FOD Sociale Zekerheid) en geniet bij de aanvraag de verhoogde tegemoetkoming.",
+          "De mantelzorger staat daadwerkelijk in voor de verzorging, is verwant of aanverwant tot en met de vierde graad (niet nodig bij minstens één maand samenwonen) en is zelf niet zorgbehoevend."
+        ],
+        "fr": [
+          "La personne aidée est inscrite depuis au moins un mois avant la demande au registre de la population ou des étrangers de Lummen, y réside effectivement et n'est pas placée en institution de soins.",
+          "La personne aidée a au moins 65 ans, un score d'autonomie d'au moins 9 points (SPF Sécurité sociale) et bénéficie de l'intervention majorée au moment de la demande.",
+          "L'aidant assure effectivement les soins, est parent ou allié jusqu'au quatrième degré (pas exigé s'il cohabite depuis au moins un mois) et n'a pas lui-même besoin de soins."
+        ],
+        "de": [
+          "Die gepflegte Person ist seit mindestens einem Monat vor dem Antrag im Bevölkerungs- oder Fremdenregister von Lummen eingetragen, wohnt tatsächlich dort und ist nicht in einer Pflegeeinrichtung untergebracht.",
+          "Die gepflegte Person ist mindestens 65 Jahre alt, hat einen Selbstständigkeitswert von mindestens 9 Punkten (FÖD Soziale Sicherheit) und erhält beim Antrag die erhöhte Kostenerstattung.",
+          "Die pflegende Person übernimmt die Pflege tatsächlich, ist bis zum vierten Grad verwandt oder verschwägert (nicht nötig bei mindestens einem Monat Zusammenwohnen) und ist selbst nicht pflegebedürftig."
+        ]
+      }
+    }
+  },
+  {
+    "id": 655,
+    "category": "health",
+    "situations": [
+      "health-issue"
+    ],
+    "region": [
+      "Flanders"
+    ],
+    "communes": [
+      "71037"
+    ],
+    "institution": "Gemeente Lummen",
+    "verified": "4 Dec 2026",
+    "status": "verified",
+    "source_url": "https://www.lummen.be/leven-en-welzijn/ouder-worden/premies-en-voordelen/toelage-voor-personen-met-een-beperking",
+    "amount_source_url": "https://www.lummen.be/sites/default/files/public/Lummen/Thuiszorgdienst/REGLEMENTtoelagevoorpersonenmeteenbeperking01012023.pdf",
+    "content": {
+      "en": {
+        "title": "Toelage voor personen met een beperking (Disability Allowance, Lummen)",
+        "desc": "Lummen pays a yearly allowance of up to €124 to residents with a recognised disability or care need.",
+        "deadline": "Apply by 31 December of the current year; paid every January.",
+        "amount": "Up to €124 a year (depends on the budget and the number of applications)",
+        "requirements": [
+          {
+            "type": "doc",
+            "label": "An extract from the population or foreigners' register"
+          },
+          {
+            "type": "doc",
+            "label": "A certificate from Opgroeien (care allowance for children) or from the FPS Social Security with at least 9 points"
+          },
+          {
+            "type": "doc",
+            "label": "Under 12 points only: a certificate of increased reimbursement (verhoogde tegemoetkoming)"
+          }
+        ],
+        "steps": [
+          "Apply at the OCMW home care service (Gemeenteplein 13, 013 390 530, thuiszorgdienst@lummen.be)",
+          "Bring the certificates or allow the service to look them up",
+          "Report any change in your situation straight away"
+        ]
+      },
+      "nl": {
+        "title": "Toelage voor personen met een beperking (Lummen)",
+        "desc": "Lummen betaalt een jaarlijkse toelage tot €124 aan inwoners met een erkende beperking of zorgnood.",
+        "deadline": "Aanvragen tot 31 december van het lopende jaar; uitbetaald in januari.",
+        "amount": "Max. €124 per jaar (afhankelijk van het budget en het aantal aanvragen)",
+        "requirements": [
+          {
+            "type": "doc",
+            "label": "Een uittreksel uit het bevolkingsregister of vreemdelingenregister"
+          },
+          {
+            "type": "doc",
+            "label": "Een attest van Opgroeien (zorgtoeslag) of van de FOD Sociale Zekerheid met minstens 9 punten"
+          },
+          {
+            "type": "doc",
+            "label": "Enkel onder 12 punten: een attest verhoogde tegemoetkoming"
+          }
+        ],
+        "steps": [
+          "Vraag aan bij de thuiszorgdienst van het OCMW (Gemeenteplein 13, 013 390 530, thuiszorgdienst@lummen.be)",
+          "Breng de attesten mee of geef toestemming om ze op te vragen",
+          "Meld elke wijziging in je situatie meteen"
+        ]
+      },
+      "fr": {
+        "title": "Toelage voor personen met een beperking (allocation personnes handicapées, Lummen)",
+        "desc": "Lummen verse une allocation annuelle jusqu'à 124 € aux habitants ayant un handicap ou un besoin de soins reconnu.",
+        "deadline": "Demande jusqu'au 31 décembre de l'année en cours ; versée en janvier.",
+        "amount": "Jusqu'à 124 € par an (selon le budget et le nombre de demandes)",
+        "requirements": [
+          {
+            "type": "doc",
+            "label": "Un extrait du registre de la population ou des étrangers"
+          },
+          {
+            "type": "doc",
+            "label": "Une attestation d'Opgroeien (supplément de soins) ou du SPF Sécurité sociale avec au moins 9 points"
+          },
+          {
+            "type": "doc",
+            "label": "Sous 12 points seulement : une attestation d'intervention majorée (BIM)"
+          }
+        ],
+        "steps": [
+          "Faites la demande au service de soins à domicile du CPAS (Gemeenteplein 13, 013 390 530, thuiszorgdienst@lummen.be)",
+          "Apportez les attestations ou autorisez le service à les consulter",
+          "Signalez immédiatement tout changement de situation"
+        ]
+      },
+      "de": {
+        "title": "Toelage voor personen met een beperking (Zulage für Menschen mit Behinderung, Lummen)",
+        "desc": "Lummen zahlt Einwohnern mit anerkannter Behinderung oder Pflegebedarf eine jährliche Zulage von bis zu 124 €.",
+        "deadline": "Antrag bis 31. Dezember des laufenden Jahres; Auszahlung im Januar.",
+        "amount": "Bis zu 124 € pro Jahr (abhängig vom Budget und der Zahl der Anträge)",
+        "requirements": [
+          {
+            "type": "doc",
+            "label": "Ein Auszug aus dem Bevölkerungs- oder Fremdenregister"
+          },
+          {
+            "type": "doc",
+            "label": "Eine Bescheinigung von Opgroeien (Pflegezuschlag) oder vom FÖD Soziale Sicherheit mit mindestens 9 Punkten"
+          },
+          {
+            "type": "doc",
+            "label": "Nur unter 12 Punkten: eine Bescheinigung über die erhöhte Kostenerstattung"
+          }
+        ],
+        "steps": [
+          "Beantragen Sie beim häuslichen Pflegedienst des ÖSHZ (Gemeenteplein 13, 013 390 530, thuiszorgdienst@lummen.be)",
+          "Bringen Sie die Bescheinigungen mit oder erlauben Sie dem Dienst, sie abzurufen",
+          "Melden Sie jede Änderung Ihrer Lage sofort"
+        ]
+      }
+    },
+    "eligibility": {
+      "checked": "4 Dec 2026",
+      "source_url": [
+        "https://www.lummen.be/leven-en-welzijn/ouder-worden/premies-en-voordelen/toelage-voor-personen-met-een-beperking",
+        "https://www.lummen.be/sites/default/files/public/Lummen/Thuiszorgdienst/REGLEMENTtoelagevoorpersonenmeteenbeperking01012023.pdf"
+      ],
+      "conditions": {
+        "en": [
+          "You have been in Lummen's population register or foreigners' register for at least one month before the application and actually live there.",
+          "Under 21: certificate of the care allowance for children with a specific support need; under 65: recognised disability of at least 9 points of self-reliance; 65 or over: care budget for older people with at least 9 points.",
+          "From 12 points, or with the children's care allowance, no other condition; under 12 points you must also have increased reimbursement (verhoogde tegemoetkoming)."
+        ],
+        "nl": [
+          "Je staat minstens één maand vóór de aanvraag ingeschreven in het bevolkingsregister of het vreemdelingenregister van Lummen en verblijft er effectief.",
+          "Jonger dan 21: attest zorgtoeslag voor kinderen met een specifieke ondersteuningsbehoefte; jonger dan 65: erkenning van handicap van minstens 9 punten zelfredzaamheid; 65 of ouder: zorgbudget voor ouderen met een zorgnood van minstens 9 punten.",
+          "Vanaf 12 punten, of met de zorgtoeslag voor kinderen, geen bijkomende voorwaarde; onder 12 punten moet je ook de verhoogde tegemoetkoming hebben."
+        ],
+        "fr": [
+          "Vous êtes inscrit(e) depuis au moins un mois avant la demande au registre de la population ou des étrangers de Lummen et y résidez effectivement.",
+          "Moins de 21 ans : attestation du supplément de soins pour enfants ayant un besoin de soutien spécifique ; moins de 65 ans : handicap reconnu d'au moins 9 points d'autonomie ; 65 ans ou plus : budget de soins pour personnes âgées d'au moins 9 points.",
+          "À partir de 12 points, ou avec le supplément de soins pour enfants, aucune autre condition ; sous 12 points, il faut aussi bénéficier de l'intervention majorée."
+        ],
+        "de": [
+          "Sie sind seit mindestens einem Monat vor dem Antrag im Bevölkerungs- oder Fremdenregister von Lummen eingetragen und wohnen tatsächlich dort.",
+          "Unter 21: Bescheinigung des Pflegezuschlags für Kinder mit besonderem Unterstützungsbedarf; unter 65: anerkannte Behinderung mit mindestens 9 Punkten Selbstständigkeit; ab 65: Pflegebudget für Senioren mit mindestens 9 Punkten.",
+          "Ab 12 Punkten oder mit dem Pflegezuschlag für Kinder keine weitere Bedingung; unter 12 Punkten brauchen Sie zusätzlich die erhöhte Kostenerstattung."
+        ]
+      }
+    }
   }
 ]
