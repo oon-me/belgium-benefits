@@ -1,6 +1,15 @@
 #!/bin/sh
-# Refuse a commit that would publish invalid benefit data. Skip with `git commit --no-verify`
-# only when you know why the check fails.
+# 1. Refuse a commit that contains what looks like a key. This repo is public, so a key here is a leak.
+#    Uses gitleaks (https://github.com/gitleaks/gitleaks); its output hides the values.
+#    Without gitleaks installed the commit goes through with a warning.
+GL=$(command -v gitleaks || echo "$HOME/.local/bin/gitleaks")
+if [ -x "$GL" ]; then
+  "$GL" git --pre-commit --staged --redact --no-banner . || { echo "pre-commit: this commit contains what looks like a key — commit stopped. Keep keys out of this public repo."; exit 1; }
+else
+  echo "pre-commit: gitleaks not found, key check SKIPPED." >&2
+fi
+# 2. Refuse a commit that would publish invalid benefit data. Skip with `git commit --no-verify`
+# only when you know why the check fails (this also skips the key check above).
 if git diff --cached --name-only | grep -qE '^(src/|scripts/)'; then
   [ -s "$HOME/.nvm/nvm.sh" ] && . "$HOME/.nvm/nvm.sh" >/dev/null
   npm run --silent check || { echo "pre-commit: npm run check failed — commit stopped."; exit 1; }
