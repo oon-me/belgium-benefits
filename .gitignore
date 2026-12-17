@@ -11,3 +11,9 @@ dist-ssr
 
 # Launch videos made by the /brag skill — large, regenerated on demand
 brag-output*/
+
+# Private settings, never committed. `.env` itself is tracked and public on purpose
+# (only VITE_PUBLISHER_NAME, VITE_CONTACT_EMAIL, VITE_SITE_URL). Never put a key in a
+# VITE_ variable: Vite builds those into the public site, even from a .local file.
+.env.local
+.env.*.local
